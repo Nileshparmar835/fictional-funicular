@@ -6,7 +6,7 @@ NAMES=['midnight', 'every window', 'over their heads', 'my little brother', 'got
 def build():
     beats=json.load(open('output/beats.json'));words=json.load(open('output/words.json'))
     with wave.open('output/narration.wav') as w:T=w.getnframes()/w.getframerate()
-    path=Path('timeline.json');t=json.loads(path.read_text())
+    path=Path('timeline.json');t=json.loads(path.read_text()) if path.exists() else {}
     if len(t.get('shots',[]))!=len(NAMES) or len(t.get('anchors',[]))!=len(beats)+1:
         t=dict(title='The Number Above My Brother',anchors=[b['start'] for b in beats]+[round(T,5)],cuts=CUTS+[round(T,5)],shots=NAMES)
         path.write_text(json.dumps(t,indent=1))
