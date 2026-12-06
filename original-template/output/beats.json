@@ -1,0 +1,110 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.76867,
+    "text": "Dex paid five bucks for a camera that took pictures five minutes into the future."
+  },
+  {
+    "id": "milk",
+    "start": 4.88867,
+    "speech_end": 8.38104,
+    "text": "His first photo showed his sister standing in a puddle of milk."
+  },
+  {
+    "id": "smile",
+    "start": 8.47104,
+    "speech_end": 10.75812,
+    "text": "She laughed. She was still holding the glass."
+  },
+  {
+    "id": "save",
+    "start": 10.91812,
+    "speech_end": 15.31883,
+    "text": "So Dex set it on the table, right in the middle, where nobody could knock it over."
+  },
+  {
+    "id": "cat",
+    "start": 15.43883,
+    "speech_end": 16.83596,
+    "text": "He forgot about the cat."
+  },
+  {
+    "id": "street",
+    "start": 17.14596,
+    "speech_end": 22.17646,
+    "text": "Outside, he snapped an empty street. The picture showed a red car wrapped around a tree."
+  },
+  {
+    "id": "watch",
+    "start": 22.30646,
+    "speech_end": 25.57871,
+    "text": "He watched the clock. Five minutes later, right on time."
+  },
+  {
+    "id": "selfie",
+    "start": 25.79871,
+    "speech_end": 28.28008,
+    "text": "Then Dex made the mistake of taking a selfie."
+  },
+  {
+    "id": "man",
+    "start": 28.43008,
+    "speech_end": 30.62388,
+    "text": "Behind him stood a man with no face."
+  },
+  {
+    "id": "turn",
+    "start": 30.84388,
+    "speech_end": 32.59183,
+    "text": "He spun around. Nobody."
+  },
+  {
+    "id": "run",
+    "start": 32.81183,
+    "speech_end": 36.82975,
+    "text": "He ran upstairs, locked his bedroom door, and dragged a chair against it."
+  },
+  {
+    "id": "tick",
+    "start": 36.94975,
+    "speech_end": 39.91908,
+    "text": "Thirty seconds left. He tried one more selfie."
+  },
+  {
+    "id": "gone",
+    "start": 40.14908,
+    "speech_end": 41.35887,
+    "text": "The man was gone."
+  },
+  {
+    "id": "click",
+    "start": 41.67887,
+    "speech_end": 44.30054,
+    "text": "Then, from inside the closet, he heard a click."
+  },
+  {
+    "id": "paper",
+    "start": 44.57054,
+    "speech_end": 46.65158,
+    "text": "A photograph slid out under the door."
+  },
+  {
+    "id": "floor",
+    "start": 46.83158,
+    "speech_end": 50.24758,
+    "text": "It showed Dex hiding under his bed, clutching his camera."
+  },
+  {
+    "id": "realize",
+    "start": 50.43758,
+    "speech_end": 52.65579,
+    "text": "And that was when he finally understood."
+  },
+  {
+    "id": "pair",
+    "start": 52.94579,
+    "speech_end": 55.26483,
+    "text": "The shopkeeper had sold two cameras."
+  }
+]

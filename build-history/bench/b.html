@@ -1,0 +1,16 @@
+<!doctype html><body style="margin:0"><canvas id=c width=720 height=1280></canvas><script type=module>
+import * as THREE from './three.module.js';
+const r=new THREE.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true});r.setSize(720,1280,false);
+r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;
+const s=new THREE.Scene();s.background=new THREE.Color('#223');
+const cam=new THREE.PerspectiveCamera(40,720/1280,.1,100);cam.position.set(0,2,8);
+const l=new THREE.DirectionalLight('#ffddaa',2);l.position.set(3,6,4);l.castShadow=true;l.shadow.mapSize.set(1024,1024);s.add(l);
+s.add(new THREE.HemisphereLight('#aaccff','#443322',1));
+const p=new THREE.PointLight('#ffaa55',10);p.position.set(-1,2,1);s.add(p);
+const p2=new THREE.PointLight('#55aaff',10);p2.position.set(2,2,1);s.add(p2);
+const fl=new THREE.Mesh(new THREE.PlaneGeometry(20,20),new THREE.MeshStandardMaterial({color:'#886644'}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;s.add(fl);
+const w=new THREE.Mesh(new THREE.PlaneGeometry(20,10),new THREE.MeshStandardMaterial({color:'#668877'}));w.position.set(0,5,-3);w.receiveShadow=true;s.add(w);
+for(let i=0;i<150;i++){const m=new THREE.Mesh(i%2?new THREE.CapsuleGeometry(.15,.4,8,16):new THREE.BoxGeometry(.3,.3,.3),new THREE.MeshStandardMaterial({color:new THREE.Color().setHSL(i/150,.5,.5)}));m.position.set((i%10-5)*.5,.4+Math.floor(i/50)*.7,-(Math.floor(i/10)%5)*.5);m.castShadow=m.receiveShadow=true;s.add(m);}
+window.go=(t)=>{const a=performance.now();cam.position.x=Math.sin(t);cam.lookAt(0,1,0);r.render(s,cam);const d=c.toDataURL('image/jpeg',.95);return [performance.now()-a,d.length]};
+const gl=r.getContext();const e=gl.getExtension('WEBGL_debug_renderer_info');window.info=e?gl.getParameter(e.UNMASKED_RENDERER_WEBGL):'?';window.ready=1;
+</script>

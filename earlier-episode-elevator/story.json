@@ -1,0 +1,137 @@
+[
+ {
+  "id": "hook",
+  "spoken": "On Monday at midnight, Nina stepped into the elevator.",
+  "speed": 1.1,
+  "pause": 0.12
+ },
+ {
+  "id": "wed",
+  "spoken": "When the doors opened, it was Wednesday.",
+  "speed": 1.06,
+  "pause": 0.22
+ },
+ {
+  "id": "phone",
+  "spoken": "Her phone said Wednesday. Her milk smelled like it.",
+  "speed": 1.12,
+  "pause": 0.16
+ },
+ {
+  "id": "otto",
+  "spoken": "Even Otto, the night porter, agreed.",
+  "speed": 1.1,
+  "pause": 0.12
+ },
+ {
+  "id": "lovely",
+  "spoken": "You were lovely yesterday, he said. You brought me soup.",
+  "speed": 1.06,
+  "pause": 0.2
+ },
+ {
+  "id": "soup",
+  "spoken": "Nina had never made soup in her life.",
+  "speed": 1.04,
+  "pause": 0.26
+ },
+ {
+  "id": "again",
+  "spoken": "So the next Monday, the night before her driving test, she tried it again.",
+  "speed": 1.14,
+  "pause": 0.14
+ },
+ {
+  "id": "license",
+  "spoken": "Wednesday. And a brand new license on her table.",
+  "speed": 1.08,
+  "pause": 0.18
+ },
+ {
+  "id": "skip",
+  "spoken": "After that, she skipped everything. The dentist. Rent day. Her cousin's three hour slideshow.",
+  "speed": 1.13,
+  "pause": 0.16
+ },
+ {
+  "id": "better",
+  "spoken": "Her plants grew. Her friends called back. Her life had never looked better.",
+  "speed": 1.1,
+  "pause": 0.34
+ },
+ {
+  "id": "book",
+  "spoken": "Then, one night, Otto showed her the visitor book.",
+  "speed": 1.04,
+  "pause": 0.18
+ },
+ {
+  "id": "signed",
+  "spoken": "On every skipped day, someone had signed her name.",
+  "speed": 1.04,
+  "pause": 0.34
+ },
+ {
+  "id": "backwards",
+  "spoken": "But every N was backwards.",
+  "speed": 0.94,
+  "pause": 0.7
+ },
+ {
+  "id": "mirror",
+  "spoken": "Nina ran to the elevator and faced the mirror.",
+  "speed": 1.14,
+  "pause": 0.16
+ },
+ {
+  "id": "smiling",
+  "spoken": "Her reflection was already smiling.",
+  "speed": 0.98,
+  "pause": 0.46
+ },
+ {
+  "id": "never",
+  "spoken": "The elevator had never skipped tomorrow.",
+  "speed": 1.0,
+  "pause": 0.16
+ },
+ {
+  "id": "giving",
+  "spoken": "It had been giving it away.",
+  "speed": 0.96,
+  "pause": 0.4,
+  "labels": [
+   "It",
+   "had been",
+   "giving",
+   "it",
+   "away."
+  ]
+ },
+ {
+  "id": "press",
+  "spoken": "Then her reflection reached out, and pressed every single day.",
+  "speed": 1.08,
+  "pause": 0.55
+ },
+ {
+  "id": "inside",
+  "spoken": "Nina has been in the mirror ever since.",
+  "speed": 0.98,
+  "pause": 0.4,
+  "labels": [
+   "Nina",
+   "has been",
+   "in the",
+   "mirror",
+   "ever",
+   "since."
+  ]
+ },
+ {
+  "id": "final",
+  "spoken": "Otto says she's never been lovelier.",
+  "speed": 0.94,
+  "pause": 1.85
+ }
+]

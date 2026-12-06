@@ -1,0 +1,143 @@
+[
+  {
+    "id": "hook",
+    "speed": 1.11,
+    "pause": 0.12,
+    "spoken": "Dex paid five bucks for a camera that took pictures five minutes into the future.",
+    "labels": [
+      "Dex",
+      "paid",
+      "five",
+      "bucks",
+      "for a",
+      "camera",
+      "that",
+      "took",
+      "pictures",
+      "five",
+      "minutes",
+      "into",
+      "the",
+      "future."
+    ]
+  },
+  {
+    "id": "milk",
+    "speed": 1.11,
+    "pause": 0.09,
+    "spoken": "His first photo showed his sister standing in a puddle of milk."
+  },
+  {
+    "id": "smile",
+    "speed": 1.1,
+    "pause": 0.16,
+    "spoken": "She laughed. She was still holding the glass."
+  },
+  {
+    "id": "save",
+    "speed": 1.12,
+    "pause": 0.12,
+    "spoken": "So Dex set it on the table, right in the middle, where nobody could knock it over.",
+    "labels": [
+      "So",
+      "Dex",
+      "set",
+      "it",
+      "on the",
+      "table,",
+      "right",
+      "in the",
+      "middle,",
+      "where",
+      "nobody",
+      "could",
+      "knock",
+      "it",
+      "over."
+    ]
+  },
+  {
+    "id": "cat",
+    "speed": 0.97,
+    "pause": 0.31,
+    "spoken": "He forgot about the cat."
+  },
+  {
+    "id": "street",
+    "speed": 1.1,
+    "pause": 0.13,
+    "spoken": "Outside, he snapped an empty street. The picture showed a red car wrapped around a tree."
+  },
+  {
+    "id": "watch",
+    "speed": 1.04,
+    "pause": 0.22,
+    "spoken": "He watched the clock. Five minutes later, right on time."
+  },
+  {
+    "id": "selfie",
+    "speed": 1.06,
+    "pause": 0.15,
+    "spoken": "Then Dex made the mistake of taking a selfie."
+  },
+  {
+    "id": "man",
+    "speed": 0.98,
+    "pause": 0.22,
+    "spoken": "Behind him stood a man with no face."
+  },
+  {
+    "id": "turn",
+    "speed": 1.09,
+    "pause": 0.22,
+    "spoken": "He spun around. Nobody."
+  },
+  {
+    "id": "run",
+    "speed": 1.14,
+    "pause": 0.12,
+    "spoken": "He ran upstairs, locked his bedroom door, and dragged a chair against it."
+  },
+  {
+    "id": "tick",
+    "speed": 1.01,
+    "pause": 0.23,
+    "spoken": "Thirty seconds left. He tried one more selfie."
+  },
+  {
+    "id": "gone",
+    "speed": 0.96,
+    "pause": 0.32,
+    "spoken": "The man was gone."
+  },
+  {
+    "id": "click",
+    "speed": 1.04,
+    "pause": 0.27,
+    "spoken": "Then, from inside the closet, he heard a click."
+  },
+  {
+    "id": "paper",
+    "speed": 1.06,
+    "pause": 0.18,
+    "spoken": "A photograph slid out under the door."
+  },
+  {
+    "id": "floor",
+    "speed": 1.02,
+    "pause": 0.19,
+    "spoken": "It showed Dex hiding under his bed, clutching his camera."
+  },
+  {
+    "id": "realize",
+    "speed": 0.98,
+    "pause": 0.29,
+    "spoken": "And that was when he finally understood."
+  },
+  {
+    "id": "pair",
+    "speed": 0.92,
+    "pause": 0.64,
+    "spoken": "The shopkeeper had sold two cameras."
+  }
+]

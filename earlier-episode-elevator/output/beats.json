@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 3.18304,
+    "text": "On Monday at midnight, Nina stepped into the elevator."
+  },
+  {
+    "id": "wed",
+    "start": 3.30304,
+    "speech_end": 5.415,
+    "text": "When the doors opened, it was Wednesday."
+  },
+  {
+    "id": "phone",
+    "start": 5.635,
+    "speech_end": 8.44396,
+    "text": "Her phone said Wednesday. Her milk smelled like it."
+  },
+  {
+    "id": "otto",
+    "start": 8.60396,
+    "speech_end": 10.66733,
+    "text": "Even Otto, the night porter, agreed."
+  },
+  {
+    "id": "lovely",
+    "start": 10.78733,
+    "speech_end": 13.73537,
+    "text": "You were lovely yesterday, he said. You brought me soup."
+  },
+  {
+    "id": "soup",
+    "start": 13.93538,
+    "speech_end": 16.16821,
+    "text": "Nina had never made soup in her life."
+  },
+  {
+    "id": "again",
+    "start": 16.42821,
+    "speech_end": 20.47788,
+    "text": "So the next Monday, the night before her driving test, she tried it again."
+  },
+  {
+    "id": "license",
+    "start": 20.61788,
+    "speech_end": 23.37104,
+    "text": "Wednesday. And a brand new license on her table."
+  },
+  {
+    "id": "skip",
+    "start": 23.55104,
+    "speech_end": 29.30637,
+    "text": "After that, she skipped everything. The dentist. Rent day. Her cousin's three hour slideshow."
+  },
+  {
+    "id": "better",
+    "start": 29.46637,
+    "speech_end": 33.56938,
+    "text": "Her plants grew. Her friends called back. Her life had never looked better."
+  },
+  {
+    "id": "book",
+    "start": 33.90937,
+    "speech_end": 36.73254,
+    "text": "Then, one night, Otto showed her the visitor book."
+  },
+  {
+    "id": "signed",
+    "start": 36.91254,
+    "speech_end": 39.84,
+    "text": "On every skipped day, someone had signed her name."
+  },
+  {
+    "id": "backwards",
+    "start": 40.18,
+    "speech_end": 41.91317,
+    "text": "But every N was backwards."
+  },
+  {
+    "id": "mirror",
+    "start": 42.61317,
+    "speech_end": 45.37671,
+    "text": "Nina ran to the elevator and faced the mirror."
+  },
+  {
+    "id": "smiling",
+    "start": 45.53671,
+    "speech_end": 47.62371,
+    "text": "Her reflection was already smiling."
+  },
+  {
+    "id": "never",
+    "start": 48.08371,
+    "speech_end": 50.35104,
+    "text": "The elevator had never skipped tomorrow."
+  },
+  {
+    "id": "giving",
+    "start": 50.51104,
+    "speech_end": 52.09154,
+    "text": "It had been giving it away."
+  },
+  {
+    "id": "press",
+    "start": 52.49154,
+    "speech_end": 55.88967,
+    "text": "Then her reflection reached out, and pressed every single day."
+  },
+  {
+    "id": "inside",
+    "start": 56.43967,
+    "speech_end": 58.802,
+    "text": "Nina has been in the mirror ever since."
+  },
+  {
+    "id": "final",
+    "start": 59.202,
+    "speech_end": 61.5725,
+    "text": "Otto says she's never been lovelier."
+  }
+]

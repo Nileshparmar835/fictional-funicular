@@ -1,0 +1,7 @@
+{
+ "Dex":{"role":"curious buyer","voice":"narrated","coat":"#ff7926","shade":"#bf3a1d","cap":"#22d7e5","trim":"#087c9f","hair":"#462a29"},
+ "Linda":{"role":"older sister","coat":"#f05291","shade":"#be2d65","hair":"#292135"},
+ "Keeper":{"role":"seller","coat":"#835740","shade":"#533328","hair":"#c6b29c"},
+ "Visitor":{"role":"other customer","coat":"#191628","face":"#ebdfcf"},
+ "Pepper":{"role":"milk thief","fur":"#343042"}
+}

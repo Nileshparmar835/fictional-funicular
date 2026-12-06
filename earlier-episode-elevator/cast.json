@@ -1,0 +1,7 @@
+{
+ "Nina":{"role":"tenant who skips tomorrow","coat":"#1f9e94","hair":"#3a2038","accent":"#ffc531","badge":"N","prop":"scarf, red clip, name badge"},
+ "Otto":{"role":"night porter who keeps the visitor book","coat":"#2c3f73","hair":"#eeeae2","accent":"#e8b04a","prop":"porter cap, moustache"},
+ "The Other Nina":{"role":"reflection who receives the skipped days","coat":"#1f9e94","badge":"mirrored N"},
+ "Cousin":{"role":"900 slides of a chair","coat":"#e8702a"},
+ "Dentist":{"role":"treats the wrong Nina","coat":"#f1f6f8"}
+}

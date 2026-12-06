@@ -1,0 +1,847 @@
+[
+  {
+    "text": "On",
+    "start": 0.115,
+    "end": 0.24
+  },
+  {
+    "text": "Monday",
+    "start": 0.29,
+    "end": 0.64
+  },
+  {
+    "text": "at",
+    "start": 0.69,
+    "end": 0.79
+  },
+  {
+    "text": "midnight,",
+    "start": 0.84,
+    "end": 1.565
+  },
+  {
+    "text": "Nina",
+    "start": 1.64,
+    "end": 1.915
+  },
+  {
+    "text": "stepped",
+    "start": 1.99,
+    "end": 2.265
+  },
+  {
+    "text": "into",
+    "start": 2.29,
+    "end": 2.44
+  },
+  {
+    "text": "the",
+    "start": 2.465,
+    "end": 2.565
+  },
+  {
+    "text": "elevator.",
+    "start": 2.615,
+    "end": 3.183
+  },
+  {
+    "text": "When",
+    "start": 3.3514,
+    "end": 3.4514
+  },
+  {
+    "text": "the",
+    "start": 3.4764,
+    "end": 3.5264
+  },
+  {
+    "text": "doors",
+    "start": 3.5764,
+    "end": 3.9014
+  },
+  {
+    "text": "opened,",
+    "start": 3.9514,
+    "end": 4.5264
+  },
+  {
+    "text": "it",
+    "start": 4.5764,
+    "end": 4.6264
+  },
+  {
+    "text": "was",
+    "start": 4.6514,
+    "end": 4.7764
+  },
+  {
+    "text": "Wednesday.",
+    "start": 4.8514,
+    "end": 5.415
+  },
+  {
+    "text": "Her",
+    "start": 5.6993,
+    "end": 5.7992
+  },
+  {
+    "text": "phone",
+    "start": 5.8742,
+    "end": 6.1492
+  },
+  {
+    "text": "said",
+    "start": 6.1993,
+    "end": 6.3992
+  },
+  {
+    "text": "Wednesday.",
+    "start": 6.4493,
+    "end": 7.1992
+  },
+  {
+    "text": "Her",
+    "start": 7.2492,
+    "end": 7.3242
+  },
+  {
+    "text": "milk",
+    "start": 7.3742,
+    "end": 7.5992
+  },
+  {
+    "text": "smelled",
+    "start": 7.6742,
+    "end": 8.0243
+  },
+  {
+    "text": "like",
+    "start": 8.0742,
+    "end": 8.3242
+  },
+  {
+    "text": "it.",
+    "start": 8.3742,
+    "end": 8.444
+  },
+  {
+    "text": "Even",
+    "start": 8.6509,
+    "end": 8.9009
+  },
+  {
+    "text": "Otto,",
+    "start": 8.9759,
+    "end": 9.3759
+  },
+  {
+    "text": "the",
+    "start": 9.4009,
+    "end": 9.4509
+  },
+  {
+    "text": "night",
+    "start": 9.5009,
+    "end": 9.7259
+  },
+  {
+    "text": "porter,",
+    "start": 9.7759,
+    "end": 10.0759
+  },
+  {
+    "text": "agreed.",
+    "start": 10.1259,
+    "end": 10.6673
+  },
+  {
+    "text": "You",
+    "start": 10.8451,
+    "end": 10.9451
+  },
+  {
+    "text": "were",
+    "start": 10.9701,
+    "end": 11.0701
+  },
+  {
+    "text": "lovely",
+    "start": 11.1451,
+    "end": 11.4701
+  },
+  {
+    "text": "yesterday,",
+    "start": 11.5201,
+    "end": 12.0451
+  },
+  {
+    "text": "he",
+    "start": 12.0701,
+    "end": 12.1451
+  },
+  {
+    "text": "said.",
+    "start": 12.2201,
+    "end": 12.7701
+  },
+  {
+    "text": "You",
+    "start": 12.8451,
+    "end": 12.9201
+  },
+  {
+    "text": "brought",
+    "start": 12.9701,
+    "end": 13.1701
+  },
+  {
+    "text": "me",
+    "start": 13.1951,
+    "end": 13.2951
+  },
+  {
+    "text": "soup.",
+    "start": 13.3951,
+    "end": 13.7354
+  },
+  {
+    "text": "Nina",
+    "start": 14.0347,
+    "end": 14.4097
+  },
+  {
+    "text": "had",
+    "start": 14.4597,
+    "end": 14.6097
+  },
+  {
+    "text": "never",
+    "start": 14.6847,
+    "end": 14.9097
+  },
+  {
+    "text": "made",
+    "start": 14.9597,
+    "end": 15.1847
+  },
+  {
+    "text": "soup",
+    "start": 15.2847,
+    "end": 15.5097
+  },
+  {
+    "text": "in",
+    "start": 15.5347,
+    "end": 15.5847
+  },
+  {
+    "text": "her",
+    "start": 15.6097,
+    "end": 15.7097
+  },
+  {
+    "text": "life.",
+    "start": 15.7597,
+    "end": 16.1682
+  },
+  {
+    "text": "So",
+    "start": 16.5166,
+    "end": 16.6166
+  },
+  {
+    "text": "the",
+    "start": 16.6416,
+    "end": 16.6916
+  },
+  {
+    "text": "next",
+    "start": 16.7416,
+    "end": 17.0166
+  },
+  {
+    "text": "Monday,",
+    "start": 17.0666,
+    "end": 17.6416
+  },
+  {
+    "text": "the",
+    "start": 17.6916,
+    "end": 17.7416
+  },
+  {
+    "text": "night",
+    "start": 17.7916,
+    "end": 17.9916
+  },
+  {
+    "text": "before",
+    "start": 18.0416,
+    "end": 18.2666
+  },
+  {
+    "text": "her",
+    "start": 18.2916,
+    "end": 18.3666
+  },
+  {
+    "text": "driving",
+    "start": 18.4166,
+    "end": 18.8416
+  },
+  {
+    "text": "test,",
+    "start": 18.9166,
+    "end": 19.5166
+  },
+  {
+    "text": "she",
+    "start": 19.5916,
+    "end": 19.6666
+  },
+  {
+    "text": "tried",
+    "start": 19.7166,
+    "end": 19.9916
+  },
+  {
+    "text": "it",
+    "start": 20.0166,
+    "end": 20.0666
+  },
+  {
+    "text": "again.",
+    "start": 20.1166,
+    "end": 20.4779
+  },
+  {
+    "text": "Wednesday.",
+    "start": 20.7001,
+    "end": 21.4501
+  },
+  {
+    "text": "And",
+    "start": 21.5001,
+    "end": 21.5751
+  },
+  {
+    "text": "a",
+    "start": 21.6001,
+    "end": 21.6251
+  },
+  {
+    "text": "brand",
+    "start": 21.7001,
+    "end": 22.0001
+  },
+  {
+    "text": "new",
+    "start": 22.0501,
+    "end": 22.2251
+  },
+  {
+    "text": "license",
+    "start": 22.2751,
+    "end": 22.7251
+  },
+  {
+    "text": "on",
+    "start": 22.7501,
+    "end": 22.8501
+  },
+  {
+    "text": "her",
+    "start": 22.8751,
+    "end": 22.9501
+  },
+  {
+    "text": "table.",
+    "start": 23.0001,
+    "end": 23.371
+  },
+  {
+    "text": "After",
+    "start": 23.6136,
+    "end": 23.8636
+  },
+  {
+    "text": "that,",
+    "start": 23.9136,
+    "end": 24.1136
+  },
+  {
+    "text": "she",
+    "start": 24.1636,
+    "end": 24.2386
+  },
+  {
+    "text": "skipped",
+    "start": 24.2886,
+    "end": 24.5636
+  },
+  {
+    "text": "everything.",
+    "start": 24.6136,
+    "end": 25.3886
+  },
+  {
+    "text": "The",
+    "start": 25.4386,
+    "end": 25.5136
+  },
+  {
+    "text": "dentist.",
+    "start": 25.5886,
+    "end": 26.3636
+  },
+  {
+    "text": "Rent",
+    "start": 26.4386,
+    "end": 26.6886
+  },
+  {
+    "text": "day.",
+    "start": 26.7636,
+    "end": 27.3636
+  },
+  {
+    "text": "Her",
+    "start": 27.4136,
+    "end": 27.4886
+  },
+  {
+    "text": "cousin's",
+    "start": 27.5386,
+    "end": 27.9136
+  },
+  {
+    "text": "three",
+    "start": 28.0136,
+    "end": 28.2386
+  },
+  {
+    "text": "hour",
+    "start": 28.3136,
+    "end": 28.5636
+  },
+  {
+    "text": "slideshow.",
+    "start": 28.6386,
+    "end": 29.3064
+  },
+  {
+    "text": "Her",
+    "start": 29.5274,
+    "end": 29.6274
+  },
+  {
+    "text": "plants",
+    "start": 29.6774,
+    "end": 30.0274
+  },
+  {
+    "text": "grew.",
+    "start": 30.1024,
+    "end": 30.6024
+  },
+  {
+    "text": "Her",
+    "start": 30.6524,
+    "end": 30.7274
+  },
+  {
+    "text": "friends",
+    "start": 30.8024,
+    "end": 31.1524
+  },
+  {
+    "text": "called",
+    "start": 31.2024,
+    "end": 31.4774
+  },
+  {
+    "text": "back.",
+    "start": 31.5274,
+    "end": 31.9774
+  },
+  {
+    "text": "Her",
+    "start": 32.0274,
+    "end": 32.1524
+  },
+  {
+    "text": "life",
+    "start": 32.2274,
+    "end": 32.5274
+  },
+  {
+    "text": "had",
+    "start": 32.5524,
+    "end": 32.6774
+  },
+  {
+    "text": "never",
+    "start": 32.7274,
+    "end": 32.9524
+  },
+  {
+    "text": "looked",
+    "start": 33.0024,
+    "end": 33.2024
+  },
+  {
+    "text": "better.",
+    "start": 33.2524,
+    "end": 33.5694
+  },
+  {
+    "text": "Then,",
+    "start": 33.9874,
+    "end": 34.2124
+  },
+  {
+    "text": "one",
+    "start": 34.2624,
+    "end": 34.4374
+  },
+  {
+    "text": "night,",
+    "start": 34.4874,
+    "end": 35.0624
+  },
+  {
+    "text": "Otto",
+    "start": 35.1374,
+    "end": 35.4374
+  },
+  {
+    "text": "showed",
+    "start": 35.5124,
+    "end": 35.7374
+  },
+  {
+    "text": "her",
+    "start": 35.7624,
+    "end": 35.8374
+  },
+  {
+    "text": "the",
+    "start": 35.8624,
+    "end": 35.9124
+  },
+  {
+    "text": "visitor",
+    "start": 35.9874,
+    "end": 36.3624
+  },
+  {
+    "text": "book.",
+    "start": 36.4124,
+    "end": 36.7325
+  },
+  {
+    "text": "On",
+    "start": 37.0516,
+    "end": 37.1766
+  },
+  {
+    "text": "every",
+    "start": 37.2266,
+    "end": 37.4766
+  },
+  {
+    "text": "skipped",
+    "start": 37.5516,
+    "end": 37.8516
+  },
+  {
+    "text": "day,",
+    "start": 37.9016,
+    "end": 38.4516
+  },
+  {
+    "text": "someone",
+    "start": 38.5266,
+    "end": 38.8266
+  },
+  {
+    "text": "had",
+    "start": 38.8516,
+    "end": 38.9766
+  },
+  {
+    "text": "signed",
+    "start": 39.0516,
+    "end": 39.3016
+  },
+  {
+    "text": "her",
+    "start": 39.3266,
+    "end": 39.4016
+  },
+  {
+    "text": "name.",
+    "start": 39.4516,
+    "end": 39.84
+  },
+  {
+    "text": "But",
+    "start": 40.2245,
+    "end": 40.3245
+  },
+  {
+    "text": "every",
+    "start": 40.3995,
+    "end": 40.6745
+  },
+  {
+    "text": "N",
+    "start": 40.7745,
+    "end": 40.9495
+  },
+  {
+    "text": "was",
+    "start": 40.9995,
+    "end": 41.1245
+  },
+  {
+    "text": "backwards.",
+    "start": 41.1995,
+    "end": 41.9132
+  },
+  {
+    "text": "Nina",
+    "start": 42.6836,
+    "end": 43.0836
+  },
+  {
+    "text": "ran",
+    "start": 43.1586,
+    "end": 43.4086
+  },
+  {
+    "text": "to",
+    "start": 43.4586,
+    "end": 43.5086
+  },
+  {
+    "text": "the",
+    "start": 43.5336,
+    "end": 43.6336
+  },
+  {
+    "text": "elevator",
+    "start": 43.6836,
+    "end": 44.3586
+  },
+  {
+    "text": "and",
+    "start": 44.4336,
+    "end": 44.5086
+  },
+  {
+    "text": "faced",
+    "start": 44.5836,
+    "end": 44.8836
+  },
+  {
+    "text": "the",
+    "start": 44.9336,
+    "end": 44.9836
+  },
+  {
+    "text": "mirror.",
+    "start": 45.0336,
+    "end": 45.3767
+  },
+  {
+    "text": "Her",
+    "start": 45.5995,
+    "end": 45.6995
+  },
+  {
+    "text": "reflection",
+    "start": 45.7495,
+    "end": 46.3495
+  },
+  {
+    "text": "was",
+    "start": 46.3995,
+    "end": 46.5495
+  },
+  {
+    "text": "already",
+    "start": 46.6245,
+    "end": 46.9745
+  },
+  {
+    "text": "smiling.",
+    "start": 47.0745,
+    "end": 47.6237
+  },
+  {
+    "text": "The",
+    "start": 48.1366,
+    "end": 48.2366
+  },
+  {
+    "text": "elevator",
+    "start": 48.3116,
+    "end": 48.9116
+  },
+  {
+    "text": "had",
+    "start": 48.9616,
+    "end": 49.1116
+  },
+  {
+    "text": "never",
+    "start": 49.1616,
+    "end": 49.3866
+  },
+  {
+    "text": "skipped",
+    "start": 49.4616,
+    "end": 49.7366
+  },
+  {
+    "text": "tomorrow.",
+    "start": 49.7866,
+    "end": 50.351
+  },
+  {
+    "text": "It",
+    "start": 50.6506,
+    "end": 50.7256
+  },
+  {
+    "text": "had been",
+    "start": 50.7506,
+    "end": 51.1006
+  },
+  {
+    "text": "giving",
+    "start": 51.1756,
+    "end": 51.4506
+  },
+  {
+    "text": "it",
+    "start": 51.5006,
+    "end": 51.5506
+  },
+  {
+    "text": "away.",
+    "start": 51.6006,
+    "end": 52.0915
+  },
+  {
+    "text": "Then",
+    "start": 52.5618,
+    "end": 52.6618
+  },
+  {
+    "text": "her",
+    "start": 52.7118,
+    "end": 52.7868
+  },
+  {
+    "text": "reflection",
+    "start": 52.8368,
+    "end": 53.3868
+  },
+  {
+    "text": "reached",
+    "start": 53.4368,
+    "end": 53.6868
+  },
+  {
+    "text": "out,",
+    "start": 53.7368,
+    "end": 54.2618
+  },
+  {
+    "text": "and",
+    "start": 54.3118,
+    "end": 54.3868
+  },
+  {
+    "text": "pressed",
+    "start": 54.4368,
+    "end": 54.7618
+  },
+  {
+    "text": "every",
+    "start": 54.8368,
+    "end": 55.0868
+  },
+  {
+    "text": "single",
+    "start": 55.1868,
+    "end": 55.5118
+  },
+  {
+    "text": "day.",
+    "start": 55.5618,
+    "end": 55.8897
+  },
+  {
+    "text": "Nina",
+    "start": 56.5359,
+    "end": 56.8109
+  },
+  {
+    "text": "has been",
+    "start": 56.8609,
+    "end": 57.3609
+  },
+  {
+    "text": "in the",
+    "start": 57.4109,
+    "end": 57.5859
+  },
+  {
+    "text": "mirror",
+    "start": 57.6609,
+    "end": 58.0359
+  },
+  {
+    "text": "ever",
+    "start": 58.0859,
+    "end": 58.2859
+  },
+  {
+    "text": "since.",
+    "start": 58.3859,
+    "end": 58.802
+  },
+  {
+    "text": "Otto",
+    "start": 59.392,
+    "end": 59.692
+  },
+  {
+    "text": "says",
+    "start": 59.742,
+    "end": 59.942
+  },
+  {
+    "text": "she's",
+    "start": 60.017,
+    "end": 60.367
+  },
+  {
+    "text": "never",
+    "start": 60.467,
+    "end": 60.692
+  },
+  {
+    "text": "been",
+    "start": 60.742,
+    "end": 60.892
+  },
+  {
+    "text": "lovelier.",
+    "start": 60.967,
+    "end": 61.5725
+  }
+]
