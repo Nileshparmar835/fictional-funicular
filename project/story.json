@@ -1,0 +1,194 @@
+[
+ {
+  "id": "hook",
+  "spoken": "At midnight, everyone on Earth got a number over their head.",
+  "speed": 1.1,
+  "pause": 0.16
+ },
+ {
+  "id": "pip",
+  "spoken": "My little brother Pip got a one.",
+  "speed": 1.04,
+  "pause": 0.3
+ },
+ {
+  "id": "own",
+  "spoken": "You couldn't see your own. Not even in a mirror.",
+  "speed": 1.1,
+  "pause": 0.2
+ },
+ {
+  "id": "news",
+  "spoken": "The news said it was days left.",
+  "speed": 1.1,
+  "pause": 0.14
+ },
+ {
+  "id": "save",
+  "spoken": "So I had until midnight to save him.",
+  "speed": 1.08,
+  "pause": 0.22
+ },
+ {
+  "id": "toast",
+  "spoken": "I unplugged the toaster. I hid the scissors. I wrapped him in every pillow we owned.",
+  "speed": 1.15,
+  "pause": 0.18
+ },
+ {
+  "id": "stare",
+  "spoken": "Pip didn't care. He just kept staring above my head.",
+  "speed": 1.08,
+  "pause": 0.2
+ },
+ {
+  "id": "ask",
+  "spoken": "What's mine? I asked. A big one, he said.",
+  "speed": 1.02,
+  "pause": 0.24
+ },
+ {
+  "id": "lie",
+  "spoken": "Pip is terrible at lying.",
+  "speed": 1.06,
+  "pause": 0.3
+ },
+ {
+  "id": "mid",
+  "spoken": "Midnight came. Pip was fine. His one didn't even move.",
+  "speed": 1.08,
+  "pause": 0.24
+ },
+ {
+  "id": "vale",
+  "spoken": "Then Missus Vale got lost in the storm. Her number was six.",
+  "speed": 1.12,
+  "pause": 0.2,
+  "labels": [
+   "Then",
+   "Mrs.",
+   "Vale",
+   "got",
+   "lost",
+   "in the",
+   "storm.",
+   "Her",
+   "number",
+   "was",
+   "six."
+  ]
+ },
+ {
+  "id": "six",
+  "spoken": "Exactly six people went out looking.",
+  "speed": 1.04,
+  "pause": 0.42
+ },
+ {
+  "id": "never",
+  "spoken": "It was never days.",
+  "speed": 1.0,
+  "pause": 0.3
+ },
+ {
+  "id": "count",
+  "spoken": "It was how many people would come looking for you.",
+  "speed": 1.02,
+  "pause": 0.34
+ },
+ {
+  "id": "me",
+  "spoken": "Pip's one was me.",
+  "speed": 0.98,
+  "pause": 0.5
+ },
+ {
+  "id": "again",
+  "spoken": "I ran upstairs. Pip, what's my number? Really?",
+  "speed": 1.14,
+  "pause": 0.2
+ },
+ {
+  "id": "drew",
+  "spoken": "He didn't say it. He drew it.",
+  "speed": 1.06,
+  "pause": 0.3
+ },
+ {
+  "id": "zero",
+  "spoken": "Zero.",
+  "speed": 0.95,
+  "pause": 0.55
+ },
+ {
+  "id": "door",
+  "spoken": "Then he pointed at my door. On Tuesday, I'd told him never to come looking for me.",
+  "speed": 1.1,
+  "pause": 0.22
+ },
+ {
+  "id": "does",
+  "spoken": "And Pip does what I say.",
+  "speed": 1.02,
+  "pause": 0.4
+ },
+ {
+  "id": "sorry",
+  "spoken": "I tore it down. I told him I was sorry.",
+  "speed": 1.06,
+  "pause": 0.28
+ },
+ {
+  "id": "think",
+  "spoken": "He thought about it for a very long time.",
+  "speed": 1.04,
+  "pause": 0.3,
+  "labels": [
+   "He",
+   "thought",
+   "about",
+   "it",
+   "for a",
+   "very",
+   "long",
+   "time."
+  ]
+ },
+ {
+  "id": "hide",
+  "spoken": "Then he grabbed his flashlight, and told me to go hide.",
+  "speed": 1.08,
+  "pause": 0.4
+ },
+ {
+  "id": "dark",
+  "spoken": "I've never waited so long in the dark.",
+  "speed": 1.0,
+  "pause": 0.55,
+  "labels": [
+   "I've",
+   "never",
+   "waited",
+   "so",
+   "long",
+   "in the",
+   "dark."
+  ]
+ },
+ {
+  "id": "found",
+  "spoken": "And I've never been so happy to be found.",
+  "speed": 0.98,
+  "pause": 2.1,
+  "labels": [
+   "And",
+   "I've",
+   "never",
+   "been",
+   "so",
+   "happy",
+   "to be",
+   "found."
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+{
+ "Leo":{"role":"older brother, narrator","coat":"#d9503c","hair":"#2b2233","prop":"hoodie, headphones","knows":"nothing about his own number"},
+ "Pip":{"role":"little brother, can see Leo's number","coat":"#4f8fe0","hair":"#e8782f","prop":"star pyjamas, cowlick, flashlight","knows":"Leo's number from the first midnight"},
+ "Mrs. Vale":{"role":"neighbour who gets lost","coat":"#8a5fb0","hair":"#e9e6ee","prop":"glasses, cardigan","number":6},
+ "Six searchers":{"role":"the six who come looking","prop":"raincoats and flashlights"}
+}

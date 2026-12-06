@@ -1,0 +1,152 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 3.29608,
+    "text": "At midnight, everyone on Earth got a number over their head."
+  },
+  {
+    "id": "pip",
+    "start": 3.45608,
+    "speech_end": 5.30663,
+    "text": "My little brother Pip got a one."
+  },
+  {
+    "id": "own",
+    "start": 5.60663,
+    "speech_end": 8.09171,
+    "text": "You couldn't see your own. Not even in a mirror."
+  },
+  {
+    "id": "news",
+    "start": 8.29171,
+    "speech_end": 10.0375,
+    "text": "The news said it was days left."
+  },
+  {
+    "id": "save",
+    "start": 10.1775,
+    "speech_end": 12.55971,
+    "text": "So I had until midnight to save him."
+  },
+  {
+    "id": "toast",
+    "start": 12.77971,
+    "speech_end": 17.61729,
+    "text": "I unplugged the toaster. I hid the scissors. I wrapped him in every pillow we owned."
+  },
+  {
+    "id": "stare",
+    "start": 17.79729,
+    "speech_end": 20.90071,
+    "text": "Pip didn't care. He just kept staring above my head."
+  },
+  {
+    "id": "ask",
+    "start": 21.10071,
+    "speech_end": 23.61512,
+    "text": "What's mine? I asked. A big one, he said."
+  },
+  {
+    "id": "lie",
+    "start": 23.85513,
+    "speech_end": 25.36404,
+    "text": "Pip is terrible at lying."
+  },
+  {
+    "id": "mid",
+    "start": 25.66404,
+    "speech_end": 28.90775,
+    "text": "Midnight came. Pip was fine. His one didn't even move."
+  },
+  {
+    "id": "vale",
+    "start": 29.14775,
+    "speech_end": 32.58154,
+    "text": "Then Missus Vale got lost in the storm. Her number was six."
+  },
+  {
+    "id": "six",
+    "start": 32.78154,
+    "speech_end": 34.99854,
+    "text": "Exactly six people went out looking."
+  },
+  {
+    "id": "never",
+    "start": 35.41854,
+    "speech_end": 36.76871,
+    "text": "It was never days."
+  },
+  {
+    "id": "count",
+    "start": 37.06871,
+    "speech_end": 39.58517,
+    "text": "It was how many people would come looking for you."
+  },
+  {
+    "id": "me",
+    "start": 39.92517,
+    "speech_end": 41.11792,
+    "text": "Pip's one was me."
+  },
+  {
+    "id": "again",
+    "start": 41.61792,
+    "speech_end": 44.35063,
+    "text": "I ran upstairs. Pip, what's my number? Really?"
+  },
+  {
+    "id": "drew",
+    "start": 44.55062,
+    "speech_end": 46.07929,
+    "text": "He didn't say it. He drew it."
+  },
+  {
+    "id": "zero",
+    "start": 46.37929,
+    "speech_end": 47.13008,
+    "text": "Zero."
+  },
+  {
+    "id": "door",
+    "start": 47.68008,
+    "speech_end": 52.36337,
+    "text": "Then he pointed at my door. On Tuesday, I'd told him never to come looking for me."
+  },
+  {
+    "id": "does",
+    "start": 52.58337,
+    "speech_end": 54.04546,
+    "text": "And Pip does what I say."
+  },
+  {
+    "id": "sorry",
+    "start": 54.44546,
+    "speech_end": 57.09133,
+    "text": "I tore it down. I told him I was sorry."
+  },
+  {
+    "id": "think",
+    "start": 57.37133,
+    "speech_end": 59.52675,
+    "text": "He thought about it for a very long time."
+  },
+  {
+    "id": "hide",
+    "start": 59.82675,
+    "speech_end": 62.93762,
+    "text": "Then he grabbed his flashlight, and told me to go hide."
+  },
+  {
+    "id": "dark",
+    "start": 63.33763,
+    "speech_end": 65.65112,
+    "text": "I've never waited so long in the dark."
+  },
+  {
+    "id": "found",
+    "start": 66.20113,
+    "speech_end": 68.63896,
+    "text": "And I've never been so happy to be found."
+  }
+]
