@@ -1,0 +1,20 @@
+01 hook         hook     speed 1.10 pause 0.16 voice am_michael  4.45s  3.1 w/s
+02 code         hit      speed 0.95 pause 0.55 voice am_michael  1.34s  2.2 w/s
+03 nobody       story    speed 1.06 pause 0.24 voice am_michael  3.34s  2.7 w/s
+04 book         story    speed 1.06 pause 0.24 voice am_michael  2.24s  3.6 w/s
+05 letter       reveal   speed 1.00 pause 0.40 voice am_michael  2.91s  2.7 w/s
+06 what         hit      speed 0.95 pause 0.55 voice am_michael  1.07s  2.8 w/s
+07 guess        rush     speed 1.15 pause 0.18 voice am_michael  2.94s  3.1 w/s
+08 dad          setup    speed 1.02 pause 0.36 voice am_michael  4.75s  2.5 w/s
+09 dark         story    speed 1.06 pause 0.24 voice am_michael  2.29s  3.5 w/s
+10 nothing      hit      speed 0.95 pause 0.55 voice am_michael  1.80s  1.7 w/s
+11 knock        story    speed 1.06 pause 0.24 voice am_michael  3.47s  3.7 w/s
+12 open         rush     speed 1.15 pause 0.18 voice am_michael  4.47s  2.7 w/s
+13 clue         reveal   speed 1.00 pause 0.40 voice am_michael  3.07s  3.3 w/s
+14 wife         confess  speed 0.97 pause 0.50 voice am_michael  3.47s  3.2 w/s
+15 gone         confess  speed 0.97 pause 0.50 voice am_michael  5.13s  3.1 w/s
+16 blink        twist    speed 0.98 pause 0.45 voice am_michael  3.88s  3.1 w/s
+17 cry          confess  speed 0.97 pause 0.50 voice am_michael  2.67s  3.0 w/s
+18 home         build    speed 1.04 pause 0.24 voice am_michael  5.44s  2.4 w/s
+19 back         final    speed 0.98 pause 2.10 voice am_michael  2.68s  3.0 w/s
+total 70.00s, speed std 0.062

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.45242,
+    "text": "Every night at nine forty-one, the porch light across the street blinked at me.",
+    "delivery": "hook",
+    "speed": 1.1,
+    "pause": 0.16
+  },
+  {
+    "id": "code",
+    "start": 4.61242,
+    "speech_end": 5.94888,
+    "text": "Short. Long. Short.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "nobody",
+    "start": 6.49887,
+    "speech_end": 9.83737,
+    "text": "Nobody else noticed. I counted it for forty nights.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "book",
+    "start": 10.07737,
+    "speech_end": 12.31575,
+    "text": "So I borrowed a book about Morse code.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "letter",
+    "start": 12.55575,
+    "speech_end": 15.47025,
+    "text": "Short, long, short. It spells the letter R.",
+    "delivery": "reveal",
+    "speed": 1.0,
+    "pause": 0.4
+  },
+  {
+    "id": "what",
+    "start": 15.87025,
+    "speech_end": 16.93742,
+    "text": "R for what?",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "guess",
+    "start": 17.48742,
+    "speech_end": 20.42363,
+    "text": "Run? Remember? Rescue? I tried every word I knew.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "dad",
+    "start": 20.60363,
+    "speech_end": 25.35637,
+    "text": "Dad works nights. He leaves at nine-thirty. I am alone until sunrise.",
+    "delivery": "setup",
+    "speed": 1.02,
+    "pause": 0.36
+  },
+  {
+    "id": "dark",
+    "start": 25.71637,
+    "speech_end": 28.01117,
+    "text": "Then one night, the light did not blink.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "nothing",
+    "start": 28.25117,
+    "speech_end": 30.05392,
+    "text": "Nine forty-one. Nothing.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "knock",
+    "start": 30.60392,
+    "speech_end": 34.07475,
+    "text": "I put on my coat, crossed the street, and knocked on his door.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "open",
+    "start": 34.31475,
+    "speech_end": 38.7895,
+    "text": "Mister Okoye opened the door slowly. He looked tired. He looked surprised.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "clue",
+    "start": 38.9695,
+    "speech_end": 42.03963,
+    "text": "Right here, he said. R means: I am right here.",
+    "delivery": "reveal",
+    "speed": 1.0,
+    "pause": 0.4
+  },
+  {
+    "id": "wife",
+    "start": 42.43962,
+    "speech_end": 45.91346,
+    "text": "My wife and I used it every night for forty years.",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "gone",
+    "start": 46.41346,
+    "speech_end": 51.54717,
+    "text": "She is gone now. But I noticed a girl in a lit window, alone, every night.",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "blink",
+    "start": 52.04717,
+    "speech_end": 55.92321,
+    "text": "So I blinked. So the street would know someone was right here.",
+    "delivery": "twist",
+    "speed": 0.98,
+    "pause": 0.45
+  },
+  {
+    "id": "cry",
+    "start": 56.37321,
+    "speech_end": 59.04721,
+    "text": "I did not say anything. I could not.",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "home",
+    "start": 59.54721,
+    "speech_end": 64.98317,
+    "text": "I walked home, climbed the stairs, and lifted my lamp. Short. Long. Short.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "back",
+    "start": 65.22317,
+    "speech_end": 67.90446,
+    "text": "Across the street, the porch light blinked back.",
+    "delivery": "final",
+    "speed": 0.98,
+    "pause": 2.1
+  }
+]

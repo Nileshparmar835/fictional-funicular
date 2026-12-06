@@ -1,0 +1,17 @@
+Full decode passed. H.264 720x1280 30 fps, AAC 48000 Hz. Video 70.033333 s, audio 70.004000 s. 2101 frames, archive CRC passed.
+46 shots, mean 1.52s, min 0.38s, max 2.52s.
+
+
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.1 LUFS
+
+  Loudness range:
+    LRA:         1.8 LU
+    Threshold: -34.1 LUFS
+    LRA low:   -15.0 LUFS
+    LRA high:  -13.1 LUFS
+
+  True peak:
+    Peak:       -2.4 dBFS
+WARN shortest shot 0.38s

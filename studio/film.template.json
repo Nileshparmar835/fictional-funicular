@@ -1,0 +1,19 @@
+{
+  "title": "TITLE",
+  "narrator": {"voice": "am_michael", "name": "Narrator"},
+  "music": {"key": 57, "start": "mystery"},
+  "accent": [],
+  "cast": {
+    "hero": {"name": "Hero", "role": "narrator", "coat": "#e8782f", "accent": "#ffe9a8", "hair": "#2b2233", "hairStyle": "short", "pattern": "hoodie", "size": 1.0},
+    "other": {"name": "Other", "role": "the person at the centre of the mystery", "coat": "#4a7a68", "accent": "#e8b04a", "hair": "#d8d8d8", "hairStyle": "neat", "pattern": "cardigan", "size": 1.0}
+  },
+  "places": {
+    "room": {"kind": "bedroom", "time": "night"},
+    "outside": {"kind": "street", "time": "night"}
+  },
+  "beats": [
+    {"id": "hook", "spoken": "Replace this with a first line that is already strange.", "place": "room", "who": ["hero"], "mood": ["think", "surprise"], "pose": "chin", "energy": 2, "style": "intimate", "music": "mystery"},
+    {"id": "turn", "spoken": "Then the rule showed its hidden clause.", "place": "outside", "who": ["hero", "other"], "mood": "calm", "energy": 2, "style": "calm", "clue": true},
+    {"id": "end", "spoken": "And the last image paid it all off.", "place": "room", "who": ["hero"], "mood": "smile", "pose": "cheer", "energy": 1, "style": "wide", "music": "triumph", "delivery": "final", "flash": true}
+  ]
+}

@@ -1,25 +1,28 @@
 # Director's instructions - every new video in this repo
 
-The master example is **project/** ("The Number Above My Brother", 70.8 s, 25 narration beats, 54 shots, 720x1280, 30 fps).
-Every future video must be made the same way and feel like it: a tense first-person mystery or twist told by one
-expressive English male Kokoro narrator over dimensional Three.js toon-outlined characters, fast cuts, big captions and a
-final visual consequence. **Read docs/Playbook.md before doing anything.** It holds the exact recipe and numbers.
+The finished master example is **project/** ("The Number Above My Brother", 70.8 s, 25 beats, 54 shots, 720x1280, 30 fps, hand-coded).
+The normal way to make a new film is the data-driven **studio/** engine, which reproduces that style from one `film.json`
+(proved on `episodes/The-Porch-Light`). Every video must feel like the master: a tense first-person mystery or twist told by
+one expressive English male Kokoro narrator over dimensional toon-outlined 3D characters, fast cuts, big captions, a
+silent-music clue and a final visual consequence. **Read docs/Playbook.md (style, numbers) and docs/FilmSpec.md (format) first.**
 
 ## Rules
 1. A title or topic from the user = finish the whole film (script, cast, storyboard, MP4, preview sheet, frame archive).
-   Show script + numbered storyboard first, self-review, repair, then deliver. Never stop at a plan.
-2. Scaffold with `python new_video.py "Title"` -> `episodes/<Title>/`. Work only inside that folder. Never edit project/.
-3. Local only: Kokoro INT8 (am_michael), Three.js in headless Chromium (Playwright), NumPy-synthesized music/effects,
-   FFmpeg. No web research, no metered APIs, no copied dialogue, no cloned voices (never claim a voice clone).
-4. Voice must be expressive: follow "Expressive voice recipe" in docs/Playbook.md (per-line speed 0.95-1.15, pauses
-   0.14-0.55 s, 2.1 s hold on the last line, short lines, punctuation-driven stress). Audition lines with
-   `python tools/voice_lab.py` before freezing the script. Listen for clipped endings and mangled names.
-5. Write new characters, sets, props and blocking in code (stage/rig.js, sets.js, shots.js, plan.py, sound.py). Changing
-   only the narration is not a new video.
-6. Open on a visual question in line 1, escalate with a rule/reveal, add a false answer then a true one, put the emotional
-   turn on the narrator, keep music silent through the key clue, end on a visual consequence (see Playbook).
-7. Portrait 720x1280, 30 fps, H.264 crf 23 + AAC, -14 LUFS, true peak <= -1.5 dBFS. Run verify.py. Check preview sheet
-   frames for clipped faces/props/captions and repair by shot number before the full render.
-8. No on-screen "fiction"/disclaimer label unless the user asks. Use the user's reference videos (project/refs) only as
-   study material; never publish or redistribute them as your own.
+   Show script + numbered storyboard first, self-review, repair by shot number, then deliver. Never stop at a plan.
+2. `python new_video.py "Title"` -> `episodes/<Title>/film.json`. Write hooks.md (10 first lines, pick one), fill film.json,
+   then `python studio/make_video.py episodes/<Title>/film.json` (voice + storyboard preview) and review `output/Storyboard.jpg`,
+   `output/VoiceReport.txt` and `output/Cast.jpg`. Repair film.json (or per-cut `shots` overrides), then `... --full`.
+   Never edit project/. Use `--classic` only if a film needs custom 3D code that the prop/room library lacks; prefer adding
+   a prop to studio/stage/kit/props.js or a room kind to rooms.js.
+3. Local only: Kokoro INT8, Three.js in headless Chromium (Playwright), NumPy-synthesized music/effects, FFmpeg. No web
+   research, no metered APIs, no copied dialogue, no cloned voices (never claim a voice clone). Setup: `./setup.sh`.
+4. Voice must be expressive: give every beat a `delivery` (or let it auto-pick), vary speed 0.95-1.15 and pauses 0.14-0.55 s,
+   hold about 2 s after the last line, one idea per line, spell numbers and names as they should sound. Audition lines with
+   `python tools/voice_lab.py`. Read output/VoiceReport.txt; fix monotone warnings. Listen for clipped endings.
+5. Open on a visual question in line 1, escalate with a rule/reveal, add a false answer then a true one, put the emotional
+   turn on the narrator, mark the key clue `"clue": true` (music silent), end on a visual consequence (see Playbook section 2).
+6. Portrait 720x1280, 30 fps, H.264 crf 23 + AAC, -14 LUFS, true peak <= -1.5 dBFS. finish.py runs the QA and writes output/QA.txt.
+   Mean shot length should be 1.0-1.6 s. Check the storyboard for clipped faces, empty frames, captions over faces.
+7. Every film needs its own characters, places and props in film.json; do not reuse another film's cast and story.
+8. No on-screen "fiction"/disclaimer label unless the user asks. project/refs are study material only.
 9. Deliver: MP4 + numbered preview sheet (+ script, SRT, stems, frame archive if asked). Report real test results.

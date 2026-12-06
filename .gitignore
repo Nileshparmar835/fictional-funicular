@@ -1,3 +1,11 @@
-.venv/
+.venv
 __pycache__/
 *.pyc
+episodes/*/output/frames/
+episodes/*/output/board/
+episodes/*/output/probe*
+episodes/*/output/Film.mp4
+episodes/*/output/*.wav
+episodes/*/Demo-Frames.zip
+episodes/*/run.log
+episodes/*/render.log

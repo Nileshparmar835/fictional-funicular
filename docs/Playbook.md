@@ -3,18 +3,18 @@
 Master example: `project/` (output/Brother.mp4, output/Storyboard.jpg, story.json, plan.py, stage/shots.js, sound.py).
 Everything below is distilled from how that film was made. Follow it for every new title.
 
-## 0. Quick start
+## 0. Quick start (studio route, no JavaScript)
 ```sh
-./setup.sh                              # once: venv, pinned packages, Chromium
-python new_video.py "The Last Ticket"   # creates episodes/The-Last-Ticket/ (shared models/refs/viewer/assets are symlinks)
-cd episodes/The-Last-Ticket
-# write hooks.md, BRIEF.md, cast.json, story.json  -> audition voice -> python build.py --voice --preview
-# write stage/rig.js, sets.js, shots.js, plan.py (CUTS/NAMES), sound.py -> python build.py
+./setup.sh                                   # once: venv, pinned packages, Chromium
+python new_video.py "The Last Ticket"        # creates episodes/The-Last-Ticket/film.json
+# write hooks.md, then fill film.json (cast, places, beats; see docs/FilmSpec.md and episodes/The-Porch-Light/film.json)
+python studio/make_video.py episodes/The-Last-Ticket/film.json          # voice + automatic shots + Cast.jpg + numbered Storyboard.jpg (about 2 min)
+python studio/make_video.py episodes/The-Last-Ticket/film.json --full   # sound, every frame (~0.45 s each), encode, QA (about 20 min)
 ```
-`build.py --voice --preview` = Kokoro narration + captions + numbered storyboard + cast sheet only (fast, ~1.5 min).
-`build.py` = also synth sound, render every frame (~0.6 s/frame, 2,100 frames ~ 25 min), encode, frame archive, verify.
-Run build.py with a Python that has the requirements (setup.sh installs them in .venv; `.venv/bin/python build.py`).
-Outputs: `output/Film.mp4`, `output/Film.srt`, `output/Script.md`, `output/Storyboard.jpg`, `output/Cast.jpg`, `Demo-Frames.zip`, stems.
+If the render is interrupted, `python studio/render.py --full` (run in the episode folder) resumes where it stopped, then
+`python studio/make_video.py <film.json> --steps finish`.
+Outputs: `output/<Title>.mp4`, `Storyboard.jpg`, `Cast.jpg`, `Script.md`, `Film.srt`, stems, `VoiceReport.txt`, `QA.txt`, `Demo-Frames.zip`.
+`python new_video.py "Title" --classic` copies the hand-coded master pipeline instead (project/), for films that need custom 3D code.
 
 ## 1. What the video is
 - 55-75 s, portrait 720x1280, 30 fps, one first-person male narrator (Kokoro am_michael) telling a mystery/twist with
