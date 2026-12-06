@@ -1,0 +1,882 @@
+[
+  {
+    "text": "Every",
+    "start": 0.0248,
+    "end": 0.1748
+  },
+  {
+    "text": "night",
+    "start": 0.2248,
+    "end": 0.4998
+  },
+  {
+    "text": "at",
+    "start": 0.5498,
+    "end": 0.5998
+  },
+  {
+    "text": "nine",
+    "start": 0.6498,
+    "end": 0.8748
+  },
+  {
+    "text": "forty-one,",
+    "start": 0.9248,
+    "end": 2.0498
+  },
+  {
+    "text": "the",
+    "start": 2.0998,
+    "end": 2.1498
+  },
+  {
+    "text": "porch",
+    "start": 2.1998,
+    "end": 2.6248
+  },
+  {
+    "text": "light",
+    "start": 2.7248,
+    "end": 3.0248
+  },
+  {
+    "text": "across",
+    "start": 3.0748,
+    "end": 3.3748
+  },
+  {
+    "text": "the",
+    "start": 3.3998,
+    "end": 3.4498
+  },
+  {
+    "text": "street",
+    "start": 3.4998,
+    "end": 4.1498
+  },
+  {
+    "text": "blinked",
+    "start": 4.2498,
+    "end": 4.4998
+  },
+  {
+    "text": "at",
+    "start": 4.5498,
+    "end": 4.5998
+  },
+  {
+    "text": "me.",
+    "start": 4.6248,
+    "end": 4.799
+  },
+  {
+    "text": "Short.",
+    "start": 5.0518,
+    "end": 5.3768
+  },
+  {
+    "text": "Long.",
+    "start": 5.4268,
+    "end": 5.7268
+  },
+  {
+    "text": "Short.",
+    "start": 5.8018,
+    "end": 6.2073
+  },
+  {
+    "text": "Nobody",
+    "start": 6.8115,
+    "end": 7.1865
+  },
+  {
+    "text": "else",
+    "start": 7.2615,
+    "end": 7.5115
+  },
+  {
+    "text": "noticed.",
+    "start": 7.5615,
+    "end": 8.6865
+  },
+  {
+    "text": "I",
+    "start": 8.7365,
+    "end": 8.7865
+  },
+  {
+    "text": "counted",
+    "start": 8.8365,
+    "end": 9.1115
+  },
+  {
+    "text": "it",
+    "start": 9.1365,
+    "end": 9.2615
+  },
+  {
+    "text": "for",
+    "start": 9.3115,
+    "end": 9.4115
+  },
+  {
+    "text": "forty",
+    "start": 9.4615,
+    "end": 9.6365
+  },
+  {
+    "text": "nights.",
+    "start": 9.6615,
+    "end": 10.0421
+  },
+  {
+    "text": "So",
+    "start": 10.3565,
+    "end": 10.4565
+  },
+  {
+    "text": "I",
+    "start": 10.4815,
+    "end": 10.5315
+  },
+  {
+    "text": "borrowed",
+    "start": 10.5815,
+    "end": 10.8565
+  },
+  {
+    "text": "a",
+    "start": 10.8815,
+    "end": 10.9065
+  },
+  {
+    "text": "book",
+    "start": 10.9565,
+    "end": 11.5815
+  },
+  {
+    "text": "about",
+    "start": 11.6815,
+    "end": 11.8315
+  },
+  {
+    "text": "Morse",
+    "start": 11.8815,
+    "end": 12.0815
+  },
+  {
+    "text": "code.",
+    "start": 12.1315,
+    "end": 12.5092
+  },
+  {
+    "text": "Short,",
+    "start": 12.842,
+    "end": 13.192
+  },
+  {
+    "text": "long,",
+    "start": 13.242,
+    "end": 13.542
+  },
+  {
+    "text": "short.",
+    "start": 13.617,
+    "end": 13.994
+  },
+  {
+    "text": "It",
+    "start": 14.2128,
+    "end": 14.3128
+  },
+  {
+    "text": "spells",
+    "start": 14.3878,
+    "end": 14.8378
+  },
+  {
+    "text": "the",
+    "start": 14.8878,
+    "end": 14.9378
+  },
+  {
+    "text": "letter",
+    "start": 14.9878,
+    "end": 15.2628
+  },
+  {
+    "text": "R.",
+    "start": 15.3128,
+    "end": 15.6333
+  },
+  {
+    "text": "R",
+    "start": 16.1226,
+    "end": 16.3476
+  },
+  {
+    "text": "for",
+    "start": 16.3976,
+    "end": 16.5226
+  },
+  {
+    "text": "what?",
+    "start": 16.5726,
+    "end": 16.9592
+  },
+  {
+    "text": "Run?",
+    "start": 17.5249,
+    "end": 17.7499
+  },
+  {
+    "text": "Remember?",
+    "start": 17.7749,
+    "end": 18.4499
+  },
+  {
+    "text": "Rescue?",
+    "start": 18.4999,
+    "end": 19.4249
+  },
+  {
+    "text": "I",
+    "start": 19.4749,
+    "end": 19.5249
+  },
+  {
+    "text": "tried",
+    "start": 19.5749,
+    "end": 19.8249
+  },
+  {
+    "text": "every",
+    "start": 19.8999,
+    "end": 20.0749
+  },
+  {
+    "text": "word",
+    "start": 20.1249,
+    "end": 20.2999
+  },
+  {
+    "text": "I",
+    "start": 20.3499,
+    "end": 20.4249
+  },
+  {
+    "text": "knew.",
+    "start": 20.4499,
+    "end": 20.6671
+  },
+  {
+    "text": "Dad works",
+    "start": 20.9108,
+    "end": 21.1608
+  },
+  {
+    "text": "nights.",
+    "start": 21.2108,
+    "end": 21.4608
+  },
+  {
+    "text": "He",
+    "start": 21.5108,
+    "end": 22.4858
+  },
+  {
+    "text": "leaves",
+    "start": 22.5358,
+    "end": 22.6108
+  },
+  {
+    "text": "at",
+    "start": 22.6608,
+    "end": 22.9608
+  },
+  {
+    "text": "nine-thirty.",
+    "start": 23.0108,
+    "end": 23.0608
+  },
+  {
+    "text": "I",
+    "start": 23.1108,
+    "end": 24.2108
+  },
+  {
+    "text": "am",
+    "start": 24.2858,
+    "end": 24.4608
+  },
+  {
+    "text": "alone",
+    "start": 24.5108,
+    "end": 24.9858
+  },
+  {
+    "text": "until",
+    "start": 25.0608,
+    "end": 25.3108
+  },
+  {
+    "text": "sunrise.",
+    "start": 25.3608,
+    "end": 25.9789
+  },
+  {
+    "text": "Then one",
+    "start": 26.3805,
+    "end": 26.4805
+  },
+  {
+    "text": "night,",
+    "start": 26.5055,
+    "end": 26.6055
+  },
+  {
+    "text": "the",
+    "start": 26.6305,
+    "end": 27.3805
+  },
+  {
+    "text": "light",
+    "start": 27.4305,
+    "end": 27.4805
+  },
+  {
+    "text": "did",
+    "start": 27.5305,
+    "end": 27.8055
+  },
+  {
+    "text": "not",
+    "start": 27.8555,
+    "end": 28.1055
+  },
+  {
+    "text": "blink.",
+    "start": 28.1555,
+    "end": 28.4959
+  },
+  {
+    "text": "Nine",
+    "start": 28.8028,
+    "end": 29.0778
+  },
+  {
+    "text": "forty-one.",
+    "start": 29.1528,
+    "end": 30.1028
+  },
+  {
+    "text": "Nothing.",
+    "start": 30.1778,
+    "end": 30.6249
+  },
+  {
+    "text": "I",
+    "start": 31.2065,
+    "end": 31.2565
+  },
+  {
+    "text": "put",
+    "start": 31.3065,
+    "end": 31.4065
+  },
+  {
+    "text": "on",
+    "start": 31.4315,
+    "end": 31.5065
+  },
+  {
+    "text": "my",
+    "start": 31.5315,
+    "end": 31.6065
+  },
+  {
+    "text": "coat,",
+    "start": 31.6565,
+    "end": 32.3315
+  },
+  {
+    "text": "crossed",
+    "start": 32.3815,
+    "end": 32.6565
+  },
+  {
+    "text": "the",
+    "start": 32.6815,
+    "end": 32.7315
+  },
+  {
+    "text": "street,",
+    "start": 32.7565,
+    "end": 33.6815
+  },
+  {
+    "text": "and",
+    "start": 33.7315,
+    "end": 33.8065
+  },
+  {
+    "text": "knocked",
+    "start": 33.8565,
+    "end": 34.1565
+  },
+  {
+    "text": "on",
+    "start": 34.1815,
+    "end": 34.2565
+  },
+  {
+    "text": "his",
+    "start": 34.2815,
+    "end": 34.3565
+  },
+  {
+    "text": "door.",
+    "start": 34.4065,
+    "end": 34.7431
+  },
+  {
+    "text": "Mister",
+    "start": 35.0153,
+    "end": 35.2153
+  },
+  {
+    "text": "Okoye",
+    "start": 35.2653,
+    "end": 35.6653
+  },
+  {
+    "text": "opened",
+    "start": 35.7403,
+    "end": 35.9653
+  },
+  {
+    "text": "the",
+    "start": 35.9903,
+    "end": 36.0403
+  },
+  {
+    "text": "door",
+    "start": 36.0653,
+    "end": 36.2403
+  },
+  {
+    "text": "slowly.",
+    "start": 36.2903,
+    "end": 37.3403
+  },
+  {
+    "text": "He",
+    "start": 37.3903,
+    "end": 37.4653
+  },
+  {
+    "text": "looked",
+    "start": 37.4903,
+    "end": 37.6653
+  },
+  {
+    "text": "tired.",
+    "start": 37.7153,
+    "end": 38.6653
+  },
+  {
+    "text": "He",
+    "start": 38.7153,
+    "end": 38.7903
+  },
+  {
+    "text": "looked",
+    "start": 38.8153,
+    "end": 39.0153
+  },
+  {
+    "text": "surprised.",
+    "start": 39.0653,
+    "end": 39.6459
+  },
+  {
+    "text": "Right",
+    "start": 39.8648,
+    "end": 40.0898
+  },
+  {
+    "text": "here,",
+    "start": 40.1398,
+    "end": 40.4648
+  },
+  {
+    "text": "he",
+    "start": 40.5148,
+    "end": 40.5898
+  },
+  {
+    "text": "said.",
+    "start": 40.6398,
+    "end": 40.9468
+  },
+  {
+    "text": "R means:",
+    "start": 41.1817,
+    "end": 41.3567
+  },
+  {
+    "text": "I",
+    "start": 41.4067,
+    "end": 42.1067
+  },
+  {
+    "text": "am",
+    "start": 42.1567,
+    "end": 42.3567
+  },
+  {
+    "text": "right",
+    "start": 42.4067,
+    "end": 42.6067
+  },
+  {
+    "text": "here.",
+    "start": 42.6567,
+    "end": 42.9333
+  },
+  {
+    "text": "My",
+    "start": 43.3683,
+    "end": 43.5183
+  },
+  {
+    "text": "wife",
+    "start": 43.5683,
+    "end": 43.8433
+  },
+  {
+    "text": "and",
+    "start": 43.8933,
+    "end": 43.9683
+  },
+  {
+    "text": "I",
+    "start": 44.0683,
+    "end": 44.6183
+  },
+  {
+    "text": "used",
+    "start": 44.7433,
+    "end": 45.0183
+  },
+  {
+    "text": "it",
+    "start": 45.0683,
+    "end": 45.4433
+  },
+  {
+    "text": "every",
+    "start": 45.5433,
+    "end": 45.7933
+  },
+  {
+    "text": "night",
+    "start": 45.8433,
+    "end": 46.2933
+  },
+  {
+    "text": "for",
+    "start": 46.3683,
+    "end": 46.4683
+  },
+  {
+    "text": "forty",
+    "start": 46.5183,
+    "end": 46.7933
+  },
+  {
+    "text": "years.",
+    "start": 46.8433,
+    "end": 47.2413
+  },
+  {
+    "text": "She",
+    "start": 47.8341,
+    "end": 47.9341
+  },
+  {
+    "text": "is",
+    "start": 47.9591,
+    "end": 48.0591
+  },
+  {
+    "text": "gone",
+    "start": 48.1091,
+    "end": 48.3341
+  },
+  {
+    "text": "now.",
+    "start": 48.3841,
+    "end": 48.7523
+  },
+  {
+    "text": "But",
+    "start": 48.9662,
+    "end": 49.0662
+  },
+  {
+    "text": "I",
+    "start": 49.1162,
+    "end": 49.2162
+  },
+  {
+    "text": "noticed",
+    "start": 49.2662,
+    "end": 49.6412
+  },
+  {
+    "text": "a",
+    "start": 49.6662,
+    "end": 49.6912
+  },
+  {
+    "text": "girl",
+    "start": 49.7412,
+    "end": 50.1912
+  },
+  {
+    "text": "in",
+    "start": 50.2662,
+    "end": 50.3412
+  },
+  {
+    "text": "a",
+    "start": 50.3662,
+    "end": 50.4162
+  },
+  {
+    "text": "lit",
+    "start": 50.4662,
+    "end": 50.6662
+  },
+  {
+    "text": "window,",
+    "start": 50.7412,
+    "end": 51.9912
+  },
+  {
+    "text": "alone,",
+    "start": 52.0662,
+    "end": 52.9912
+  },
+  {
+    "text": "every",
+    "start": 53.0412,
+    "end": 53.2912
+  },
+  {
+    "text": "night.",
+    "start": 53.3412,
+    "end": 53.7456
+  },
+  {
+    "text": "So",
+    "start": 54.345,
+    "end": 54.445
+  },
+  {
+    "text": "I",
+    "start": 54.495,
+    "end": 54.595
+  },
+  {
+    "text": "blinked.",
+    "start": 54.645,
+    "end": 55.1373
+  },
+  {
+    "text": "So",
+    "start": 55.4507,
+    "end": 55.5757
+  },
+  {
+    "text": "the",
+    "start": 55.6007,
+    "end": 55.6757
+  },
+  {
+    "text": "street",
+    "start": 55.7507,
+    "end": 56.2257
+  },
+  {
+    "text": "would",
+    "start": 56.3007,
+    "end": 56.4507
+  },
+  {
+    "text": "know",
+    "start": 56.5257,
+    "end": 56.7257
+  },
+  {
+    "text": "someone",
+    "start": 56.8007,
+    "end": 57.6507
+  },
+  {
+    "text": "was",
+    "start": 57.7257,
+    "end": 57.8757
+  },
+  {
+    "text": "right",
+    "start": 57.9257,
+    "end": 58.1507
+  },
+  {
+    "text": "here.",
+    "start": 58.2007,
+    "end": 58.4744
+  },
+  {
+    "text": "I did",
+    "start": 58.9799,
+    "end": 59.0549
+  },
+  {
+    "text": "not",
+    "start": 59.1049,
+    "end": 59.5049
+  },
+  {
+    "text": "say",
+    "start": 59.5549,
+    "end": 59.7799
+  },
+  {
+    "text": "anything.",
+    "start": 59.8549,
+    "end": 60.2898
+  },
+  {
+    "text": "I",
+    "start": 60.5479,
+    "end": 60.6479
+  },
+  {
+    "text": "could",
+    "start": 60.6979,
+    "end": 60.8479
+  },
+  {
+    "text": "not.",
+    "start": 60.8979,
+    "end": 61.3677
+  },
+  {
+    "text": "I",
+    "start": 61.9175,
+    "end": 62.0175
+  },
+  {
+    "text": "walked",
+    "start": 62.0675,
+    "end": 62.2925
+  },
+  {
+    "text": "home,",
+    "start": 62.3425,
+    "end": 63.0675
+  },
+  {
+    "text": "climbed",
+    "start": 63.1175,
+    "end": 63.3925
+  },
+  {
+    "text": "the",
+    "start": 63.4175,
+    "end": 63.4675
+  },
+  {
+    "text": "stairs,",
+    "start": 63.5175,
+    "end": 64.5175
+  },
+  {
+    "text": "and",
+    "start": 64.5675,
+    "end": 64.6425
+  },
+  {
+    "text": "lifted",
+    "start": 64.6925,
+    "end": 64.9675
+  },
+  {
+    "text": "my",
+    "start": 64.9925,
+    "end": 65.1425
+  },
+  {
+    "text": "lamp.",
+    "start": 65.1925,
+    "end": 65.5405
+  },
+  {
+    "text": "Short.",
+    "start": 65.8235,
+    "end": 66.3388
+  },
+  {
+    "text": "Long.",
+    "start": 66.5879,
+    "end": 67.0961
+  },
+  {
+    "text": "Short.",
+    "start": 67.379,
+    "end": 67.8944
+  },
+  {
+    "text": "Across",
+    "start": 68.1737,
+    "end": 68.5238
+  },
+  {
+    "text": "the",
+    "start": 68.5738,
+    "end": 68.6238
+  },
+  {
+    "text": "street,",
+    "start": 68.6737,
+    "end": 69.5487
+  },
+  {
+    "text": "the",
+    "start": 69.5987,
+    "end": 69.6488
+  },
+  {
+    "text": "porch",
+    "start": 69.6988,
+    "end": 69.9988
+  },
+  {
+    "text": "light",
+    "start": 70.0487,
+    "end": 70.3238
+  },
+  {
+    "text": "blinked",
+    "start": 70.3988,
+    "end": 70.6737
+  },
+  {
+    "text": "back.",
+    "start": 70.7237,
+    "end": 71.0795
+  }
+]

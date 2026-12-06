@@ -1,0 +1,20 @@
+01 hook         hook     speed 1.41 pause 0.16 voice af_nicole  4.80s  2.9 w/s
+02 code         hit      speed 1.22 pause 0.55 voice af_nicole  1.25s  2.4 w/s
+03 nobody       story    speed 1.36 pause 0.24 voice af_nicole  3.28s  2.7 w/s
+04 book         story    speed 1.36 pause 0.24 voice af_nicole  2.23s  3.6 w/s
+05 letter       reveal   speed 1.28 pause 0.40 voice af_nicole  2.88s  2.8 w/s
+06 what         hit      speed 1.22 pause 0.55 voice af_nicole  0.93s  3.2 w/s
+07 guess        rush     speed 1.47 pause 0.18 voice af_nicole  3.16s  2.9 w/s
+08 dad          setup    speed 1.31 pause 0.36 voice af_nicole  5.13s  2.3 w/s
+09 dark         story    speed 1.36 pause 0.24 voice af_nicole  2.16s  3.7 w/s
+10 nothing      hit      speed 1.22 pause 0.55 voice af_nicole  1.89s  1.6 w/s
+11 knock        story    speed 1.36 pause 0.24 voice af_nicole  3.57s  3.6 w/s
+12 open         rush     speed 1.47 pause 0.18 voice af_nicole  4.66s  2.6 w/s
+13 clue         reveal   speed 1.28 pause 0.40 voice af_nicole  3.11s  3.2 w/s
+14 wife         confess  speed 1.24 pause 0.50 voice af_nicole  3.91s  2.8 w/s
+15 gone         confess  speed 1.24 pause 0.50 voice af_nicole  6.00s  2.7 w/s
+16 blink        twist    speed 1.25 pause 0.45 voice af_nicole  4.23s  2.8 w/s
+17 cry          confess  speed 1.24 pause 0.50 voice af_nicole  2.44s  3.3 w/s
+18 home         build    speed 1.33 pause 0.24 voice af_nicole  6.03s  2.2 w/s
+19 back         final    speed 1.25 pause 2.10 voice af_nicole  2.95s  2.7 w/s
+total 73.18s, speed std 0.079

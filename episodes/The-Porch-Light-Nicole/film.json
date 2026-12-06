@@ -1,0 +1,756 @@
+{
+ "title": "The Light That Said Right Here (Nicole)",
+ "narrator": {
+  "voice": "af_nicole",
+  "name": "Maya"
+ },
+ "music": {
+  "key": 57,
+  "start": "mystery"
+ },
+ "accent": [
+  "R",
+  "Right",
+  "here",
+  "forty",
+  "blinked"
+ ],
+ "cast": {
+  "maya": {
+   "name": "Maya",
+   "role": "narrator, thirteen",
+   "coat": "#e8782f",
+   "accent": "#ffe9a8",
+   "hair": "#2b2233",
+   "hairStyle": "ponytail",
+   "pattern": "hoodie",
+   "blush": true,
+   "size": 0.95
+  },
+  "okoye": {
+   "name": "Mr. Okoye",
+   "role": "neighbour with the porch light",
+   "coat": "#4a7a68",
+   "accent": "#e8b04a",
+   "hair": "#d8d8d8",
+   "hairStyle": "neat",
+   "pattern": "cardigan",
+   "elder": true,
+   "size": 1.0
+  }
+ },
+ "places": {
+  "bedroom": {
+   "kind": "bedroom",
+   "time": "night",
+   "door": false,
+   "window": {
+    "x": 0.9
+   },
+   "palette": {
+    "wall": "#4a5a8a",
+    "motif": "#9fb4e6"
+   },
+   "props": [
+    {
+     "p": "bed",
+     "x": -1.9,
+     "z": -0.8
+    },
+    {
+     "p": "lamp",
+     "x": -0.7,
+     "z": -1.45,
+     "id": "lamp",
+     "color": "#ffbd78"
+    },
+    {
+     "p": "desk",
+     "x": -0.1,
+     "z": -1.3
+    },
+    {
+     "p": "book",
+     "x": 0.2,
+     "y": 0.82,
+     "z": -1.3,
+     "id": "book",
+     "color": "#d6303c"
+    },
+    {
+     "p": "clock",
+     "x": 2.3,
+     "z": -1.78,
+     "h": 9,
+     "m": 41
+    },
+    {
+     "p": "rug",
+     "x": 0.3,
+     "z": 0.7,
+     "color": "#b8486a"
+    },
+    {
+     "p": "poster",
+     "x": -2.8,
+     "z": -1.78,
+     "text": "?",
+     "color": "#2f6fd0"
+    }
+   ]
+  },
+  "yard": {
+   "kind": "yard",
+   "time": "night",
+   "ground": "#2a3d3a",
+   "props": [
+    {
+     "p": "house",
+     "x": 0,
+     "z": -3.5,
+     "h": 3.2,
+     "w": 3.4,
+     "color": "#6a5a88"
+    },
+    {
+     "p": "door",
+     "x": -0.5,
+     "z": -3.16,
+     "color": "#c4603f"
+    },
+    {
+     "p": "lantern",
+     "x": 0.8,
+     "y": 1.9,
+     "z": -3.05,
+     "id": "porch",
+     "s": 2.6
+    },
+    {
+     "p": "fence",
+     "x": 0,
+     "z": -1.2,
+     "n": 18
+    },
+    {
+     "p": "tree",
+     "x": -3.4,
+     "z": -2.5
+    },
+    {
+     "p": "mailbox",
+     "x": 2.6,
+     "z": -0.9
+    },
+    {
+     "p": "streetlamp",
+     "x": 3.2,
+     "z": -2.0
+    }
+   ]
+  },
+  "library": {
+   "kind": "classroom",
+   "time": "day",
+   "palette": {
+    "wall": "#c8b890",
+    "motif": "#e8dcb8"
+   },
+   "props": [
+    {
+     "p": "shelf",
+     "x": -2.3,
+     "z": -1.5
+    },
+    {
+     "p": "shelf",
+     "x": 2.3,
+     "z": -1.5
+    },
+    {
+     "p": "table",
+     "x": 0,
+     "z": -0.2,
+     "w": 1.6
+    },
+    {
+     "p": "book",
+     "x": 0.1,
+     "y": 0.8,
+     "z": -0.2,
+     "id": "book",
+     "color": "#2f6fd0"
+    },
+    {
+     "p": "clock",
+     "x": 0,
+     "z": -1.78,
+     "h": 3,
+     "m": 15
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "spoken": "Every night at nine forty-one, the porch light across the street blinked at me.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "stand": {
+    "maya": {
+     "x": 0.3,
+     "z": 0.4,
+     "face": 0.4
+    }
+   },
+   "mood": [
+    "think",
+    "surprise"
+   ],
+   "pose": "chin",
+   "energy": 2,
+   "style": "intimate",
+   "clock": [
+    9,
+    41
+   ],
+   "music": "mystery",
+   "pill": "9:41 PM"
+  },
+  {
+   "id": "code",
+   "spoken": "Short. Long. Short.",
+   "place": "yard",
+   "who": [
+    "okoye"
+   ],
+   "stand": {
+    "okoye": {
+     "x": 0.0,
+     "z": -1.9,
+     "face": "cam"
+    }
+   },
+   "mood": "calm",
+   "pose": "rest",
+   "energy": 3,
+   "target": 0.3,
+   "cam": [
+    "wide",
+    "insert",
+    "insert"
+   ],
+   "insert": [
+    "porch",
+    "porch"
+   ],
+   "focus": "okoye",
+   "world": [
+    {
+     "type": "item",
+     "id": "porch",
+     "show": true,
+     "chunk": 0
+    },
+    {
+     "type": "item",
+     "id": "porch",
+     "show": true,
+     "chunk": 1
+    },
+    {
+     "type": "item",
+     "id": "porch",
+     "show": false,
+     "chunk": 2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.3
+    },
+    {
+     "name": "click",
+     "at": 0.85
+    },
+    {
+     "name": "click",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": "nobody",
+   "spoken": "Nobody else noticed. I counted it for forty nights.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "mood": [
+    "calm",
+    "think"
+   ],
+   "pose": [
+    "rest",
+    "hold"
+   ],
+   "energy": 2,
+   "style": "calm"
+  },
+  {
+   "id": "book",
+   "spoken": "So I borrowed a book about Morse code.",
+   "place": "library",
+   "who": [
+    "maya"
+   ],
+   "stand": {
+    "maya": {
+     "x": 0.0,
+     "z": 0.8,
+     "face": 0
+    }
+   },
+   "mood": "smile",
+   "pose": "hold",
+   "energy": 2,
+   "style": "calm",
+   "insert": [
+    "book"
+   ],
+   "music": "wonder",
+   "delivery": "story"
+  },
+  {
+   "id": "letter",
+   "spoken": "Short, long, short. It spells the letter R.",
+   "place": "library",
+   "who": [
+    "maya"
+   ],
+   "mood": [
+    "think",
+    "surprise"
+   ],
+   "pose": [
+    "chin",
+    "point"
+   ],
+   "energy": 3,
+   "style": "reveal",
+   "card": "R",
+   "cardSize": 360,
+   "reveal": true,
+   "delivery": "reveal"
+  },
+  {
+   "id": "what",
+   "spoken": "R for what?",
+   "place": "library",
+   "who": [
+    "maya"
+   ],
+   "mood": "think",
+   "pose": "shrug",
+   "energy": 2,
+   "style": "intimate",
+   "delivery": "hit"
+  },
+  {
+   "id": "guess",
+   "spoken": "Run? Remember? Rescue? I tried every word I knew.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "stand": {
+    "maya": {
+     "x": 0.2,
+     "z": 0.5,
+     "face": 0.3
+    }
+   },
+   "mood": [
+    "panic",
+    "think",
+    "surprise",
+    "sad"
+   ],
+   "pose": [
+    "fear",
+    "chin",
+    "nose",
+    "shrug"
+   ],
+   "energy": 3,
+   "style": "comic",
+   "music": "comic",
+   "target": 0.9,
+   "delivery": "rush"
+  },
+  {
+   "id": "dad",
+   "spoken": "Dad works nights. He leaves at nine-thirty. I am alone until sunrise.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "mood": [
+    "calm",
+    "sad",
+    "sad"
+   ],
+   "pose": [
+    "rest",
+    "hips",
+    "hug"
+   ],
+   "energy": 1,
+   "style": "intimate",
+   "music": "sad",
+   "delivery": "setup"
+  },
+  {
+   "id": "dark",
+   "spoken": "Then one night, the light did not blink.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "mood": [
+    "calm",
+    "surprise"
+   ],
+   "pose": [
+    "rest",
+    "press"
+   ],
+   "energy": 3,
+   "style": "tense",
+   "music": "suspicion",
+   "light": "dark",
+   "clock": [
+    9,
+    41
+   ],
+   "exp": 0.92,
+   "delivery": "story"
+  },
+  {
+   "id": "nothing",
+   "spoken": "Nine forty-one. Nothing.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "mood": "panic",
+   "pose": "fear",
+   "energy": 3,
+   "style": "tense",
+   "light": "dark",
+   "delivery": "hit",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "knock",
+   "spoken": "I put on my coat, crossed the street, and knocked on his door.",
+   "place": "yard",
+   "who": [
+    "maya",
+    "okoye"
+   ],
+   "stand": {
+    "maya": {
+     "x": -0.5,
+     "z": 0.2,
+     "face": 0.2
+    },
+    "okoye": {
+     "x": 0.0,
+     "z": -2.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "sad",
+    "think",
+    "panic"
+   ],
+   "pose": [
+    "rest",
+    "fear",
+    "press"
+   ],
+   "energy": 2,
+   "style": "tense",
+   "move": {
+    "maya": {
+     "from": [
+      -2.2,
+      0.5
+     ],
+     "to": [
+      -0.4,
+      -1.5
+     ],
+     "dur": 2.0,
+     "chunk": 0
+    }
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "word": "knocked"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "open",
+   "spoken": "Mister Okoye opened the door slowly. He looked tired. He looked surprised.",
+   "caption": "Mister Okoye opened the door slowly. He looked tired. He looked surprised.",
+   "place": "yard",
+   "who": [
+    "maya",
+    "okoye"
+   ],
+   "stand": {
+    "maya": {
+     "x": -0.5,
+     "z": -1.4,
+     "face": 0.5
+    },
+    "okoye": {
+     "x": 0.35,
+     "z": -2.3,
+     "face": -0.5
+    }
+   },
+   "mood": {
+    "maya": "surprise",
+    "okoye": [
+     "surprise",
+     "sad",
+     "surprise"
+    ]
+   },
+   "pose": "rest",
+   "energy": 2,
+   "style": "calm",
+   "music": "suspicion"
+  },
+  {
+   "id": "clue",
+   "spoken": "Right here, he said. R means: I am right here.",
+   "place": "yard",
+   "who": [
+    "maya",
+    "okoye"
+   ],
+   "mood": {
+    "maya": "surprise",
+    "okoye": "smile"
+   },
+   "pose": {
+    "okoye": [
+     "hold",
+     "point"
+    ],
+    "maya": "rest"
+   },
+   "energy": 1,
+   "style": "intimate",
+   "clue": true,
+   "music": "none",
+   "delivery": "reveal",
+   "focus": "okoye",
+   "speaker": "okoye"
+  },
+  {
+   "id": "wife",
+   "spoken": "My wife and I used it every night for forty years.",
+   "place": "yard",
+   "who": [
+    "okoye"
+   ],
+   "mood": [
+    "smile",
+    "sad"
+   ],
+   "pose": [
+    "rest",
+    "hug"
+   ],
+   "energy": 1,
+   "style": "intimate",
+   "music": "sad",
+   "delivery": "confess",
+   "cam": [
+    "close",
+    "extreme"
+   ]
+  },
+  {
+   "id": "gone",
+   "spoken": "She is gone now. But I noticed a girl in a lit window, alone, every night.",
+   "place": "yard",
+   "who": [
+    "okoye",
+    "maya"
+   ],
+   "mood": {
+    "okoye": [
+     "sad",
+     "smile"
+    ],
+    "maya": "sad"
+   },
+   "pose": "rest",
+   "energy": 1,
+   "style": "intimate",
+   "delivery": "confess",
+   "speaker": "okoye"
+  },
+  {
+   "id": "blink",
+   "spoken": "So I blinked. So the street would know someone was right here.",
+   "place": "yard",
+   "who": [
+    "okoye",
+    "maya"
+   ],
+   "mood": {
+    "okoye": "smile",
+    "maya": [
+     "sad",
+     "surprise"
+    ]
+   },
+   "pose": {
+    "okoye": "hug",
+    "maya": "hug"
+   },
+   "stand": {
+    "maya": {
+     "x": -0.45,
+     "z": -1.4,
+     "face": 0.5
+    },
+    "okoye": {
+     "x": 0.35,
+     "z": -2.3,
+     "face": -0.5
+    }
+   },
+   "energy": 1,
+   "style": "intimate",
+   "music": "warm",
+   "delivery": "twist",
+   "speaker": "okoye"
+  },
+  {
+   "id": "cry",
+   "spoken": "I did not say anything. I could not.",
+   "place": "yard",
+   "who": [
+    "maya"
+   ],
+   "stand": {
+    "maya": {
+     "x": 0.0,
+     "z": -1.2,
+     "face": 0
+    }
+   },
+   "mood": "sad",
+   "pose": "hug",
+   "acts": {
+    "maya": {
+     "tear": 1
+    }
+   },
+   "energy": 1,
+   "style": "intimate",
+   "delivery": "confess",
+   "cam": [
+    "close",
+    "extreme"
+   ]
+  },
+  {
+   "id": "home",
+   "spoken": "I walked home, climbed the stairs, and lifted my lamp. Short. Long. Short.",
+   "place": "bedroom",
+   "who": [
+    "maya"
+   ],
+   "stand": {
+    "maya": {
+     "x": -0.2,
+     "z": 0.2,
+     "face": 0.2
+    }
+   },
+   "mood": [
+    "calm",
+    "smile",
+    "smile"
+   ],
+   "pose": [
+    "rest",
+    "cheer",
+    "cheer"
+   ],
+   "energy": 2,
+   "style": "wonder",
+   "music": "wonder",
+   "light": "night",
+   "sfx": [
+    {
+     "name": "click",
+     "word": "Short."
+    }
+   ],
+   "delivery": "build"
+  },
+  {
+   "id": "back",
+   "spoken": "Across the street, the porch light blinked back.",
+   "place": "yard",
+   "who": [
+    "okoye"
+   ],
+   "stand": {
+    "okoye": {
+     "x": 0.0,
+     "z": -1.9,
+     "face": "cam"
+    }
+   },
+   "mood": "smile",
+   "pose": "wave",
+   "energy": 1,
+   "style": "wide",
+   "music": "triumph",
+   "cam": [
+    "medium"
+   ],
+   "holdCam": "wide",
+   "delivery": "final",
+   "flash": true,
+   "world": [
+    {
+     "type": "item",
+     "id": "porch",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

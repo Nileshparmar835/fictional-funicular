@@ -20,6 +20,10 @@ DELIVERY = {
     'reveal': (1.00, .40, 'fall'), 'confess': (.97, .50, 'fall'), 'hit': (.95, .55, None), 'hold': (1.00, .55, None),
     'whisper': (.93, .45, None), 'twist': (.98, .45, 'punch'), 'build': (1.04, .24, 'build'), 'final': (.98, 2.10, 'fall'),
 }
+# per-voice tuning: Kokoro voices read at different natural paces. speed_mul rescales every delivery speed so films keep the same rhythm.
+PROFILES = {'am_michael': dict(speed_mul=1.0, gap=.13), 'af_nicole': dict(speed_mul=1.28, gap=.17), 'af_heart': dict(speed_mul=1.05, gap=.14),
+            'af_bella': dict(speed_mul=1.05, gap=.14), 'af_sarah': dict(speed_mul=1.08, gap=.13), 'af_sky': dict(speed_mul=1.05, gap=.14)}
+def profile(voice): return PROFILES.get(voice.split(',')[0].split(':')[0].strip(), dict(speed_mul=1.0, gap=.13))
 def sentences(text):
     parts = re.split(r'(?<=[.!?])\s+', text.strip())
     return [p for p in parts if p]
@@ -84,7 +88,7 @@ def main():
         engine = Kokoro.from_session(sess, str(MODELS / 'voices-v1.0.bin'))
         for i, row in enumerate(beats_in):
             dname = auto_delivery(row, i, len(beats_in)); sp0, pa0, contour = DELIVERY[dname]
-            speed = row.get('speed', sp0); pause = row.get('pause', pa0); contour = row.get('contour', contour); voice = row.get('voice', default_voice)
+            prof = profile(row.get('voice', default_voice)); speed = min(1.5, row.get('speed', sp0) * prof['speed_mul']); pause = row.get('pause', pa0); contour = row.get('contour', contour); voice = row.get('voice', default_voice)
             caption = row.get('caption', row['spoken'])
             sents = sentences(row['spoken']) if (contour and not row.get('whole')) else [row['spoken']]
             caps = [caption] if len(sents) == 1 else sents  # per-sentence takes use sentence text as captions
@@ -94,7 +98,7 @@ def main():
                 ms.extend(dict(text=m['text'], start=m['start'] + off / SR, end=m['end'] + off / SR) for m in marks)
                 ys.append(y); off += len(y)
                 if si < len(sents) - 1:
-                    gap = np.zeros(round(SR * row.get('gap', .13 if contour != 'punch' else .2))); ys.append(gap); off += len(gap)
+                    gap = np.zeros(round(SR * row.get('gap', prof['gap'] if contour != 'punch' else prof['gap'] + .07))); ys.append(gap); off += len(gap)
             y = np.concatenate(ys)
             beats.append(dict(id=row['id'], start=round(n / SR, 5), speech_end=round((n + len(y)) / SR, 5), text=row['spoken'], delivery=dname, speed=round(speed, 3), pause=pause))
             words.extend(dict(text=m['text'], start=round(m['start'] + n / SR, 4), end=round(m['end'] + n / SR, 4)) for m in ms)
