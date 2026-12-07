@@ -1,6 +1,6 @@
 {
   "title": "TITLE",
-  "narrator": {"voice": "am_michael", "name": "Narrator"},
+  "narrator": {"voice": "af_nicole", "name": "Narrator"},
   "music": {"key": 57, "start": "mystery"},
   "accent": [],
   "cast": {

@@ -3,10 +3,12 @@
 The finished master example is **project/** ("The Number Above My Brother", 70.8 s, 25 beats, 54 shots, 720x1280, 30 fps, hand-coded).
 The normal way to make a new film is the data-driven **studio/** engine, which reproduces that style from one `film.json`
 (proved on `episodes/The-Porch-Light`). Every video must feel like the master: a tense first-person mystery or twist told by
-one expressive English male Kokoro narrator over dimensional toon-outlined 3D characters, fast cuts, big captions, a
+one expressive English Kokoro narrator (default af_nicole) over dimensional toon-outlined 3D characters, fast cuts, big captions, a
 silent-music clue and a final visual consequence. **Read docs/Playbook.md (style, numbers) and docs/FilmSpec.md (format) first.**
 
 ## Rules
+0. FIRST, for every new film, run the **viral-animated-script** skill (.claude/skills/viral-animated-script/SKILL.md): research what is trending in animated
+   entertainment on YouTube/TikTok/Reels, write episodes/<Title>/research.md, choose the hook, and write a retention-first script for the default narrator `af_nicole`.
 1. A title or topic from the user = finish the whole film (script, cast, storyboard, MP4, preview sheet, frame archive).
    Show script + numbered storyboard first, self-review, repair by shot number, then deliver. Never stop at a plan.
 2. `python new_video.py "Title"` -> `episodes/<Title>/film.json`. Write hooks.md (10 first lines, pick one), fill film.json,
@@ -14,8 +16,8 @@ silent-music clue and a final visual consequence. **Read docs/Playbook.md (style
    `output/VoiceReport.txt` and `output/Cast.jpg`. Repair film.json (or per-cut `shots` overrides), then `... --full`.
    Never edit project/. Use `--classic` only if a film needs custom 3D code that the prop/room library lacks; prefer adding
    a prop to studio/stage/kit/props.js or a room kind to rooms.js.
-3. Local only: Kokoro INT8, Three.js in headless Chromium (Playwright), NumPy-synthesized music/effects, FFmpeg. No web
-   research, no metered APIs, no copied dialogue, no cloned voices (never claim a voice clone). Setup: `./setup.sh`.
+3. Local rendering only: Kokoro INT8, Three.js in headless Chromium (Playwright), NumPy-synthesized music/effects, FFmpeg. Web research is allowed
+   ONLY for the trend-research step in rule 0 (topic/format/hook choice, never copied scripts); no metered APIs, no copied dialogue, no cloned voices (never claim a voice clone). Setup: `./setup.sh`.
 4. Voice must be expressive: give every beat a `delivery` (or let it auto-pick), vary speed 0.95-1.15 and pauses 0.14-0.55 s,
    hold about 2 s after the last line, one idea per line, spell numbers and names as they should sound. Audition lines with
    `python tools/voice_lab.py`. Read output/VoiceReport.txt; fix monotone warnings. Listen for clipped endings.
