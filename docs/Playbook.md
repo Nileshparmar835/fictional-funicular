@@ -80,6 +80,7 @@ Rules that make it expressive:
 - Tokens per row must stay under 500; split at a natural breath.
 - Audition every important line at two speeds: `python tools/voice_lab.py story.json --id zero --speeds 0.95 1.0 1.08`
   (or pass raw text). Pick by ear: clipped endings and swallowed names mean reword, not just re-speed.
+- After the voice step run `python tools/hear_check.py film.json` (offline PocketSphinx): beats below 45% recognised have mangled names or swallowed words. It cannot judge expressiveness; ask the user to listen.
 - Normalise narration to peak 0.86; the mix ducks music under speech. Do not pitch-shift or clone voices. Do not claim a clone.
 
 ## 5. Sound

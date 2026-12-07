@@ -17,7 +17,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('line'); ap.add_argument('--id')
 ap.add_argument('--voice', default='am_michael'); ap.add_argument('--delivery'); ap.add_argument('--out', default='scratch'); a = ap.parse_args()
 text = a.line
 if a.id: text = next(b['spoken'] for b in json.load(open(a.line))['beats'] if b['id'] == a.id)
-speeds = [voice.DELIVERY[a.delivery][0]] if a.delivery else a.speeds
+speeds = [min(1.5, voice.DELIVERY[a.delivery][0] * voice.profile(a.voice)['speed_mul'])] if a.delivery else a.speeds
 out = Path(a.out); out.mkdir(exist_ok=True); opts = ort.SessionOptions(); opts.intra_op_num_threads = 3
 with tempfile.TemporaryDirectory() as tmp:
     timed = Path(tmp) / 't.onnx'; timing_model(voice.MODELS / 'kokoro-v1.0.int8.onnx', timed)
