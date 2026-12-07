@@ -23,7 +23,11 @@ DELIVERY = {
 # per-voice tuning: Kokoro voices read at different natural paces. speed_mul rescales every delivery speed so films keep the same rhythm.
 PROFILES = {'am_michael': dict(speed_mul=1.0, gap=.13), 'af_nicole': dict(speed_mul=1.28, gap=.17), 'af_heart': dict(speed_mul=1.05, gap=.14),
             'af_bella': dict(speed_mul=1.05, gap=.14), 'af_sarah': dict(speed_mul=1.08, gap=.13), 'af_sky': dict(speed_mul=1.05, gap=.14)}
-def profile(voice): return PROFILES.get(voice.split(',')[0].split(':')[0].strip(), dict(speed_mul=1.0, gap=.13))
+def profile(voice):
+    """Weighted average of the profiles of every voice in a blend such as "af_nicole:0.6,af_heart:0.4"."""
+    parts = [(x.split(':')[0].strip(), float(x.split(':')[1]) if ':' in x else 1.0) for x in voice.split(',')]
+    tot = sum(w for _, w in parts); d = dict(speed_mul=1.0, gap=.13)
+    return {k: sum(PROFILES.get(n, d)[k] * w for n, w in parts) / tot for k in d}
 def sentences(text):
     parts = re.split(r'(?<=[.!?])\s+', text.strip())
     return [p for p in parts if p]
