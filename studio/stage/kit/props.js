@@ -9,7 +9,7 @@ const cy = (g, r1, r2, h, c, x, y, z) => outline(cyl(g, r1, r2, h, T(c), x, y, z
 const bl = (g, r, c, x, y, z, s) => outline(ball(g, r, T(c), x, y, z, s), 0.012);
 const legs = (g, w, d, h, c, r = 0.035) => { for (const sx of [-1, 1]) for (const sz of [-1, 1]) cy(g, r, r, h, c, sx * (w / 2 - 0.08), h / 2, sz * (d / 2 - 0.08)); };
 const sign = (w, h, draw) => flat(tex(Math.round(w * 256), Math.round(h * 256), draw));
-const label = (s, bg = '#fff6d8', fg = INK, border = '#d6303c') => (g, W, H) => { g.fillStyle = bg; g.fillRect(0, 0, W, H); g.strokeStyle = border; g.lineWidth = 12; g.strokeRect(8, 8, W - 16, H - 16); const ls = String(s).split('|'); ls.forEach((l, i) => { let sz = Math.min(H / (ls.length + 0.6), 96); g.font = sz + 'px OS'; while (g.measureText(l).width > W - 40) g.font = (sz -= 3) + 'px OS'; text(g, l, W / 2, H * (i + 1) / (ls.length + 1), sz, fg); }); };
+const label = (s, bg = '#fff6d8', fg = INK, border = '#d6303c') => (g, W, H) => { g.fillStyle = bg; g.fillRect(0, 0, W, H); g.strokeStyle = border; g.lineWidth = 12; g.strokeRect(8, 8, W - 16, H - 16); const ls = String(s).split('|'); ls.forEach((l, i) => { let sz = Math.min(H / (ls.length + 0.6), 96); g.font = sz + 'px OS, HI'; while (g.measureText(l).width > W - 40) g.font = (sz -= 3) + 'px OS, HI'; text(g, l, W / 2, H * (i + 1) / (ls.length + 1), sz, fg); }); };
 
 export const PROPS = {
   bed(g, o) { const c = o.color || '#f0b429', f = o.color2 || '#8a5638'; rb(g, 1.45, 0.34, 2.1, 0.08, f, 0, 0.2, 0); rb(g, 1.38, 0.22, 2.0, 0.09, c, 0, 0.45, 0.02); rb(g, 0.9, 0.17, 0.5, 0.08, '#fff4e0', 0, 0.62, -0.7); bx(g, 1.5, 0.95, 0.1, f, 0, 0.55, -1.05); },

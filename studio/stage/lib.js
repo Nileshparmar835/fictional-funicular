@@ -21,7 +21,7 @@ export function tex(w, h, draw, repeat) {
   return t;
 }
 export function text(g, s, x, y, size, color, align = 'center') {
-  g.font = `${size}px OS`; g.textAlign = align; g.textBaseline = 'middle'; g.fillStyle = color; g.fillText(s, x, y);
+  g.font = `${size}px OS, HI`; g.textAlign = align; g.textBaseline = 'middle'; g.fillStyle = color; g.fillText(s, x, y);
 }
 export function rr(g, x, y, w, h, r, fill, stroke, lw) {
   g.beginPath(); g.roundRect(x, y, w, h, r);

@@ -36,8 +36,9 @@ def layout(ids, kind_outdoor):
         out[i] = (x, z, 0.35 if x < -0.3 else (-0.35 if x > 0.3 else 'cam'))
     return out
 
+PACE = 1.0  # set from narrator.lang: Hindi words are long, so cuts are tightened
 def chunk(ws, energy, target=None):
-    tg = target or TARGET.get(energy, 1.45); out = []; cur = []
+    tg = (target or TARGET.get(energy, 1.45)) * PACE; out = []; cur = []
     for w in ws:
         cur.append(w); d = w['end'] - cur[0]['start']
         if (w['text'][-1:] in ',.?!;:' and d >= tg * 0.75) or d >= tg * 1.5: out.append(cur); cur = []
@@ -54,7 +55,9 @@ def merge(a, b):
     return r
 
 def main(film_path, out='output'):
+    global PACE
     film = json.loads(Path(film_path).read_text()); out = Path(out)
+    PACE = film.get('narrator', {}).get('pace', 0.8 if film.get('narrator', {}).get('lang', 'en-us').startswith('hi') else 1.0)
     beats = json.loads((out / 'beats.json').read_text()); words = json.loads((out / 'words.json').read_text())
     with wave.open(str(out / 'narration.wav')) as w: T = round(w.getnframes() / w.getframerate(), 5)
     places = film['places']; cast = film['cast']; B = film['beats']; assert len(B) == len(beats)

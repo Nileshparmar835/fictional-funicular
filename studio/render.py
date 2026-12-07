@@ -25,7 +25,13 @@ def clockfn():
     d=json.load(open('output/stage.json'));import numpy as np
     return lambda t:float(np.interp(t,d['anchors'],d['live']))
 def label(im,s,xy,size=15,fill='white'):
-    ImageDraw.Draw(im).text(xy,s,font=ImageFont.truetype('assets/OpenSans-ExtraBold.ttf',size),fill=fill)
+    # mixed scripts: draw each run (Devanagari / other) with a font that has its glyphs
+    import re
+    x,y=xy
+    for run in re.findall(r'[\u0900-\u097f\u200c\u200d]+(?:[ ]+[\u0900-\u097f\u200c\u200d]+)*|[^\u0900-\u097f]+',s):
+        hi=any('\u0900'<=c<='\u097f' for c in run)
+        f=ImageFont.truetype('stage/fonts/NotoSansDevanagari-ExtraBold.ttf' if hi else 'assets/OpenSans-ExtraBold.ttf',size)
+        ImageDraw.Draw(im).text((x,y),run,font=f,fill=fill); x+=f.getlength(run)
 async def main(a):
     D=json.load(open('output/stage.json'));T=D['live'][-1];cuts=D['cuts'];names=[x['name'] for x in D['shots']];port=serve();errors=[];clock=lambda t:t
     async with async_playwright() as p:

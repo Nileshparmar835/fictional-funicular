@@ -1,0 +1,20 @@
+01 hook         hook     speed 1.10 pause 0.16 voice hf_alpha  6.77s  2.5 w/s
+02 code         hit      speed 0.95 pause 0.55 voice hf_alpha  1.76s  1.7 w/s
+03 nobody       story    speed 1.06 pause 0.24 voice hf_alpha  3.66s  2.7 w/s
+04 book         story    speed 1.06 pause 0.24 voice hf_alpha  2.78s  3.2 w/s
+05 letter       reveal   speed 1.00 pause 0.40 voice hf_alpha  3.92s  2.0 w/s
+06 what         hit      speed 0.95 pause 0.55 voice hf_alpha  1.11s  2.7 w/s
+07 guess        rush     speed 1.15 pause 0.18 voice hf_alpha  3.21s  2.5 w/s
+08 dad          setup    speed 1.02 pause 0.36 voice hf_alpha  6.06s  3.0 w/s
+09 dark         story    speed 1.06 pause 0.24 voice hf_alpha  2.24s  2.7 w/s
+10 nothing      hit      speed 0.95 pause 0.55 voice hf_alpha  2.42s  2.1 w/s
+11 knock        story    speed 1.06 pause 0.24 voice hf_alpha  4.27s  2.3 w/s
+12 open         rush     speed 1.15 pause 0.18 voice hf_alpha  5.60s  3.0 w/s
+13 clue         reveal   speed 1.00 pause 0.40 voice hf_alpha  3.11s  2.9 w/s
+14 wife         confess  speed 0.97 pause 0.50 voice hf_alpha  4.15s  2.9 w/s
+15 gone         confess  speed 0.97 pause 0.50 voice hf_alpha  5.65s  2.5 w/s
+16 blink        twist    speed 0.98 pause 0.45 voice hf_alpha  5.04s  2.6 w/s
+17 cry          confess  speed 0.97 pause 0.50 voice hf_alpha  3.69s  2.4 w/s
+18 home         build    speed 1.04 pause 0.24 voice hf_alpha  6.48s  1.9 w/s
+19 back         final    speed 0.98 pause 2.10 voice hf_alpha  4.12s  2.7 w/s
+total 84.62s, speed std 0.062

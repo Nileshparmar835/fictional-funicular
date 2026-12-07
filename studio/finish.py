@@ -18,7 +18,7 @@ mp4 = out / 'Film.mp4'
 sp.run(['ffmpeg', '-v', 'error', '-y', '-framerate', '30', '-i', 'output/frames/%05d.jpg', '-i', 'output/mix.wav', '-frames:v', str(n),
         '-vf', 'scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
         '-c:v', 'libx264', '-preset', 'medium', '-tune', 'film', '-crf', '23', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(mp4)], check=True)
-safe = ''.join(c for c in name if c.isalnum() or c in ' ._-').strip()
+safe = film.get('file') or ''.join(c for c in name if c.isalnum() or c in ' ._-').strip()
 sp.run(['cp', str(mp4), str(out / f'{safe}.mp4')], check=True)
 with zipfile.ZipFile('Demo-Frames.zip', 'w', zipfile.ZIP_STORED) as z:
     for i, f in enumerate(frames): z.write(f, f'demo-frames/{i:05d}.jpg')

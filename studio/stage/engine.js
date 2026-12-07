@@ -2,6 +2,7 @@ import { THREE, sat, ease, back, mix, V, rng } from './lib.js';
 
 const W = 720, H = 1280;
 const font = new FontFace('OS', 'url(../assets/OpenSans-ExtraBold.ttf)'); await font.load(); document.fonts.add(font);
+const fontHi = new FontFace('HI', 'url(fonts/NotoSansDevanagari-ExtraBold.woff2)'); await fontHi.load(); document.fonts.add(fontHi);
 import { Director } from './kit/director.js';
 import { defineCast } from './kit/people.js';
 const data = await (await fetch('../output/stage.json')).json();
@@ -48,7 +49,7 @@ function captions(t, y = 898) {
   let c; for (const grp of data.groups) if (t >= grp[0] - 0.04) c = grp; if (!c) return;
   const [a, b, s] = c; if (t > b + 0.2) return;
   const k = 0.86 + 0.14 * back(sat((t - a + 0.04) / 0.13));
-  g.save(); g.translate(360, y); g.scale(k, k); let size = 56; g.font = size + 'px OS'; while (g.measureText(s).width > 610) g.font = (--size) + 'px OS';
+  g.save(); g.translate(360, y); g.scale(k, k); let size = 56; g.font = size + 'px OS, HI'; while (g.measureText(s).width > 610) g.font = (--size) + 'px OS, HI';
   g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
   g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 10; g.shadowOffsetY = 5; g.strokeStyle = '#15101c'; g.lineWidth = 12; g.strokeText(s, 0, 0); g.shadowColor = 'transparent';
   g.strokeText(s, 0, 0);
@@ -91,8 +92,8 @@ window.castSheet = () => {
   const sc = new THREE.Scene(); sc.background = new THREE.Color('#efe3ca'); sc.add(new THREE.HemisphereLight('#ffffff', '#886655', 1.7)); const k = new THREE.DirectionalLight('#fff0d8', 1.5); k.position.set(-2, 4, 4); sc.add(k);
   const cam = new THREE.PerspectiveCamera(24, cw / 520, 0.1, 40); cam.position.set(0, 1.2, 5.6); cam.lookAt(0, 1.05, 0); R.setRenderTarget(null); R.setSize(cw, 520, false);
   ids.forEach((who, i) => { const c = data.cast[who]; const p = S.who('cast_' + who, who, sc); p.set(1.3, { ry: 0.12, mood: c.mood || 'smile', s: c.size || 1 }); R.render(sc, cam); s.drawImage(gl, ox + i * cw, 60); p.visible = false;
-    s.fillStyle = '#201b27'; s.textAlign = 'center'; s.font = '28px OS'; s.fillText((c.name || who).toUpperCase(), ox + i * cw + cw / 2, 625); s.font = '17px OS'; s.fillStyle = '#81543e'; s.fillText(c.role || '', ox + i * cw + cw / 2, 655); });
-  R.setSize(W, H, false); s.fillStyle = '#201b27'; s.textAlign = 'left'; s.font = '34px OS'; s.fillText('CAST  /  ' + data.title.toUpperCase(), 40, 52);
+    s.fillStyle = '#201b27'; s.textAlign = 'center'; s.font = '28px OS, HI'; s.fillText((c.name || who).toUpperCase(), ox + i * cw + cw / 2, 625); s.font = '17px OS, HI'; s.fillStyle = '#81543e'; s.fillText(c.role || '', ox + i * cw + cw / 2, 655); });
+  R.setSize(W, H, false); s.fillStyle = '#201b27'; s.textAlign = 'left'; s.font = '34px OS, HI'; s.fillText('CAST  /  ' + data.title.toUpperCase(), 40, 52);
   return sheet.toDataURL('image/jpeg', 0.94).split(',')[1];
 };
 window.ready = data.shots.length;

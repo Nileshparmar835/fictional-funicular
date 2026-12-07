@@ -8,7 +8,7 @@ The working example is `episodes/The-Porch-Light/film.json`.
 | field | meaning |
 |---|---|
 | `title` | on the cast sheet, storyboard, file name |
-| `narrator` | `{voice: "am_michael", name}`; voices: any Kokoro voice, or a blend like `"am_michael:0.7,am_puck:0.3"` |
+| `narrator` | `{voice: "am_michael", name, lang, pace}`; `lang` is `en-us` (default) or `hi` (Hindi: voices hf_alpha, hf_beta female / hm_omega, hm_psi male; default hf_alpha; `pace` defaults to 0.8 for Hindi so cuts stay 1.0-1.6 s); voices: any Kokoro voice, or a blend like `"am_michael:0.7,am_puck:0.3"` |
 | `music` | `{key: 57 (MIDI root), start: "mystery"}` |
 | `accent` | caption words drawn in yellow (digits and ALL-CAPS are automatic) |
 | `cast` | id -> character (below) |

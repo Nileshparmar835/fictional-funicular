@@ -104,3 +104,10 @@ Deliver the MP4 and the numbered preview sheet; the frame archive is optional. R
 - Use Python 3.13 (3.12 also fine), FFmpeg 6+, packages from project/requirements-tested.txt. No internet is needed to render.
 - If a request is only "ideas" or "script", do not render. Otherwise always finish the whole film.
 - Reference videos (project/refs) are study material for pacing/camera only; never copy their stories, voices or frames.
+
+## Hindi (and other Devanagari) films
+- Set `"narrator": {"voice": "hf_alpha", "lang": "hi", "name": "..."}` in film.json and write `spoken`/`caption` in Devanagari. The danda `।` and `.?!` both end a sentence.
+- Captions fall back to Noto Sans Devanagari ExtraBold (studio/stage/fonts, OFL licence included) for Devanagari glyphs; the sheet labels in render.py do the same.
+- Spell numbers out in words, and mind verb gender: a female narrator (hf_*) says `रहती हूँ`, a male one (hm_*) says `रहता हूँ`. Keep quoted characters' lines gender-neutral or give the beat its own `voice`.
+- Roman letters in speech: write the letter's Hindi name in `spoken` (`आर`) and the Latin glyph in `caption` (`R`).
+- Kokoro Hindi voices are lower grade than English ones and cannot be auditioned by the agent: `python tools/voice_lab.py "..." --voice hf_alpha --lang hi`. tools/hear_check.py is English-only.

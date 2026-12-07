@@ -14,7 +14,7 @@ from kokoro_onnx import Kokoro
 from duration_graph import timing_model
 import voice
 ap = argparse.ArgumentParser(); ap.add_argument('line'); ap.add_argument('--id'); ap.add_argument('--speeds', type=float, nargs='+', default=[0.95, 1.02, 1.1])
-ap.add_argument('--voice', default='am_michael'); ap.add_argument('--delivery'); ap.add_argument('--out', default='scratch'); a = ap.parse_args()
+ap.add_argument('--voice', default='am_michael'); ap.add_argument('--delivery'); ap.add_argument('--out', default='scratch'); ap.add_argument('--lang', default='en-us'); a = ap.parse_args()
 text = a.line
 if a.id: text = next(b['spoken'] for b in json.load(open(a.line))['beats'] if b['id'] == a.id)
 speeds = [min(1.5, voice.DELIVERY[a.delivery][0] * voice.profile(a.voice)['speed_mul'])] if a.delivery else a.speeds
@@ -24,7 +24,7 @@ with tempfile.TemporaryDirectory() as tmp:
     sess = ort.InferenceSession(str(timed), sess_options=opts, providers=['CPUExecutionProvider'])
     eng = Kokoro.from_session(sess, str(voice.MODELS / 'voices-v1.0.bin'))
     for sp in speeds:
-        y, _ = voice.render_take(eng, sess, text, sp, a.voice); y = y / max(.001, abs(y).max()) * .86
+        y, _ = voice.render_take(eng, sess, text, sp, a.voice, None, a.lang); y = y / max(.001, abs(y).max()) * .86
         p = out / f'{sp:g}.wav'
         with wave.open(str(p), 'wb') as f: f.setparams((1, 2, voice.SR, 0, 'NONE', '')); f.writeframes((y * 32767).astype('<i2').tobytes())
         print(f'speed {sp:g}: {len(y) / voice.SR:.2f} s -> {p}')

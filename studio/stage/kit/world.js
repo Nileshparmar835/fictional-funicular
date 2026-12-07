@@ -56,7 +56,7 @@ const numCache = {};
 function numTex(value, color) {
   const k = value + color;
   return (numCache[k] ||= tex(640, 256, (g) => {
-    g.font = '196px OS'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+    g.font = '196px OS, HI'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
     g.strokeStyle = INK; g.lineWidth = 34; g.strokeText(value, 320, 134); g.strokeStyle = '#fff'; g.lineWidth = 10; g.strokeText(value, 320, 134); g.fillStyle = color; g.fillText(value, 320, 134);
   }));
 }

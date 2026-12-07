@@ -22,14 +22,15 @@ DELIVERY = {
 }
 # per-voice tuning: Kokoro voices read at different natural paces. speed_mul rescales every delivery speed so films keep the same rhythm.
 PROFILES = {'am_michael': dict(speed_mul=1.0, gap=.13), 'af_nicole': dict(speed_mul=1.28, gap=.17), 'af_heart': dict(speed_mul=1.05, gap=.14),
-            'af_bella': dict(speed_mul=1.05, gap=.14), 'af_sarah': dict(speed_mul=1.08, gap=.13), 'af_sky': dict(speed_mul=1.05, gap=.14)}
+            'af_bella': dict(speed_mul=1.05, gap=.14), 'af_sarah': dict(speed_mul=1.08, gap=.13), 'af_sky': dict(speed_mul=1.05, gap=.14),
+            'hf_alpha': dict(speed_mul=1.0, gap=.15), 'hf_beta': dict(speed_mul=1.0, gap=.15), 'hm_omega': dict(speed_mul=1.0, gap=.14), 'hm_psi': dict(speed_mul=1.0, gap=.14)}
 def profile(voice):
     """Weighted average of the profiles of every voice in a blend such as "af_nicole:0.6,af_heart:0.4"."""
     parts = [(x.split(':')[0].strip(), float(x.split(':')[1]) if ':' in x else 1.0) for x in voice.split(',')]
     tot = sum(w for _, w in parts); d = dict(speed_mul=1.0, gap=.13)
     return {k: sum(PROFILES.get(n, d)[k] * w for n, w in parts) / tot for k in d}
 def sentences(text):
-    parts = re.split(r'(?<=[.!?])\s+', text.strip())
+    parts = re.split(r'(?<=[.!?।])\s+', text.strip())
     return [p for p in parts if p]
 def auto_delivery(row, i, n):
     if 'delivery' in row: return row['delivery']
@@ -55,8 +56,8 @@ def align_labels(labels, groups):
         for k, w in enumerate(labels): out[min(len(groups) - 1, int(k * len(groups) / len(labels)))].append(w)
         return [' '.join(o) for o in out]
     return labels + [''] * (len(groups) - len(labels))
-def render_take(engine, session, spoken, speed, voice, caption=None):
-    phones = engine.tokenizer.phonemize(spoken, 'en-us'); groups = phones.split()
+def render_take(engine, session, spoken, speed, voice, caption=None, lang='en-us'):
+    phones = engine.tokenizer.phonemize(spoken, lang); groups = phones.split()
     labels = align_labels((caption or spoken).split(), groups)
     tokens = engine.tokenizer.tokenize(phones)
     if len(tokens) > 500: raise ValueError('Line too long for one take, split it at a breath: ' + spoken)
@@ -83,7 +84,7 @@ def contour_speeds(kind, n, base):
     return [base] * n
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('film', type=Path); ap.add_argument('folder', type=Path); a = ap.parse_args()
-    film = json.loads(a.film.read_text()); beats_in = film['beats']; narr = film.get('narrator', {}); default_voice = narr.get('voice', 'am_michael')
+    film = json.loads(a.film.read_text()); beats_in = film['beats']; narr = film.get('narrator', {}); lang = narr.get('lang', 'en-us'); default_voice = narr.get('voice', 'hf_alpha' if lang.startswith('hi') else 'am_michael')
     pieces = []; words = []; beats = []; n = 0; report = []
     opts = ort.SessionOptions(); opts.intra_op_num_threads = 3; opts.inter_op_num_threads = 1
     with tempfile.TemporaryDirectory() as tmp:
@@ -98,7 +99,7 @@ def main():
             caps = [caption] if len(sents) == 1 else sents  # per-sentence takes use sentence text as captions
             speeds = contour_speeds(contour, len(sents), speed); ys = []; ms = []; off = 0
             for si, (st, cp, spd) in enumerate(zip(sents, caps, speeds)):
-                y, marks = render_take(engine, sess, st, spd, voice, cp)
+                y, marks = render_take(engine, sess, st, spd, voice, cp, lang)
                 ms.extend(dict(text=m['text'], start=m['start'] + off / SR, end=m['end'] + off / SR) for m in marks)
                 ys.append(y); off += len(y)
                 if si < len(sents) - 1:

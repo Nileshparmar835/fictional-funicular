@@ -1,0 +1,176 @@
+[
+{
+"t": 1.742,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 3.167,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 4.517,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 6.042,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 6.933,
+"kind": "whoosh"
+},
+{
+"kind": "click",
+"t": 7.233
+},
+{
+"t": 7.537,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "click",
+"t": 7.783
+},
+{
+"t": 8.012,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "click",
+"t": 8.433
+},
+{
+"t": 10.519,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 12.169,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 14.583,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 16.866,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 18.149,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 19.349,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 19.499,
+"kind": "hit"
+},
+{
+"t": 19.529,
+"kind": "flash"
+},
+{
+"t": 22.144,
+"kind": "whoosh"
+},
+{
+"t": 23.195,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 24.67,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 32.983,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "heartbeat",
+"t": 34.438
+},
+{
+"t": 36.151,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 37.41,
+"kind": "walk",
+"dur": 2.0
+},
+{
+"kind": "knock",
+"t": 37.41
+},
+{
+"t": 38.75,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 39.825,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 43.289,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 44.764,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 46.089,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "click",
+"t": 71.679
+},
+{
+"t": 72.868,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 73.993,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 75.565,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 77.42,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 78.404,
+"kind": "flash"
+}
+]

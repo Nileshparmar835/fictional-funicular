@@ -10,7 +10,7 @@ const PRE = {
   insert: { d: 1.7, h: 0.28, ty: 0.0, fov: 34, dof: 0.8 }, over: { d: 3.0, h: 0, ty: 0, fov: 38, dof: 0.35 }
 };
 function pill(g, s, x, y, k, color = '#ffb532') {
-  if (k <= 0) return; g.save(); g.translate(x, y); const q = back(sat(k)); g.scale(q, q); g.font = '36px OS'; const w = g.measureText(s).width + 56;
+  if (k <= 0) return; g.save(); g.translate(x, y); const q = back(sat(k)); g.scale(q, q); g.font = '36px OS, HI'; const w = g.measureText(s).width + 56;
   rr(g, -w / 2, -36, w, 72, 36, 'rgba(18,14,30,.92)', color, 6); text(g, s, 0, 3, 36, '#fff'); g.restore();
 }
 function lines(g, t, k, color = '255,255,255') {
@@ -20,7 +20,7 @@ function lines(g, t, k, color = '255,255,255') {
 }
 function card(g, o, v) {
   const k = sat(v / 0.25); g.save(); g.globalAlpha = k * (o.alpha ?? 0.92); g.fillStyle = o.bg || '#0d0a16'; g.fillRect(0, 0, 720, 1280); g.globalAlpha = k;
-  const ls = String(o.text).split('|'); ls.forEach((l, i) => { let sz = o.size || 120; g.font = sz + 'px OS'; while (g.measureText(l).width > 640) g.font = (sz -= 4) + 'px OS'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = '#15101c'; g.lineWidth = 16; g.strokeText(l, 360, 560 + (i - (ls.length - 1) / 2) * (sz * 1.15)); g.fillStyle = o.color || '#ffd53e'; g.fillText(l, 360, 560 + (i - (ls.length - 1) / 2) * (sz * 1.15)); });
+  const ls = String(o.text).split('|'); ls.forEach((l, i) => { let sz = o.size || 120; g.font = sz + 'px OS, HI'; while (g.measureText(l).width > 640) g.font = (sz -= 4) + 'px OS, HI'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = '#15101c'; g.lineWidth = 16; g.strokeText(l, 360, 560 + (i - (ls.length - 1) / 2) * (sz * 1.15)); g.fillStyle = o.color || '#ffd53e'; g.fillText(l, 360, 560 + (i - (ls.length - 1) / 2) * (sz * 1.15)); });
   g.restore();
 }
 
