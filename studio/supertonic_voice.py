@@ -17,9 +17,10 @@ DELIVERY = {'hook': (1.10, .16), 'rush': (1.15, .18), 'story': (1.05, .24), 'set
             'hit': (.95, .55), 'hold': (.98, .55), 'whisper': (.95, .45), 'twist': (.97, .45), 'build': (1.04, .24), 'final': (.95, 2.10)}
 def clean(t): return re.sub(r'\s+', ' ', TAG.sub('', t)).strip()
 def prepare(text):
-    """Supertonic reads best with plain punctuation: expand ellipses/dashes into commas, keep tags, one idea per chunk."""
-    t = text.replace('…', '...').replace('—', ', ').replace(' - ', ', ')
-    t = re.sub(r'\.{3,}', ', ', t)
+    """Match what the model was built for: it reads raw Unicode characters, treats only . ! ? as sentence ends (the danda is NOT one and would
+    also get a stray '.' appended), and has no number normalizer. So: danda -> '.', dashes -> commas, keep '...' (measured: adds ~0.3 s of hesitation)."""
+    t = text.replace('॥', '.').replace('।', '.').replace('…', '...').replace('—', ', ').replace('–', ', ').replace(' - ', ', ')
+    t = re.sub(r'\.{4,}', '...', t)
     return re.sub(r'\s+', ' ', t).strip()
 def word_marks(caption, n_samples, sr, lead, tail):
     words = clean(caption).split()
