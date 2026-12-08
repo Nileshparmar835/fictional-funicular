@@ -20,7 +20,14 @@ def sha(p):
     with open(p, 'rb') as f:
         for b in iter(lambda: f.read(1 << 20), b''): h.update(b)
     return h.hexdigest()
+def join_parts():
+    for big in ('vector_estimator', 'vocoder'):
+        out = DEST / 'onnx' / (big + '.onnx'); parts = sorted((DEST / 'onnx').glob(big + '.onnx.part-*'))
+        if parts and not (out.exists() and sha(out) == SHA['onnx/' + big + '.onnx']):
+            with open(out, 'wb') as f:
+                for p in parts: f.write(p.read_bytes())
 def verify():
+    join_parts()
     bad = [k for k, v in SHA.items() if not (DEST / k).exists() or sha(DEST / k) != v]
     for k in SHA: print(('OK      ' if k not in bad else 'MISSING/BAD ') + k)
     return not bad

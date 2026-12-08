@@ -9,3 +9,11 @@ episodes/*/output/*.wav
 episodes/*/Demo-Frames.zip
 episodes/*/run.log
 episodes/*/render.log
+# Local secrets written by `elevenlabs onboard`
+/.env
+
+# secrets
+.env
+.env.*
+models/supertonic3/onnx/vector_estimator.onnx
+models/supertonic3/onnx/vocoder.onnx
