@@ -24,7 +24,9 @@ def main():
     venv = REPO / '.venv' / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python'); py = str(venv) if venv.exists() else sys.executable
     def run(script, *args, exe=None): print('>>', script, *args, flush=True); sp.run([exe or sys.executable, str(HERE / script), *args], cwd=work, check=True)
     steps = a.steps.split(',') if a.steps else (['voice', 'direct', 'preview', 'sound', 'render', 'finish'] if a.full else ['voice', 'direct', 'preview'])
-    if 'voice' in steps: run('voice.py', str(film), 'output', exe=py)
+    if 'voice' in steps:
+        eng = json.loads(Path(film).read_text()).get('narrator', {}).get('engine', 'kokoro')
+        run('supertonic_voice.py' if eng == 'supertonic' else 'voice.py', str(film), 'output', exe=py)
     if 'direct' in steps: run('autodirect.py', str(film), 'output')
     if 'preview' in steps: run('render.py', '--cast', '--storyboard'); run('finish.py', str(film), '--script-only')
     if 'sound' in steps: run('soundkit.py', str(film), 'output')

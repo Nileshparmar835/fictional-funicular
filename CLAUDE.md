@@ -6,6 +6,9 @@ The normal way to make a new film is the data-driven **studio/** engine, which r
 one expressive English Kokoro narrator (default af_nicole) over dimensional toon-outlined 3D characters, fast cuts, big captions, a
 silent-music clue and a final visual consequence. **Read docs/Playbook.md (style, numbers) and docs/FilmSpec.md (format) first.**
 
+## Narration engines
+Default Kokoro (`voice.py`). Hindi/multilingual: Supertonic 3 via `"narrator": {"engine": "supertonic"}`; read .claude/skills/supertonic-voice/SKILL.md. Weights live in models/supertonic3 (tools/get_supertonic.py).
+
 ## Rules
 0. FIRST, for every new film, run the **viral-animated-script** skill (.claude/skills/viral-animated-script/SKILL.md): research what is trending in animated
    entertainment on YouTube/TikTok/Reels, write episodes/<Title>/research.md, choose the hook, and write a retention-first script for the default narrator `af_nicole`.
