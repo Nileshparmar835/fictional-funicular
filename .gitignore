@@ -17,3 +17,5 @@ episodes/*/render.log
 .env.*
 models/supertonic3/onnx/vector_estimator.onnx
 models/supertonic3/onnx/vocoder.onnx
+docs/analysis/hindi_voice_eval/samples/
+episodes/*/audio/*.wav

@@ -4,7 +4,7 @@ description: Write Hindi (or other non-English) narration scripts and expression
 ---
 # Writing Hindi scripts and expression for Supertonic 3
 
-Run viral-animated-script first for topic/hook/structure, then use this skill to write the actual lines. Voice setup and settings: supertonic-voice skill.
+Run shorts-trend-researcher, factual-researcher and hook-generator first for topic/hook/structure, then use this skill to write the actual lines. Voice setup and settings: supertonic-voice skill.
 
 ## How the model reads text (verified in the official code and by measurement)
 - It reads raw Unicode characters wrapped as `<hi>...</hi>`. No phonemizer, no dictionary: **what you spell is what it says.** Spell like you speak.
@@ -14,6 +14,12 @@ Run viral-animated-script first for topic/hook/structure, then use this skill to
 - Dashes, quotes, brackets and slashes are stripped to spaces/commas, emojis are deleted.
 - Text over 300 characters is chunked at sentence ends with a 0.28 s gap, so keep each beat to one thought under ~120 characters.
 - Measured effects (F2, same sentence): "..." adds about 0.3 s of hesitation vs ".", a comma shortens the gap, `<breath>` adds about 0.45 s, `<sigh>` about 0.35 s, `<laugh>` about 0.4 s. `total_steps` changes quality, not timing; speed changes timing (0.9 → +11%, 1.25 → -20%).
+
+## Everyday words, not textbook words
+A narrator speaks the Hindi people use, not the dictionary's: **भाप, not जलवाष्प; शुरू, not प्रारंभ; पर/लेकिन, not परंतु; इंतज़ार, not प्रतीक्षा; मदद, not सहायता; पानी, not जल.** Stiff Sanskrit-derived words (tatsam) sound like a news bulletin or a textbook, and the model reads them with less natural rhythm. Test: would you say it to a friend over chai? If not, swap it.
+- Full swap list: `tools/hindi_everyday.json` (about 70 pairs). `tools/supertonic_lint.py` warns on each one it finds. Add pairs as you meet them.
+- Prefer the word that is also in everyday Urdu/Persian/English use (इंतज़ार, ज़रूर, दिक्कत, ऑफिस, प्रमोशन); keep formal words only for a character who would really speak that way (a pompous boss) and as a joke.
+- Research note: the public TTS guides I found (Sarvam, ElevenLabs, Netflix Hindi style guide) cover punctuation, numbers and sentence length but give no word lists, and Sarvam's advice (Latin script for English words) is for its own model, not Supertonic. The swap list comes from general Hindi usage and is not tested by ear on this model; keep a native listener in the loop.
 
 ## Expression toolbox (use punctuation first, tags second, speed last)
 | Want | Write |

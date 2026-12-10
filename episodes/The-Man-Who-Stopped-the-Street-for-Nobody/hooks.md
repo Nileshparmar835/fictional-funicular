@@ -1,0 +1,11 @@
+# Ten first lines (image / question / number-rule / slightly wrong / frame-1, 0-2 each)
+1. Every morning at eight-oh-three, a man stopped the whole street for nobody. (2/2/2/2/2 = 10) <- CHOSEN
+2. The crossing guard held up his sign for an empty road, and he did it for forty seconds. (2/2/2/1/2 = 9)
+3. Nobody ever crossed at eight-oh-three, but the street always waited. (1/2/2/2/1 = 8)
+4. The town fined him for stopping traffic. He did it again the next morning. (1/2/1/1/1 = 6)
+5. I counted to forty every morning, and a stranger counted with me. (1/2/2/1/0 = 6)
+6. There is a crosswalk where cars wait for a person who never comes. (2/2/0/1/2 = 7)
+7. Mister Pell was paid to stop traffic. He stopped it for me, and he never knew my name. (1/1/0/1/0 = 3)
+8. At eight-oh-three, forty cars waited for a child they could not see. (2/2/2/1/1 = 8)
+9. My street has one rule: at eight-oh-three, everyone waits. (1/2/2/1/1 = 7)
+10. The sign said STOP. The road was empty. He held it anyway. (2/2/0/2/2 = 8)

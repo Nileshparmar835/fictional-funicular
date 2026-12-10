@@ -1,0 +1,155 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.16512,
+    "text": "Every morning at eight-oh-three, a man stopped the whole street for nobody.",
+    "delivery": "hook",
+    "speed": 1.1,
+    "pause": 0.16
+  },
+  {
+    "id": "rule",
+    "start": 4.32512,
+    "speech_end": 8.16404,
+    "text": "Buses. Vans. A milk truck. All waiting for an empty crossing.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "forty",
+    "start": 8.34404,
+    "speech_end": 10.68867,
+    "text": "Forty seconds. Every single day.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "mock",
+    "start": 11.23867,
+    "speech_end": 17.61033,
+    "text": "Horns blared. Mrs. Dube marched into the road and shouted that he was wasting everyone's time.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "ignore",
+    "start": 17.85033,
+    "speech_end": 21.09917,
+    "text": "Mister Pell never answered. He only watched his wrist.",
+    "delivery": "setup",
+    "speed": 1.02,
+    "pause": 0.36
+  },
+  {
+    "id": "theories",
+    "start": 21.45917,
+    "speech_end": 27.4525,
+    "text": "The street had theories. He was lonely. He was confused. He was waiting for someone who never came.",
+    "delivery": "setup",
+    "speed": 1.02,
+    "pause": 0.36
+  },
+  {
+    "id": "hedge",
+    "start": 27.8125,
+    "speech_end": 31.84175,
+    "text": "I never joined in. I only watched, from behind the hedge.",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "monday",
+    "start": 32.34175,
+    "speech_end": 34.40375,
+    "text": "Then one Monday, he did not come.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "cars",
+    "start": 34.64375,
+    "speech_end": 37.44467,
+    "text": "Eight-oh-three. The cars did not stop.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "count",
+    "start": 37.99467,
+    "speech_end": 44.32337,
+    "text": "I stood behind the hedge, counting. Forty. Forty-one. Forty-two. My feet would not move.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "clue",
+    "start": 44.56338,
+    "speech_end": 47.37138,
+    "text": "Forty seconds. The exact time I needed.",
+    "delivery": "reveal",
+    "speed": 1.0,
+    "pause": 0.4
+  },
+  {
+    "id": "truck",
+    "start": 47.77137,
+    "speech_end": 53.33421,
+    "text": "Ever since a truck passed too close, I could not cross a road without counting to forty.",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "seen",
+    "start": 53.83421,
+    "speech_end": 58.74546,
+    "text": "Mister Pell never once looked at my hedge. He just made the whole street wait.",
+    "delivery": "whisper",
+    "speed": 0.93,
+    "pause": 0.45
+  },
+  {
+    "id": "back",
+    "start": 59.19546,
+    "speech_end": 63.08121,
+    "text": "On Tuesday, he came back. Slower. But exactly on time.",
+    "delivery": "setup",
+    "speed": 1.02,
+    "pause": 0.36
+  },
+  {
+    "id": "step",
+    "start": 63.44121,
+    "speech_end": 65.97008,
+    "text": "I counted to forty. And I stepped out.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "others",
+    "start": 66.21008,
+    "speech_end": 72.12762,
+    "text": "Behind me, a boy came out from the mailbox. A girl from the bus stop. A little one from the hedge.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "final",
+    "start": 72.36763,
+    "speech_end": 76.99271,
+    "text": "At eight-oh-three, the whole street stopped. Not for nobody. For us.",
+    "delivery": "final",
+    "speed": 0.98,
+    "pause": 2.1
+  }
+]

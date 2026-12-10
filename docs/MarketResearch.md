@@ -53,3 +53,12 @@ Reading: unexpected documented stories top the list; absurd comedy gives the bes
 - **Differentiation:** every claim has a source sheet and a visible "stamped" confirmation; the rest of the niche asserts, we show our paper trail. Fiction is labelled as fiction and never stamped.
 - **Name ideas:** The Stamp Desk, Footnote Weird, Strange But Stamped, Mr Footnote Presents. Tagline: "Strange. Documented. Stamped." (Check name availability and trademarks before use; not done.)
 - **Audience:** broad 14-40 curiosity viewers; English first, Hindi version via Supertonic.
+
+
+## UPDATE 2026-12-09 - first-hand analysis of five uploaded clips
+The user uploaded five Ricks Clips videos. They are analysed in `docs/analysis/ricks_clips/` (reports 01-05 and COMPARISON.md). This supersedes the "could not watch any video" gap for these five only; the other claims above stay unverified.
+- **Direct observations (five clips):** all open on a one-sentence paradox with a matching first image; all use a "You see," or "Well," pivot and reveal at 55-75% of runtime; all end without CTA; 55-67 s long; word-by-word captions; moving-camera 3D stick-figure scenes; about 3.1-3.7 words per second by Whisper count.
+- **Contradicts the earlier third-party summary in part:** the tutorial summary said 30 s examples; these clips are 55-67 s. "True stories" is only partly visible: several of these look dramatised or invented.
+- **Verified external info:** none added this round (no creator interviews found; the channel page has only "Hey I'm Rick! Just a regular guy who loves doing voiceovers.").
+- **Hypotheses:** see COMPARISON.md section "What makes it work".
+- **Unknown:** voice, music, SFX, production workflow, analytics. Not inferred.

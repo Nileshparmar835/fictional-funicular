@@ -1,0 +1,884 @@
+{
+ "title": "The Man Who Stopped the Street for Nobody",
+ "narrator": {
+  "voice": "af_nicole",
+  "name": "Ana"
+ },
+ "music": {
+  "key": 57,
+  "start": "mystery"
+ },
+ "accent": [
+  "nobody",
+  "forty",
+  "hedge",
+  "us",
+  "eight-oh-three"
+ ],
+ "cast": {
+  "ana": {
+   "name": "Ana",
+   "role": "narrator, twelve",
+   "coat": "#4aa3d6",
+   "accent": "#ffe9a8",
+   "hair": "#3a2a22",
+   "hairStyle": "ponytail",
+   "pattern": "hoodie",
+   "blush": true,
+   "size": 0.95
+  },
+  "pell": {
+   "name": "Mr. Pell",
+   "role": "crossing guard",
+   "coat": "#d8e63a",
+   "accent": "#ffffff",
+   "hair": "#d0d0d0",
+   "hairStyle": "cap",
+   "pattern": "raincoat",
+   "elder": true,
+   "size": 1.05
+  },
+  "dube": {
+   "name": "Mrs. Dube",
+   "role": "furious neighbour",
+   "coat": "#a064c8",
+   "accent": "#ffe9a8",
+   "hair": "#6a5a6a",
+   "hairStyle": "curly",
+   "pattern": "cardigan",
+   "glasses": true,
+   "elder": true,
+   "size": 0.95
+  },
+  "boy": {
+   "name": "Tomi",
+   "role": "hides by the mailbox",
+   "coat": "#e8782f",
+   "accent": "#ffe9a8",
+   "hair": "#2b2233",
+   "hairStyle": "cap",
+   "pattern": "hoodie",
+   "size": 0.9
+  },
+  "twin": {
+   "name": "Rina",
+   "role": "waits at the bus stop",
+   "coat": "#e0558a",
+   "accent": "#ffffff",
+   "hair": "#2b2233",
+   "hairStyle": "bun",
+   "pattern": "stars",
+   "size": 0.88
+  },
+  "girl": {
+   "name": "Sol",
+   "role": "smallest of the hidden ones",
+   "coat": "#4aa87a",
+   "accent": "#ffe9a8",
+   "hair": "#7a4a2a",
+   "hairStyle": "hood",
+   "pattern": "hoodie",
+   "size": 0.85,
+   "freckles": true
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "street",
+   "time": "dawn",
+   "props": [
+    {
+     "p": "house",
+     "x": -5,
+     "z": -3.9,
+     "color": "#8a4a62"
+    },
+    {
+     "p": "house",
+     "x": -2.6,
+     "z": -3.9,
+     "color": "#4d6a8c"
+    },
+    {
+     "p": "house",
+     "x": -0.2,
+     "z": -3.9,
+     "color": "#a06a48"
+    },
+    {
+     "p": "house",
+     "x": 2.2,
+     "z": -3.9,
+     "color": "#5c4a80"
+    },
+    {
+     "p": "house",
+     "x": 4.6,
+     "z": -3.9,
+     "color": "#3f7468"
+    },
+    {
+     "p": "streetlamp",
+     "x": -3.0,
+     "z": -2.2,
+     "power": 3
+    },
+    {
+     "p": "tree",
+     "x": 3.9,
+     "z": -2.5
+    },
+    {
+     "p": "tree",
+     "x": -4.4,
+     "z": -2.6
+    },
+    {
+     "p": "hedge",
+     "x": -1.4,
+     "z": -1.95,
+     "n": 6
+    },
+    {
+     "p": "mailbox",
+     "x": 1.8,
+     "z": -2.0
+    },
+    {
+     "p": "busstop",
+     "x": 2.8,
+     "z": -2.3
+    },
+    {
+     "p": "zebra",
+     "x": 0,
+     "z": -0.2,
+     "len": 3.0,
+     "n": 6,
+     "id": "zebra"
+    },
+    {
+     "p": "stopsign",
+     "x": 0.5,
+     "z": 0.2,
+     "id": "sign"
+    },
+    {
+     "p": "car",
+     "x": -2.5,
+     "z": 0.7,
+     "color": "#2f6fd0",
+     "id": "carL"
+    },
+    {
+     "p": "car",
+     "x": 2.9,
+     "z": 0.7,
+     "color": "#e8b04a",
+     "ry": 3.1416,
+     "id": "carR"
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "spoken": "Every morning at eight-oh-three, a man stopped the whole street for nobody.",
+   "place": "street",
+   "who": [
+    "pell"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "calm",
+    "deadpan"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "wide",
+   "pill": "8:03 AM",
+   "music": "mystery",
+   "delivery": "hook"
+  },
+  {
+   "id": "rule",
+   "spoken": "Buses. Vans. A milk truck. All waiting for an empty crossing.",
+   "place": "street",
+   "who": [
+    "pell"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "deadpan",
+   "pose": "rest",
+   "energy": 3,
+   "style": "tense",
+   "cam": [
+    "wide",
+    "insert",
+    "medium"
+   ],
+   "insert": [
+    "carL"
+   ],
+   "delivery": "rush",
+   "sfx": [
+    "rumble"
+   ]
+  },
+  {
+   "id": "forty",
+   "spoken": "Forty seconds. Every single day.",
+   "place": "street",
+   "who": [
+    "pell"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "deadpan",
+   "pose": "rest",
+   "energy": 3,
+   "cam": [
+    "close",
+    "insert"
+   ],
+   "insert": [
+    "zebra"
+   ],
+   "pill": "0:40",
+   "delivery": "hit",
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "id": "mock",
+   "spoken": "Horns blared. Mrs. Dube marched into the road and shouted that he was wasting everyone's time.",
+   "place": "street",
+   "who": [
+    "pell",
+    "dube"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0.5,
+     "z": 0.2,
+     "face": "cam"
+    },
+    "dube": {
+     "x": -0.6,
+     "z": 0.2,
+     "face": "pell"
+    }
+   },
+   "mood": {
+    "pell": "calm",
+    "dube": "angry"
+   },
+   "pose": {
+    "pell": "rest",
+    "dube": [
+     "hips",
+     "point"
+    ]
+   },
+   "energy": 3,
+   "style": "comic",
+   "sfx": [
+    {
+     "name": "buzz",
+     "at": 0.2
+    },
+    {
+     "name": "buzz",
+     "at": 0.6
+    }
+   ],
+   "delivery": "story"
+  },
+  {
+   "id": "ignore",
+   "spoken": "Mister Pell never answered. He only watched his wrist.",
+   "place": "street",
+   "who": [
+    "pell"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "deadpan",
+   "pose": "rest",
+   "energy": 2,
+   "style": "intimate",
+   "cam": [
+    "medium",
+    "close"
+   ],
+   "delivery": "setup"
+  },
+  {
+   "id": "theories",
+   "spoken": "The street had theories. He was lonely. He was confused. He was waiting for someone who never came.",
+   "place": "street",
+   "who": [
+    "dube",
+    "pell"
+   ],
+   "stand": {
+    "dube": {
+     "x": -0.6,
+     "z": 0.2,
+     "face": "pell"
+    },
+    "pell": {
+     "x": 0.5,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "dube": "smug",
+    "pell": "calm"
+   },
+   "pose": {
+    "dube": "shrug",
+    "pell": "rest"
+   },
+   "energy": 2,
+   "style": "tense",
+   "music": "suspicion",
+   "delivery": "setup",
+   "cam": [
+    "medium",
+    "close",
+    "wide"
+   ]
+  },
+  {
+   "id": "hedge",
+   "spoken": "I never joined in. I only watched, from behind the hedge.",
+   "place": "street",
+   "who": [
+    "ana"
+   ],
+   "stand": {
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "sad",
+    "think"
+   ],
+   "pose": [
+    "rest",
+    "press"
+   ],
+   "energy": 1,
+   "style": "intimate",
+   "cam": [
+    "medium",
+    "close"
+   ],
+   "music": "sad",
+   "delivery": "confess"
+  },
+  {
+   "id": "monday",
+   "spoken": "Then one Monday, he did not come.",
+   "place": "street",
+   "who": [
+    "ana"
+   ],
+   "stand": {
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "calm",
+    "surprise"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "tense",
+   "cam": [
+    "wide",
+    "insert"
+   ],
+   "insert": [
+    "zebra"
+   ],
+   "music": "suspicion",
+   "delivery": "story",
+   "world": [
+    {
+     "type": "item",
+     "id": "sign",
+     "show": false,
+     "chunk": 0
+    }
+   ]
+  },
+  {
+   "id": "cars",
+   "spoken": "Eight-oh-three. The cars did not stop.",
+   "place": "street",
+   "who": [
+    "ana"
+   ],
+   "stand": {
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": "panic",
+   "pose": "fear",
+   "energy": 3,
+   "style": "chase",
+   "music": "chase",
+   "delivery": "hit",
+   "whip": true,
+   "sfx": [
+    "whoosh",
+    "rumble",
+    "whoosh"
+   ],
+   "pill": "8:03 AM",
+   "world": [
+    {
+     "type": "item",
+     "id": "sign",
+     "show": false
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "spoken": "I stood behind the hedge, counting. Forty. Forty-one. Forty-two. My feet would not move.",
+   "place": "street",
+   "who": [
+    "ana"
+   ],
+   "stand": {
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "panic",
+    "sad"
+   ],
+   "pose": "fear",
+   "energy": 3,
+   "style": "tense",
+   "delivery": "build",
+   "nums": {
+    "ana": "40"
+   },
+   "sfx": [
+    "heartbeat"
+   ],
+   "world": [
+    {
+     "type": "item",
+     "id": "sign",
+     "show": false
+    }
+   ]
+  },
+  {
+   "id": "clue",
+   "spoken": "Forty seconds. The exact time I needed.",
+   "place": "street",
+   "who": [
+    "ana"
+   ],
+   "stand": {
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": "sad",
+   "pose": "press",
+   "energy": 1,
+   "style": "intimate",
+   "cam": [
+    "close",
+    "extreme"
+   ],
+   "clue": true,
+   "nums": {
+    "ana": null
+   },
+   "delivery": "reveal",
+   "reveal": true,
+   "world": [
+    {
+     "type": "item",
+     "id": "sign",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "truck",
+   "spoken": "Ever since a truck passed too close, I could not cross a road without counting to forty.",
+   "place": "street",
+   "who": [
+    "ana"
+   ],
+   "stand": {
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": "sad",
+   "pose": "hug",
+   "acts": {
+    "ana": {
+     "tear": 1
+    }
+   },
+   "energy": 1,
+   "style": "intimate",
+   "music": "sad",
+   "delivery": "confess"
+  },
+  {
+   "id": "seen",
+   "spoken": "Mister Pell never once looked at my hedge. He just made the whole street wait.",
+   "place": "street",
+   "who": [
+    "pell",
+    "ana"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0.5,
+     "z": 0.2,
+     "face": "cam"
+    },
+    "ana": {
+     "x": -1.4,
+     "z": -2.5,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "pell": "calm",
+    "ana": "sad"
+   },
+   "pose": {
+    "pell": "rest",
+    "ana": "hug"
+   },
+   "acts": {
+    "ana": {
+     "tear": 1
+    }
+   },
+   "energy": 1,
+   "style": "wide",
+   "cam": [
+    "wide",
+    "close",
+    "extreme"
+   ],
+   "delivery": "whisper"
+  },
+  {
+   "id": "back",
+   "spoken": "On Tuesday, he came back. Slower. But exactly on time.",
+   "place": "street",
+   "who": [
+    "pell"
+   ],
+   "stand": {
+    "pell": {
+     "x": 0,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "calm",
+    "smile"
+   ],
+   "pose": [
+    "rest",
+    "wave"
+   ],
+   "energy": 2,
+   "style": "calm",
+   "music": "warm",
+   "delivery": "setup",
+   "world": [
+    {
+     "type": "item",
+     "id": "sign",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "step",
+   "spoken": "I counted to forty. And I stepped out.",
+   "place": "street",
+   "who": [
+    "ana",
+    "pell"
+   ],
+   "stand": {
+    "pell": {
+     "x": 1.0,
+     "z": 0.2,
+     "face": "cam"
+    },
+    "ana": {
+     "x": -0.6,
+     "z": 0.9,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "ana": [
+     "panic",
+     "calm",
+     "smile"
+    ],
+    "pell": "calm"
+   },
+   "pose": {
+    "ana": [
+     "fear",
+     "rest",
+     "cheer"
+    ],
+    "pell": "rest"
+   },
+   "energy": 2,
+   "style": "wonder",
+   "music": "wonder",
+   "move": {
+    "ana": {
+     "from": [
+      -1.4,
+      -2.3
+     ],
+     "to": [
+      -0.6,
+      0.9
+     ],
+     "dur": 2.2,
+     "chunk": 0
+    }
+   },
+   "delivery": "build",
+   "sfx": [
+    {
+     "name": "step",
+     "at": 0.8
+    },
+    {
+     "name": "step",
+     "at": 1.3
+    },
+    {
+     "name": "step",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "id": "others",
+   "spoken": "Behind me, a boy came out from the mailbox. A girl from the bus stop. A little one from the hedge.",
+   "place": "street",
+   "who": [
+    "ana",
+    "pell",
+    "boy",
+    "twin",
+    "girl"
+   ],
+   "stand": {
+    "pell": {
+     "x": 1.0,
+     "z": 0.2,
+     "face": "cam"
+    },
+    "ana": {
+     "x": -0.6,
+     "z": 0.9,
+     "face": "cam"
+    },
+    "boy": {
+     "x": 0.0,
+     "z": 0.5,
+     "face": "cam"
+    },
+    "twin": {
+     "x": -0.3,
+     "z": 0.0,
+     "face": "cam"
+    },
+    "girl": {
+     "x": 0.3,
+     "z": -0.4,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "ana": "smile",
+    "boy": "smile",
+    "twin": "smile",
+    "girl": "smile",
+    "pell": "smile"
+   },
+   "pose": {
+    "ana": "rest",
+    "boy": "rest",
+    "twin": "rest",
+    "girl": "rest",
+    "pell": "rest"
+   },
+   "energy": 2,
+   "style": "wonder",
+   "cam": [
+    "medium",
+    "wide",
+    "medium"
+   ],
+   "delivery": "build",
+   "move": {
+    "boy": {
+     "from": [
+      1.8,
+      -2.0
+     ],
+     "to": [
+      0.0,
+      0.5
+     ],
+     "dur": 1.6,
+     "chunk": 0
+    },
+    "twin": {
+     "from": [
+      2.8,
+      -2.2
+     ],
+     "to": [
+      -0.3,
+      0.0
+     ],
+     "dur": 1.6,
+     "chunk": 1
+    },
+    "girl": {
+     "from": [
+      -1.0,
+      -2.0
+     ],
+     "to": [
+      0.3,
+      -0.4
+     ],
+     "dur": 1.6,
+     "chunk": 2
+    }
+   },
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "spoken": "At eight-oh-three, the whole street stopped. Not for nobody. For us.",
+   "place": "street",
+   "who": [
+    "ana",
+    "pell",
+    "boy",
+    "twin",
+    "girl"
+   ],
+   "stand": {
+    "pell": {
+     "x": 1.0,
+     "z": 0.2,
+     "face": "cam"
+    },
+    "ana": {
+     "x": -0.6,
+     "z": 0.9,
+     "face": "cam"
+    },
+    "boy": {
+     "x": 0.0,
+     "z": 0.5,
+     "face": "cam"
+    },
+    "twin": {
+     "x": -0.3,
+     "z": 0.0,
+     "face": "cam"
+    },
+    "girl": {
+     "x": 0.3,
+     "z": -0.4,
+     "face": "cam"
+    }
+   },
+   "mood": "smile",
+   "pose": "cheer",
+   "energy": 1,
+   "style": "wide",
+   "cam": [
+    "medium",
+    "wide"
+   ],
+   "holdCam": "wide",
+   "music": "triumph",
+   "delivery": "final",
+   "flash": true,
+   "pill": "8:03 AM"
+  }
+ ]
+}

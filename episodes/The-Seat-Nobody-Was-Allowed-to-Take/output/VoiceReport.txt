@@ -1,0 +1,17 @@
+01 hook         hook     speed 1.10 pause 0.16 voice am_michael  4.74s  3.0 w/s
+02 rule         rush     speed 1.15 pause 0.18 voice am_michael  2.94s  2.4 w/s
+03 first        story    speed 1.06 pause 0.24 voice am_michael  2.55s  4.3 w/s
+04 silent       hit      speed 0.95 pause 0.55 voice am_michael  1.79s  2.8 w/s
+05 taken        twist    speed 0.98 pause 0.45 voice am_michael  4.07s  2.5 w/s
+06 tourist      story    speed 1.06 pause 0.24 voice am_michael  6.45s  2.8 w/s
+07 theories     setup    speed 1.02 pause 0.36 voice am_michael  4.37s  3.4 w/s
+08 watch        build    speed 1.04 pause 0.24 voice am_michael  3.91s  3.3 w/s
+09 nine         hit      speed 0.95 pause 0.55 voice am_michael  2.82s  2.5 w/s
+10 woman        story    speed 1.06 pause 0.24 voice am_michael  3.34s  3.3 w/s
+11 clue         reveal   speed 1.00 pause 0.40 voice am_michael  3.69s  2.7 w/s
+12 lucky        confess  speed 0.97 pause 0.50 voice am_michael  5.06s  2.8 w/s
+13 knew         whisper  speed 0.93 pause 0.45 voice am_michael  3.84s  2.9 w/s
+14 missed       confess  speed 0.97 pause 0.50 voice am_michael  4.92s  2.8 w/s
+15 today        build    speed 1.04 pause 0.24 voice am_michael  2.53s  3.2 w/s
+16 final        final    speed 0.98 pause 2.10 voice am_michael  5.56s  3.2 w/s
+total 69.98s, speed std 0.059

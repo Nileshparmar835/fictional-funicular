@@ -7,7 +7,7 @@ Everything below is distilled from how that film was made. Follow it for every n
 ```sh
 ./setup.sh                                   # once: venv, pinned packages, Chromium
 python new_video.py "The Last Ticket"        # creates episodes/The-Last-Ticket/film.json
-# run the viral-animated-script skill: trend research -> research.md, hooks.md, script (narrator af_nicole); then fill film.json (cast, places, beats; see docs/FilmSpec.md and episodes/The-Porch-Light/film.json)
+# run the shorts-trend-researcher skill: trend research -> research.md, hooks.md, script (narrator af_nicole); then fill film.json (cast, places, beats; see docs/FilmSpec.md and episodes/The-Porch-Light/film.json)
 python studio/make_video.py episodes/The-Last-Ticket/film.json          # voice + automatic shots + Cast.jpg + numbered Storyboard.jpg (about 2 min)
 python studio/make_video.py episodes/The-Last-Ticket/film.json --full   # sound, every frame (~0.45 s each), encode, QA (about 20 min)
 ```

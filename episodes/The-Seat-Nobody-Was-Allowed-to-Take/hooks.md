@@ -1,0 +1,12 @@
+# Ten first lines (image / question / number-rule / slightly wrong / frame-1, 0-2 each)
+1. The six-forty train was packed, but one seat stayed empty, and nobody would sit. (2/2/1/2/2 = 9) <- CHOSEN (echoed in the last line)
+2. Forty people stood for nine stops so one blue seat could stay empty. (2/2/2/1/2 = 9, gives away the number but not the reason; used as the clue line)
+3. On the morning train, there is one seat you are not allowed to take. (1/2/1/2/1 = 7)
+4. I sat in the empty seat, and the whole train went silent. (2/2/0/2/2 = 8)
+5. Every commuter on the six-forty knows the rule: never sit by the window in row four. (1/2/2/1/1 = 7)
+6. The seat was empty. The train was full. Nobody explained. (2/2/0/1/2 = 7)
+7. A tourist sat down, and four strangers calmly walked him out of the carriage. (2/2/1/2/1 = 8)
+8. Nine stops. Forty people. One empty seat. (2/2/2/1/2 = 9)
+9. The only person who ever sat there had no idea we were saving it. (1/2/0/2/0 = 5)
+10. Our train had a ghost, and she always sat by the window. (1/2/0/2/1 = 6)
+Tie between 1 and 8: line 1 chosen because the last line can echo it as a loop.

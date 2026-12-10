@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.73837,
+    "text": "The six-forty train was packed, but one seat stayed empty, and nobody would sit.",
+    "delivery": "hook",
+    "speed": 1.1,
+    "pause": 0.16
+  },
+  {
+    "id": "rule",
+    "start": 4.89837,
+    "speech_end": 7.84187,
+    "text": "Forty people standing. One blue seat. Empty.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "first",
+    "start": 8.02187,
+    "speech_end": 10.57192,
+    "text": "My first week, I was tired, so I sat in it.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "silent",
+    "start": 10.81192,
+    "speech_end": 12.59763,
+    "text": "The whole carriage went silent.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "taken",
+    "start": 13.14762,
+    "speech_end": 17.21921,
+    "text": "Mister Park lifted his briefcase and said one word. Taken.",
+    "delivery": "twist",
+    "speed": 0.98,
+    "pause": 0.45
+  },
+  {
+    "id": "tourist",
+    "start": 17.66921,
+    "speech_end": 24.11829,
+    "text": "The next week, a tourist sat down. Four strangers stood up, smiled, and walked him two carriages away.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "theories",
+    "start": 24.35829,
+    "speech_end": 28.72708,
+    "text": "Everyone had a theory. It was cursed. It was haunted. I believed all of it.",
+    "delivery": "setup",
+    "speed": 1.02,
+    "pause": 0.36
+  },
+  {
+    "id": "watch",
+    "start": 29.08708,
+    "speech_end": 33.00117,
+    "text": "So one morning, I stood beside the seat, and I watched the doors.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "nine",
+    "start": 33.24117,
+    "speech_end": 36.06221,
+    "text": "Stop nine. Bell Street. The doors opened.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "woman",
+    "start": 36.61221,
+    "speech_end": 39.94804,
+    "text": "An old woman climbed in, one slow step at a time.",
+    "delivery": "story",
+    "speed": 1.06,
+    "pause": 0.24
+  },
+  {
+    "id": "clue",
+    "start": 40.18804,
+    "speech_end": 43.87804,
+    "text": "Forty people had been standing for nine stops. For her.",
+    "delivery": "reveal",
+    "speed": 1.0,
+    "pause": 0.4
+  },
+  {
+    "id": "lucky",
+    "start": 44.27804,
+    "speech_end": 49.33371,
+    "text": "She sat down, smiled, and said to nobody, \"Lucky me. It is always free.\"",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "knew",
+    "start": 49.83371,
+    "speech_end": 53.67854,
+    "text": "She had no idea. And forty strangers let her believe it.",
+    "delivery": "whisper",
+    "speed": 0.93,
+    "pause": 0.45
+  },
+  {
+    "id": "missed",
+    "start": 54.12854,
+    "speech_end": 59.05096,
+    "text": "Last week, she missed three days. The seat stayed empty. We all stood anyway.",
+    "delivery": "confess",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "today",
+    "start": 59.55096,
+    "speech_end": 62.07867,
+    "text": "This morning, the doors opened at Bell Street.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "final",
+    "start": 62.31867,
+    "speech_end": 67.87929,
+    "text": "The six-forty was packed. One seat stayed empty. And every one of us knew who it was for.",
+    "delivery": "final",
+    "speed": 0.98,
+    "pause": 2.1
+  }
+]

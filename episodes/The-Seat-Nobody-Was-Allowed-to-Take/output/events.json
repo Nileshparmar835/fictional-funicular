@@ -1,0 +1,144 @@
+[
+{
+"t": 1.878,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 3.628,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 6.464,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 8.928,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 9.728,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "heartbeat",
+"t": 10.812
+},
+{
+"t": 12.01,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 15.145,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 16.508,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 18.45,
+"kind": "walk",
+"dur": 2.5
+},
+{
+"t": 18.45,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 20.2,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 21.4,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 22.325,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 25.633,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 26.558,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 27.508,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 30.113,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 31.688,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 33.241,
+"kind": "flash"
+},
+{
+"kind": "ding",
+"t": 33.241
+},
+{
+"kind": "door",
+"t": 33.241
+},
+{
+"t": 34.068,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 34.992,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 36.612,
+"kind": "walk",
+"dur": 3.0
+},
+{
+"t": 42.536,
+"kind": "hit"
+},
+{
+"t": 42.566,
+"kind": "flash"
+},
+{
+"kind": "ding",
+"t": 59.551
+},
+{
+"t": 60.343,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 62.319,
+"kind": "flash"
+}
+]

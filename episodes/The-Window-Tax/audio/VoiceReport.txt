@@ -1,0 +1,11 @@
+01 hook         hook     speed 1.10 pause 0.16 voice M1 steps 12  4.90s
+02 pivot        story    speed 1.05 pause 0.24 voice M1 steps 12  4.11s
+03 rule         hit      speed 0.95 pause 0.55 voice M1 steps 12  2.54s
+04 bricks       rush     speed 1.15 pause 0.18 voice M1 steps 12  3.74s
+05 false        setup    speed 1.00 pause 0.36 voice M1 steps 12  2.75s
+06 years        twist    speed 0.97 pause 0.45 voice M1 steps 12  1.98s
+07 doctors      confess  speed 0.95 pause 0.50 voice M1 steps 12  3.63s
+08 repeal       build    speed 1.04 pause 0.24 voice M1 steps 12  2.16s
+09 echo         whisper  speed 0.95 pause 0.45 voice M1 steps 12  5.88s
+10 stamp        final    speed 0.95 pause 2.10 voice M1 steps 12  1.03s
+total 37.95s, speed std 0.068

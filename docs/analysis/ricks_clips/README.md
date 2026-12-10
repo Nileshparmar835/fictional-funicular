@@ -1,0 +1,7 @@
+# Five uploaded Ricks Clips videos - analysis (2026-12-09)
+Method (what was actually done): each MP4 (480x854, 30 fps, 55-67 s, AAC) was decoded here. Audio was transcribed locally with Whisper small (`tools/transcribe_clip.py`, phrase-level timestamps, `raw/*.asr.json`). Every clip was sampled at 2 frames/second into timestamped contact sheets and **I looked at every sheet** (about 20 frames x 5 sheets per clip) to read the burned-in captions and describe shots. Where Whisper missed words I filled them from the captions; those words are marked `[~]`.
+What I could NOT do: **listen**. I cannot judge voice timbre, emotion, music or sound-effect character, so those parts say "not assessed". Loudness (-14.1 LUFS in all five) is measured, but identical values suggest the downloads were loudness-normalised, so it says nothing about the creator's mix (hypothesis).
+Titles come from the file names (vidssave downloads); channel attribution to Ricks Clips is the user's statement, not verified by me.
+Files: `01_astronaut_flush.md`, `02_wwi_tree.md`, `03_samurai_flying_thunder.md`, `04_bank_tunnel_prisoner.md`, `05_spike_effect.md`, `COMPARISON.md`.
+Legend: **OBS** = directly observed in the clip. **HYP** = my hypothesis. **UNK** = cannot be known from the clip.
+Copyright note: transcripts are kept for study of structure only. Do not reuse the scripts, characters, props or shots; the channel identity stays original.

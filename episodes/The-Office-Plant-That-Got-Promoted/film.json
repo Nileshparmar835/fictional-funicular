@@ -1,0 +1,619 @@
+{
+ "title": "दफ़्तर का पौधा जिसका प्रमोशन हो गया",
+ "file": "Office-Plant-Hindi",
+ "narrator": {
+  "engine": "supertonic",
+  "lang": "hi",
+  "voice": "M1",
+  "name": "गोपाल",
+  "steps": 12
+ },
+ "music": {
+  "key": 57,
+  "start": "comic"
+ },
+ "accent": [
+  "छह",
+  "फिकस",
+  "वीपी",
+  "प्रमोशन"
+ ],
+ "cast": {
+  "gopal": {
+   "name": "गोपाल",
+   "role": "narrator, six years, tired",
+   "coat": "#6f8f7a",
+   "accent": "#ffe9a8",
+   "hair": "#2b2233",
+   "hairStyle": "neat",
+   "pattern": "cardigan",
+   "glasses": true,
+   "size": 1.0
+  },
+  "boss": {
+   "name": "बॉस",
+   "role": "loves the plant",
+   "coat": "#44485a",
+   "accent": "#d6303c",
+   "hair": "#222222",
+   "hairStyle": "bald",
+   "pattern": "suit",
+   "size": 1.1
+  }
+ },
+ "places": {
+  "office": {
+   "kind": "office",
+   "time": "day",
+   "props": [
+    {
+     "p": "desk",
+     "x": -0.2,
+     "z": -1.2
+    },
+    {
+     "p": "monitor",
+     "x": -0.2,
+     "y": 0.82,
+     "z": -1.3
+    },
+    {
+     "p": "clock",
+     "x": 1.8,
+     "z": -1.78,
+     "h": 9,
+     "m": 15
+    },
+    {
+     "p": "window",
+     "x": -2.0,
+     "z": -1.78
+    },
+    {
+     "p": "plant",
+     "x": 1.5,
+     "z": -1.2,
+     "id": "ficus",
+     "s": 1.0,
+     "color": "#3f9a4a"
+    },
+    {
+     "p": "board",
+     "x": 0.9,
+     "z": -1.78,
+     "text": "कर्मचारी फिकस",
+     "id": "board"
+    }
+   ]
+  },
+  "office2": {
+   "kind": "office",
+   "time": "day",
+   "props": [
+    {
+     "p": "desk",
+     "x": -0.2,
+     "z": -1.2
+    },
+    {
+     "p": "monitor",
+     "x": -0.2,
+     "y": 0.82,
+     "z": -1.3
+    },
+    {
+     "p": "clock",
+     "x": 1.8,
+     "z": -1.78,
+     "h": 9,
+     "m": 15
+    },
+    {
+     "p": "window",
+     "x": -2.0,
+     "z": -1.78
+    },
+    {
+     "p": "plant",
+     "x": 1.5,
+     "z": -1.2,
+     "id": "ficus",
+     "s": 2.6,
+     "color": "#3f9a4a"
+    },
+    {
+     "p": "board",
+     "x": 0.9,
+     "z": -1.78,
+     "text": "वीपी ग्रोथ",
+     "id": "board"
+    }
+   ]
+  },
+  "night": {
+   "kind": "office",
+   "time": "night",
+   "props": [
+    {
+     "p": "desk",
+     "x": -0.2,
+     "z": -1.2
+    },
+    {
+     "p": "monitor",
+     "x": -0.2,
+     "y": 0.82,
+     "z": -1.3
+    },
+    {
+     "p": "clock",
+     "x": 1.8,
+     "z": -1.78,
+     "h": 9,
+     "m": 15
+    },
+    {
+     "p": "window",
+     "x": -2.0,
+     "z": -1.78
+    },
+    {
+     "p": "plant",
+     "x": 1.5,
+     "z": -1.2,
+     "id": "ficus",
+     "s": 1.0,
+     "color": "#3f9a4a"
+    }
+   ]
+  },
+  "office3": {
+   "kind": "office",
+   "time": "day",
+   "props": [
+    {
+     "p": "desk",
+     "x": -0.2,
+     "z": -1.2
+    },
+    {
+     "p": "monitor",
+     "x": -0.2,
+     "y": 0.82,
+     "z": -1.3
+    },
+    {
+     "p": "clock",
+     "x": 1.8,
+     "z": -1.78,
+     "h": 9,
+     "m": 15
+    },
+    {
+     "p": "window",
+     "x": -2.0,
+     "z": -1.78
+    },
+    {
+     "p": "plant",
+     "x": 1.5,
+     "z": -1.2,
+     "id": "ficus",
+     "s": 1.0,
+     "color": "#3f9a4a"
+    },
+    {
+     "p": "board",
+     "x": 0.9,
+     "z": -1.78,
+     "text": "कर्मचारी फिकस",
+     "id": "board"
+    },
+    {
+     "p": "plant",
+     "x": -1.7,
+     "z": -1.0,
+     "id": "ficus2",
+     "s": 1.2,
+     "color": "#2d7a38"
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "spoken": "छह साल मैंने काम किया. पौधे ने छह हफ़्ते. कोने वाली डेस्क... उसे मिल गई.",
+   "place": "office",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "sad"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "hook",
+   "music": "comic",
+   "focus": "ficus",
+   "cam": [
+    "medium",
+    "insert",
+    "wide"
+   ],
+   "insert": [
+    "ficus",
+    null
+   ],
+   "pill": "सोमवार"
+  },
+  {
+   "id": "announce",
+   "spoken": "सोमवार को एचआर ने ऐलान किया. इस महीने का बेस्ट कर्मचारी... मिस्टर फिकस!",
+   "place": "office",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": "surprise",
+   "pose": "rest",
+   "energy": 2,
+   "style": "reveal",
+   "delivery": "reveal",
+   "music": "comic",
+   "flash": true
+  },
+  {
+   "id": "clap",
+   "spoken": "मैंने ताली बजाई. धीरे. बहुत धीरे.",
+   "place": "office",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "frown"
+   ],
+   "pose": "clap",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "story",
+   "music": "comic"
+  },
+  {
+   "id": "nameplate",
+   "spoken": "पौधे को नेमप्लेट मिली. मुझे? एक स्टिकी नोट.",
+   "place": "office",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "frown",
+    "sad"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "story",
+   "music": "comic",
+   "focus": "board",
+   "cam": [
+    "insert",
+    "medium"
+   ],
+   "insert": [
+    "board",
+    null
+   ]
+  },
+  {
+   "id": "meet",
+   "spoken": "मीटिंग में उसे रोज़ बुलाया जाता था. वो कुछ बोलता नहीं था.",
+   "place": "office",
+   "who": [
+    "gopal",
+    "boss"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.55,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "boss": {
+     "x": 0.6,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "smug"
+   ],
+   "pose": "rest",
+   "energy": 3,
+   "style": "comic",
+   "delivery": "rush",
+   "music": "comic"
+  },
+  {
+   "id": "deep",
+   "spoken": "सब कहते, कितना गहरा सोचता है!",
+   "place": "office",
+   "who": [
+    "gopal",
+    "boss"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.55,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "boss": {
+     "x": 0.6,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "smug"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "twist",
+   "music": "comic"
+  },
+  {
+   "id": "grow",
+   "spoken": "बॉस बोले, फिकस की ग्रोथ ज़बरदस्त है.",
+   "place": "office",
+   "who": [
+    "gopal",
+    "boss"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.55,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "boss": {
+     "x": 0.6,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "smug",
+    "angry",
+    "deadpan"
+   ],
+   "pose": "point",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "story",
+   "music": "comic"
+  },
+  {
+   "id": "grow2",
+   "spoken": "मैंने कहा, मेरी भी है!",
+   "place": "office",
+   "who": [
+    "gopal",
+    "boss"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.55,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "boss": {
+     "x": 0.6,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "angry"
+   ],
+   "pose": "point",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "rush",
+   "music": "comic"
+  },
+  {
+   "id": "grow3",
+   "spoken": "बॉस बोले, यहाँ हाइट की बात नहीं हो रही. <laugh>",
+   "place": "office",
+   "who": [
+    "gopal",
+    "boss"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.55,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "boss": {
+     "x": 0.6,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan"
+   ],
+   "pose": "point",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "twist",
+   "music": "comic"
+  },
+  {
+   "id": "budget",
+   "spoken": "पौधे का पानी का अलग बजट था. मेरा? एक काग़ज़ का कप.",
+   "place": "office",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "sad",
+    "deadpan"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "story",
+   "music": "comic",
+   "focus": "ficus"
+  },
+  {
+   "id": "night",
+   "spoken": "उस रात मैंने उसे पानी दिया. <breath> और धीरे से कहा... बॉस, तुम भी थक गए होगे.",
+   "place": "night",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "sad",
+    "think"
+   ],
+   "pose": "hold",
+   "energy": 2,
+   "style": "intimate",
+   "delivery": "confess",
+   "music": "sad",
+   "light": "night"
+  },
+  {
+   "id": "vp",
+   "spoken": "अगले हफ़्ते वो छत तक पहुँच गया. नया टाइटल: वाइस प्रेसिडेंट, ग्रोथ!",
+   "place": "office2",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": "surprise",
+   "pose": "rest",
+   "energy": 2,
+   "style": "wide",
+   "delivery": "build",
+   "music": "comic",
+   "focus": "ficus",
+   "reveal": true
+  },
+  {
+   "id": "desk",
+   "spoken": "और मुझे? कोने वाली डेस्क मिल गई.",
+   "place": "office3",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "smile"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "comic",
+   "delivery": "twist",
+   "music": "comic"
+  },
+  {
+   "id": "final",
+   "spoken": "<sigh> और उसके साथ एक नया पौधा... जो मुझे देख रहा था.",
+   "place": "office3",
+   "who": [
+    "gopal"
+   ],
+   "stand": {
+    "gopal": {
+     "x": -0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "panic"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "intimate",
+   "delivery": "final",
+   "music": "mystery",
+   "clue": false,
+   "focus": "ficus2",
+   "cam": [
+    "medium",
+    "insert"
+   ],
+   "insert": [
+    null,
+    "ficus2"
+   ]
+  }
+ ]
+}

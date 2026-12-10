@@ -1,0 +1,720 @@
+{
+ "title": "The Seat Nobody Was Allowed to Take",
+ "narrator": {
+  "voice": "am_michael",
+  "name": "Noah",
+  "pace": 0.93
+ },
+ "music": {
+  "key": 55,
+  "start": "mystery"
+ },
+ "accent": [
+  "empty",
+  "seat",
+  "forty",
+  "nine",
+  "taken",
+  "six-forty"
+ ],
+ "cast": {
+  "noah": {
+   "name": "Noah",
+   "role": "narrator, fifteen",
+   "coat": "#3a7ad6",
+   "accent": "#ffe9a8",
+   "hair": "#2b2233",
+   "hairStyle": "spiky",
+   "pattern": "hoodie",
+   "size": 0.97
+  },
+  "anand": {
+   "name": "Mrs. Anand",
+   "role": "boards at stop nine",
+   "coat": "#d68a4a",
+   "accent": "#ffe9a8",
+   "hair": "#e8e8e8",
+   "hairStyle": "bun",
+   "pattern": "cardigan",
+   "glasses": true,
+   "elder": true,
+   "size": 0.9
+  },
+  "park": {
+   "name": "Mr. Park",
+   "role": "guards the seat",
+   "coat": "#44485a",
+   "accent": "#d6303c",
+   "hair": "#222222",
+   "hairStyle": "neat",
+   "pattern": "suit",
+   "size": 1.08
+  },
+  "leo": {
+   "name": "Leo",
+   "role": "tourist",
+   "coat": "#e8c63a",
+   "accent": "#ffffff",
+   "hair": "#7a4a2a",
+   "hairStyle": "curly",
+   "pattern": "hoodie",
+   "freckles": true,
+   "size": 1.0
+  },
+  "kia": {
+   "name": "Kia",
+   "role": "commuter with headphones",
+   "coat": "#c8506a",
+   "accent": "#ffe9a8",
+   "hair": "#2a2a3a",
+   "hairStyle": "ponytail",
+   "pattern": "stripes",
+   "accessory": "headphones",
+   "size": 0.98
+  }
+ },
+ "places": {
+  "train": {
+   "kind": "train",
+   "time": "dawn",
+   "props": [
+    {
+     "p": "window",
+     "x": -1.7,
+     "z": -1.78
+    },
+    {
+     "p": "window",
+     "x": 0,
+     "z": -1.78
+    },
+    {
+     "p": "window",
+     "x": 1.7,
+     "z": -1.78
+    },
+    {
+     "p": "trainseat",
+     "x": -0.9,
+     "z": -1.4,
+     "id": "seatL"
+    },
+    {
+     "p": "trainseat",
+     "x": 1.6,
+     "z": -1.4,
+     "id": "seatR"
+    },
+    {
+     "p": "pole",
+     "x": -2.0,
+     "z": 0.0
+    },
+    {
+     "p": "pole",
+     "x": 0.5,
+     "z": 0.3
+    },
+    {
+     "p": "ceilinglight",
+     "x": 0,
+     "z": 0
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "spoken": "The six-forty train was packed, but one seat stayed empty, and nobody would sit.",
+   "place": "train",
+   "who": [
+    "park",
+    "kia",
+    "noah"
+   ],
+   "stand": {
+    "park": {
+     "x": 0.35,
+     "z": 0.1,
+     "face": "cam"
+    },
+    "kia": {
+     "x": -0.35,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "noah": {
+     "x": 0.9,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "calm",
+    "deadpan"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "wide",
+   "cam": [
+    "medium",
+    "insert",
+    "wide"
+   ],
+   "insert": [
+    "seatL",
+    null
+   ],
+   "pill": "6:40 AM",
+   "music": "mystery",
+   "delivery": "hook",
+   "focus": "seatL"
+  },
+  {
+   "id": "rule",
+   "spoken": "Forty people standing. One blue seat. Empty.",
+   "place": "train",
+   "who": [
+    "park",
+    "kia"
+   ],
+   "stand": {
+    "park": {
+     "x": 0.35,
+     "z": 0.1,
+     "face": "cam"
+    },
+    "kia": {
+     "x": -0.35,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": "deadpan",
+   "pose": "rest",
+   "energy": 3,
+   "style": "tense",
+   "cam": [
+    "wide",
+    "insert",
+    "medium"
+   ],
+   "insert": [
+    "seatL",
+    null
+   ],
+   "delivery": "rush",
+   "focus": "seatL"
+  },
+  {
+   "id": "first",
+   "spoken": "My first week, I was tired, so I sat in it.",
+   "place": "train",
+   "who": [
+    "noah"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.9,
+     "z": -0.8,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "calm",
+    "smile"
+   ],
+   "pose": "rest",
+   "acts": {
+    "noah": {
+     "sit": 1
+    }
+   },
+   "energy": 2,
+   "style": "calm",
+   "delivery": "story"
+  },
+  {
+   "id": "silent",
+   "spoken": "The whole carriage went silent.",
+   "place": "train",
+   "who": [
+    "noah",
+    "park"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.9,
+     "z": -0.8,
+     "face": "cam"
+    },
+    "park": {
+     "x": 0.2,
+     "z": -0.8,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "noah": "panic",
+    "park": "angry"
+   },
+   "pose": {
+    "noah": "fear",
+    "park": "rest"
+   },
+   "acts": {
+    "noah": {
+     "sit": 1
+    }
+   },
+   "energy": 3,
+   "style": "tense",
+   "music": "suspicion",
+   "delivery": "hit",
+   "sfx": [
+    "heartbeat"
+   ],
+   "cam": [
+    "medium",
+    "extreme"
+   ]
+  },
+  {
+   "id": "taken",
+   "spoken": "Mister Park lifted his briefcase and said one word. Taken.",
+   "place": "train",
+   "who": [
+    "park"
+   ],
+   "stand": {
+    "park": {
+     "x": 0.2,
+     "z": -0.2,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "deadpan",
+    "angry"
+   ],
+   "pose": [
+    "hold",
+    "point"
+   ],
+   "energy": 2,
+   "style": "intimate",
+   "cam": [
+    "medium",
+    "close"
+   ],
+   "delivery": "twist"
+  },
+  {
+   "id": "tourist",
+   "spoken": "The next week, a tourist sat down. Four strangers stood up, smiled, and walked him two carriages away.",
+   "place": "train",
+   "who": [
+    "leo",
+    "park",
+    "kia"
+   ],
+   "stand": {
+    "leo": {
+     "x": -0.9,
+     "z": -0.8,
+     "face": "cam"
+    },
+    "park": {
+     "x": 0.2,
+     "z": -0.8,
+     "face": "cam"
+    },
+    "kia": {
+     "x": 0.8,
+     "z": -0.7,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "leo": "surprise",
+    "park": "smile",
+    "kia": "smile"
+   },
+   "pose": {
+    "leo": "shrug",
+    "park": "rest",
+    "kia": "rest"
+   },
+   "acts": {
+    "leo": {
+     "sit": 1
+    }
+   },
+   "energy": 3,
+   "style": "comic",
+   "music": "comic",
+   "delivery": "story",
+   "move": {
+    "leo": {
+     "from": [
+      -0.9,
+      -0.8
+     ],
+     "to": [
+      2.0,
+      0.6
+     ],
+     "dur": 2.5,
+     "chunk": 1
+    }
+   },
+   "cam": [
+    "medium",
+    "close",
+    "wide"
+   ]
+  },
+  {
+   "id": "theories",
+   "spoken": "Everyone had a theory. It was cursed. It was haunted. I believed all of it.",
+   "place": "train",
+   "who": [
+    "noah",
+    "kia"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.2,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "kia": {
+     "x": 0.5,
+     "z": 0.3,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "noah": "think",
+    "kia": "smug"
+   },
+   "pose": {
+    "noah": "chin",
+    "kia": "shrug"
+   },
+   "energy": 2,
+   "style": "tense",
+   "music": "suspicion",
+   "delivery": "setup"
+  },
+  {
+   "id": "watch",
+   "spoken": "So one morning, I stood beside the seat, and I watched the doors.",
+   "place": "train",
+   "who": [
+    "noah"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.3,
+     "z": -0.2,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "think",
+    "panic"
+   ],
+   "pose": [
+    "chin",
+    "fear"
+   ],
+   "energy": 2,
+   "style": "intimate",
+   "delivery": "build"
+  },
+  {
+   "id": "nine",
+   "spoken": "Stop nine. Bell Street. The doors opened.",
+   "place": "train",
+   "who": [
+    "noah"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.3,
+     "z": -0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "surprise",
+   "pose": "press",
+   "energy": 3,
+   "style": "reveal",
+   "delivery": "hit",
+   "sfx": [
+    "ding",
+    "door"
+   ],
+   "pill": "STOP 9",
+   "flash": true
+  },
+  {
+   "id": "woman",
+   "spoken": "An old woman climbed in, one slow step at a time.",
+   "place": "train",
+   "who": [
+    "anand",
+    "noah"
+   ],
+   "stand": {
+    "anand": {
+     "x": 1.3,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "noah": {
+     "x": -0.3,
+     "z": -0.2,
+     "face": "cam"
+    }
+   },
+   "mood": {
+    "anand": "calm",
+    "noah": "calm"
+   },
+   "pose": "rest",
+   "energy": 1,
+   "style": "calm",
+   "music": "sad",
+   "delivery": "story",
+   "move": {
+    "anand": {
+     "from": [
+      2.7,
+      0.5
+     ],
+     "to": [
+      1.1,
+      0.3
+     ],
+     "dur": 3.0,
+     "chunk": 0
+    }
+   },
+   "focus": "anand",
+   "cam": [
+    "wide",
+    "medium",
+    "close"
+   ]
+  },
+  {
+   "id": "clue",
+   "spoken": "Forty people had been standing for nine stops. For her.",
+   "place": "train",
+   "who": [
+    "park",
+    "kia",
+    "noah"
+   ],
+   "stand": {
+    "park": {
+     "x": 0.2,
+     "z": 0.0,
+     "face": "cam"
+    },
+    "kia": {
+     "x": -0.4,
+     "z": 0.2,
+     "face": "cam"
+    },
+    "noah": {
+     "x": 0.8,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "smile",
+   "pose": "rest",
+   "energy": 1,
+   "style": "intimate",
+   "cam": [
+    "close",
+    "extreme",
+    "wide"
+   ],
+   "clue": true,
+   "reveal": true,
+   "delivery": "reveal"
+  },
+  {
+   "id": "lucky",
+   "spoken": "She sat down, smiled, and said to nobody, \"Lucky me. It is always free.\"",
+   "place": "train",
+   "who": [
+    "anand"
+   ],
+   "stand": {
+    "anand": {
+     "x": -0.9,
+     "z": -0.8,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "smile",
+    "laugh"
+   ],
+   "pose": "rest",
+   "acts": {
+    "anand": {
+     "sit": 1
+    }
+   },
+   "energy": 1,
+   "style": "intimate",
+   "music": "warm",
+   "delivery": "confess"
+  },
+  {
+   "id": "knew",
+   "spoken": "She had no idea. And forty strangers let her believe it.",
+   "place": "train",
+   "who": [
+    "noah",
+    "park",
+    "kia"
+   ],
+   "stand": {
+    "noah": {
+     "x": 0.5,
+     "z": 0.1,
+     "face": "cam"
+    },
+    "park": {
+     "x": 0.0,
+     "z": 0.0,
+     "face": "cam"
+    },
+    "kia": {
+     "x": -0.5,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "smile",
+   "pose": "rest",
+   "energy": 1,
+   "style": "wide",
+   "cam": [
+    "medium",
+    "close"
+   ],
+   "delivery": "whisper"
+  },
+  {
+   "id": "missed",
+   "spoken": "Last week, she missed three days. The seat stayed empty. We all stood anyway.",
+   "place": "train",
+   "who": [
+    "noah"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.3,
+     "z": 0.1,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "sad",
+    "sad"
+   ],
+   "pose": "press",
+   "energy": 1,
+   "style": "intimate",
+   "music": "sad",
+   "delivery": "confess"
+  },
+  {
+   "id": "today",
+   "spoken": "This morning, the doors opened at Bell Street.",
+   "place": "train",
+   "who": [
+    "noah"
+   ],
+   "stand": {
+    "noah": {
+     "x": -0.3,
+     "z": 0.1,
+     "face": "cam"
+    }
+   },
+   "mood": [
+    "calm",
+    "surprise"
+   ],
+   "pose": "rest",
+   "energy": 2,
+   "style": "tense",
+   "delivery": "build",
+   "sfx": [
+    "ding"
+   ]
+  },
+  {
+   "id": "final",
+   "spoken": "The six-forty was packed. One seat stayed empty. And every one of us knew who it was for.",
+   "place": "train",
+   "who": [
+    "anand",
+    "park",
+    "kia",
+    "noah"
+   ],
+   "stand": {
+    "anand": {
+     "x": -0.9,
+     "z": -0.8,
+     "face": "cam"
+    },
+    "park": {
+     "x": 0.2,
+     "z": -0.2,
+     "face": "cam"
+    },
+    "kia": {
+     "x": -0.3,
+     "z": 0.3,
+     "face": "cam"
+    },
+    "noah": {
+     "x": 0.8,
+     "z": 0.1,
+     "face": "cam"
+    }
+   },
+   "mood": "smile",
+   "pose": "rest",
+   "acts": {
+    "anand": {
+     "sit": 1
+    }
+   },
+   "energy": 1,
+   "style": "wide",
+   "cam": [
+    "wide",
+    "medium"
+   ],
+   "holdCam": "wide",
+   "music": "triumph",
+   "delivery": "final",
+   "flash": true,
+   "pill": "6:40 AM",
+   "focus": "anand"
+  }
+ ]
+}

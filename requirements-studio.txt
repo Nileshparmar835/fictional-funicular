@@ -1,0 +1,5 @@
+# Extra packages for the Stamp Desk / Hindi Supertonic workflow (versions tested 2026-12)
+supertonic==1.3.1
+sherpa-onnx==2.0.3
+soundfile==0.14.0
+pytest

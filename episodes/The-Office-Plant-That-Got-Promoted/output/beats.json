@@ -1,0 +1,128 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.43952,
+    "text": "छह साल मैंने काम किया. पौधे ने छह हफ़्ते. कोने वाली डेस्क... उसे मिल गई.",
+    "delivery": "hook",
+    "speed": 1.1,
+    "pause": 0.16
+  },
+  {
+    "id": "announce",
+    "start": 4.59952,
+    "speech_end": 10.06415,
+    "text": "सोमवार को एचआर ने ऐलान किया. इस महीने का बेस्ट कर्मचारी... मिस्टर फिकस!",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.4
+  },
+  {
+    "id": "clap",
+    "start": 10.46415,
+    "speech_end": 12.6083,
+    "text": "मैंने ताली बजाई. धीरे. बहुत धीरे.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "nameplate",
+    "start": 12.8483,
+    "speech_end": 15.82057,
+    "text": "पौधे को नेमप्लेट मिली. मुझे? एक स्टिकी नोट.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "meet",
+    "start": 16.06057,
+    "speech_end": 19.19088,
+    "text": "मीटिंग में उसे रोज़ बुलाया जाता था. वो कुछ बोलता नहीं था.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "deep",
+    "start": 19.37088,
+    "speech_end": 21.12531,
+    "text": "सब कहते, कितना गहरा सोचता है!",
+    "delivery": "twist",
+    "speed": 0.97,
+    "pause": 0.45
+  },
+  {
+    "id": "grow",
+    "start": 21.57531,
+    "speech_end": 23.76324,
+    "text": "बॉस बोले, फिकस की ग्रोथ ज़बरदस्त है.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "grow2",
+    "start": 24.00324,
+    "speech_end": 24.94844,
+    "text": "मैंने कहा, मेरी भी है!",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "grow3",
+    "start": 25.12844,
+    "speech_end": 27.63893,
+    "text": "बॉस बोले, यहाँ हाइट की बात नहीं हो रही. <laugh>",
+    "delivery": "twist",
+    "speed": 0.97,
+    "pause": 0.45
+  },
+  {
+    "id": "budget",
+    "start": 28.08893,
+    "speech_end": 31.57608,
+    "text": "पौधे का पानी का अलग बजट था. मेरा? एक काग़ज़ का कप.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "night",
+    "start": 31.81608,
+    "speech_end": 37.6788,
+    "text": "उस रात मैंने उसे पानी दिया. <breath> और धीरे से कहा... बॉस, तुम भी थक गए होगे.",
+    "delivery": "confess",
+    "speed": 0.95,
+    "pause": 0.5
+  },
+  {
+    "id": "vp",
+    "start": 38.1788,
+    "speech_end": 42.66694,
+    "text": "अगले हफ़्ते वो छत तक पहुँच गया. नया टाइटल: वाइस प्रेसिडेंट, ग्रोथ!",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "desk",
+    "start": 42.90694,
+    "speech_end": 44.89211,
+    "text": "और मुझे? कोने वाली डेस्क मिल गई.",
+    "delivery": "twist",
+    "speed": 0.97,
+    "pause": 0.45
+  },
+  {
+    "id": "final",
+    "start": 45.34211,
+    "speech_end": 49.32059,
+    "text": "<sigh> और उसके साथ एक नया पौधा... जो मुझे देख रहा था.",
+    "delivery": "final",
+    "speed": 0.95,
+    "pause": 2.1
+  }
+]

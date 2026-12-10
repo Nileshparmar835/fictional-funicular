@@ -6,6 +6,8 @@ Errors stop the render; warnings are expression advice. --fix converts danda to 
 import argparse, json, re, sys
 from pathlib import Path
 TAGS = {'laugh', 'breath', 'sigh'}  # documented tags; others exist (10 total) but are unlisted, test by ear before using
+_VOC = json.loads((Path(__file__).with_name('hindi_everyday.json')).read_text(encoding='utf-8'))
+LEX = _VOC['avoid_map']
 def words(t): return re.sub(r'<[a-z_]+>', '', t).split()
 def lint(film):
     errs, warns = [], []; beats = film['beats']; n = len(beats)
@@ -13,6 +15,8 @@ def lint(film):
         t = b['spoken']; where = f"beat {i + 1} ({b['id']})"; w = words(t); tags = re.findall(r'<([a-z_]+)>', t)
         if re.search(r'\d', t): errs.append(f'{where}: digits found. The model has no number normalizer; spell numbers in Hindi words (पाँच सौ, दो हज़ार छब्बीस).')
         if film.get('narrator', {}).get('lang', 'hi').startswith('hi') and re.search(r'[A-Za-z]{2,}', re.sub(r'<[a-z_]+>', '', t)): errs.append(f'{where}: Latin words found. Write English words in Devanagari (ऑफिस, कॉल, प्रमोशन) so they are read with Hindi sounds.')
+        for stiff in sorted(LEX, key=len, reverse=True):
+            if re.search(r'(?<![\u0900-\u097F])' + stiff + r'(?![\u0900-\u097F])', t): warns.append(f'{where}: "{stiff}" sounds stiff when spoken; everyday choice: {LEX[stiff]}.')
         if '।' in t or '॥' in t: warns.append(f'{where}: danda is not a sentence end for the model; use "." (--fix does it).')
         if not re.search(r'[.!?…]$', re.sub(r'<[a-z_]+>\s*$', '', t.strip()).strip()): warns.append(f'{where}: no final . ! ? ... (the engine appends "." for you).')
         if len(t) > 300: errs.append(f'{where}: {len(t)} chars, over the 300-char chunk; split at a breath.')

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.89644,
+    "text": "इस घर की खिड़की में ईंटें लगी हैं. मालिक ने खुद लगवाईं. क्यों? वजह... सरकार.",
+    "delivery": "hook",
+    "speed": 1.1,
+    "pause": 0.16
+  },
+  {
+    "id": "pivot",
+    "start": 5.05644,
+    "speech_end": 9.16934,
+    "text": "दरअसल, इंग्लैंड में सोलह सौ छियानवे से खिड़कियों पर टैक्स लगता था.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "rule",
+    "start": 9.40934,
+    "speech_end": 11.94966,
+    "text": "जितनी ज़्यादा खिड़कियाँ, उतना ज़्यादा टैक्स.",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "bricks",
+    "start": 12.49966,
+    "speech_end": 16.23469,
+    "text": "तो लोगों ने क्या किया? खिड़कियाँ ही बंद कर दीं. ईंट लगाओ, टैक्स कम.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "false",
+    "start": 16.41469,
+    "speech_end": 19.16474,
+    "text": "आपको लगेगा, कुछ साल की बात होगी. नहीं.",
+    "delivery": "setup",
+    "speed": 1.0,
+    "pause": 0.36
+  },
+  {
+    "id": "years",
+    "start": 19.52474,
+    "speech_end": 21.50472,
+    "text": "यह टैक्स डेढ़ सौ साल से ज़्यादा चला.",
+    "delivery": "twist",
+    "speed": 0.97,
+    "pause": 0.45
+  },
+  {
+    "id": "doctors",
+    "start": 21.95472,
+    "speech_end": 25.58615,
+    "text": "फिर लोग बोलने लगे. <breath> बिना रोशनी के सेहत बिगड़ती है.",
+    "delivery": "confess",
+    "speed": 0.95,
+    "pause": 0.5
+  },
+  {
+    "id": "repeal",
+    "start": 26.08615,
+    "speech_end": 28.25007,
+    "text": "आख़िर अठारह सौ इक्यावन में टैक्स हट गया.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "echo",
+    "start": 28.49007,
+    "speech_end": 34.37485,
+    "text": "<sigh> वही घर आज भी खड़ा है. वही ईंटें, वही खिड़की. कोई नहीं तोड़ता. सबूत है.",
+    "delivery": "whisper",
+    "speed": 0.95,
+    "pause": 0.45
+  },
+  {
+    "id": "stamp",
+    "start": 34.82485,
+    "speech_end": 35.85138,
+    "text": "दर्ज है. मुहर.",
+    "delivery": "final",
+    "speed": 0.95,
+    "pause": 2.1
+  }
+]

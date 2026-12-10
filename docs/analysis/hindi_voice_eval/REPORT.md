@@ -1,0 +1,440 @@
+# Hindi voice evaluation (objective)
+Voices F1,F2,F3,F4,F5,M1,M2,M3,M4,M5; steps 12; speeds 1.0; lines 220.
+
+Objective only. Naturalness, expressiveness and human-likeness need a human listener: fill `listening_sheet.csv`.
+
+## Per voice/setting (means)
+| voice | steps | speed | dur s | chars/s | F0 spread st | loud var dB | pauses | longest pause | lead s | trail s | CER |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| F1 | 12 | 1.0 | 5.09 | 7.94 | 5.26 | 7.33 | 0.77 | 0.22 | 0.55 | 0.7 | 0.606 |
+| F2 | 12 | 1.0 | 4.77 | 8.49 | 6.15 | 8.62 | 0.82 | 0.23 | 0.57 | 0.73 | 0.611 |
+| F3 | 12 | 1.0 | 5.25 | 7.72 | 5.36 | 7.35 | 0.68 | 0.22 | 0.48 | 0.64 | 0.588 |
+| F4 | 12 | 1.0 | 4.36 | 9.25 | 5.16 | 7.7 | 0.18 | 0.13 | 0.49 | 0.65 | 0.663 |
+| F5 | 12 | 1.0 | 4.93 | 8.2 | 4.29 | 7.57 | 0.64 | 0.23 | 0.47 | 0.67 | 0.627 |
+| M1 | 12 | 1.0 | 5.09 | 7.94 | 4.66 | 9.05 | 1.05 | 0.27 | 0.53 | 0.7 | 0.583 |
+| M2 | 12 | 1.0 | 4.97 | 8.12 | 4.14 | 9.0 | 0.95 | 0.26 | 0.53 | 0.71 | 0.594 |
+| M3 | 12 | 1.0 | 4.2 | 9.6 | 3.09 | 6.96 | 0.32 | 0.16 | 0.47 | 0.63 | 0.645 |
+| M4 | 12 | 1.0 | 4.74 | 8.55 | 3.43 | 8.3 | 0.59 | 0.2 | 0.46 | 0.66 | 0.624 |
+| M5 | 12 | 1.0 | 5.08 | 7.97 | 3.36 | 7.37 | 0.77 | 0.22 | 0.49 | 0.67 | 0.582 |
+
+## Flags
+- everyday_1__F1_s12_x1.00.wav: lead 0.6 / trail 0.72 s of silence
+- everyday_1__F1_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- everyday_2__F1_s12_x1.00.wav: lead 0.5 / trail 0.75 s of silence
+- everyday_2__F1_s12_x1.00.wav: ASR round-trip CER 0.63 (possible mispronunciation or weak ASR)
+- short_1__F1_s12_x1.00.wav: lead 0.38 / trail 0.6 s of silence
+- short_1__F1_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- short_2__F1_s12_x1.00.wav: lead 0.37 / trail 0.6 s of silence
+- long_1__F1_s12_x1.00.wav: lead 0.43 / trail 0.67 s of silence
+- long_1__F1_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- long_2__F1_s12_x1.00.wav: lead 0.64 / trail 0.69 s of silence
+- long_2__F1_s12_x1.00.wav: ASR round-trip CER 0.659 (possible mispronunciation or weak ASR)
+- question_1__F1_s12_x1.00.wav: lead 0.6 / trail 0.69 s of silence
+- question_1__F1_s12_x1.00.wav: ASR round-trip CER 0.634 (possible mispronunciation or weak ASR)
+- question_2__F1_s12_x1.00.wav: lead 0.64 / trail 0.73 s of silence
+- question_2__F1_s12_x1.00.wav: ASR round-trip CER 0.889 (possible mispronunciation or weak ASR)
+- emotion_1__F1_s12_x1.00.wav: lead 0.63 / trail 0.76 s of silence
+- emotion_1__F1_s12_x1.00.wav: ASR round-trip CER 0.536 (possible mispronunciation or weak ASR)
+- emotion_2__F1_s12_x1.00.wav: lead 0.57 / trail 0.71 s of silence
+- emotion_2__F1_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__F1_s12_x1.00.wav: lead 0.59 / trail 0.74 s of silence
+- suspense_1__F1_s12_x1.00.wav: ASR round-trip CER 0.559 (possible mispronunciation or weak ASR)
+- suspense_2__F1_s12_x1.00.wav: lead 0.46 / trail 0.7 s of silence
+- humour_1__F1_s12_x1.00.wav: lead 0.53 / trail 0.67 s of silence
+- humour_1__F1_s12_x1.00.wav: ASR round-trip CER 0.53 (possible mispronunciation or weak ASR)
+- humour_2__F1_s12_x1.00.wav: lead 0.53 / trail 0.74 s of silence
+- humour_2__F1_s12_x1.00.wav: ASR round-trip CER 0.576 (possible mispronunciation or weak ASR)
+- numbers_words__F1_s12_x1.00.wav: lead 0.57 / trail 0.76 s of silence
+- numbers_words__F1_s12_x1.00.wav: ASR round-trip CER 0.686 (possible mispronunciation or weak ASR)
+- numbers_digits__F1_s12_x1.00.wav: lead 0.64 / trail 0.75 s of silence
+- numbers_digits__F1_s12_x1.00.wav: ASR round-trip CER 0.643 (possible mispronunciation or weak ASR)
+- dates_words__F1_s12_x1.00.wav: lead 0.58 / trail 0.68 s of silence
+- dates_words__F1_s12_x1.00.wav: ASR round-trip CER 0.611 (possible mispronunciation or weak ASR)
+- dates_digits__F1_s12_x1.00.wav: lead 0.58 / trail 0.77 s of silence
+- dates_digits__F1_s12_x1.00.wav: ASR round-trip CER 0.714 (possible mispronunciation or weak ASR)
+- names_1__F1_s12_x1.00.wav: lead 0.55 / trail 0.6 s of silence
+- names_1__F1_s12_x1.00.wav: ASR round-trip CER 0.558 (possible mispronunciation or weak ASR)
+- names_2__F1_s12_x1.00.wav: lead 0.54 / trail 0.59 s of silence
+- names_2__F1_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- hard_1__F1_s12_x1.00.wav: lead 0.63 / trail 0.78 s of silence
+- hard_1__F1_s12_x1.00.wav: ASR round-trip CER 0.557 (possible mispronunciation or weak ASR)
+- hard_2__F1_s12_x1.00.wav: lead 0.46 / trail 0.62 s of silence
+- hard_2__F1_s12_x1.00.wav: ASR round-trip CER 0.684 (possible mispronunciation or weak ASR)
+- everyday_1__F2_s12_x1.00.wav: lead 0.6 / trail 0.67 s of silence
+- everyday_1__F2_s12_x1.00.wav: ASR round-trip CER 0.543 (possible mispronunciation or weak ASR)
+- everyday_2__F2_s12_x1.00.wav: lead 0.55 / trail 0.69 s of silence
+- everyday_2__F2_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- short_1__F2_s12_x1.00.wav: lead 0.4 / trail 0.58 s of silence
+- short_2__F2_s12_x1.00.wav: lead 0.4 / trail 0.59 s of silence
+- long_1__F2_s12_x1.00.wav: lead 0.52 / trail 0.66 s of silence
+- long_1__F2_s12_x1.00.wav: ASR round-trip CER 0.573 (possible mispronunciation or weak ASR)
+- long_2__F2_s12_x1.00.wav: lead 0.49 / trail 0.73 s of silence
+- long_2__F2_s12_x1.00.wav: ASR round-trip CER 0.727 (possible mispronunciation or weak ASR)
+- question_1__F2_s12_x1.00.wav: lead 0.64 / trail 0.77 s of silence
+- question_1__F2_s12_x1.00.wav: ASR round-trip CER 0.634 (possible mispronunciation or weak ASR)
+- question_2__F2_s12_x1.00.wav: lead 0.6 / trail 0.76 s of silence
+- question_2__F2_s12_x1.00.wav: ASR round-trip CER 0.611 (possible mispronunciation or weak ASR)
+- emotion_1__F2_s12_x1.00.wav: lead 0.66 / trail 0.75 s of silence
+- emotion_2__F2_s12_x1.00.wav: lead 0.61 / trail 0.8 s of silence
+- emotion_2__F2_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__F2_s12_x1.00.wav: lead 0.51 / trail 0.75 s of silence
+- suspense_1__F2_s12_x1.00.wav: ASR round-trip CER 0.706 (possible mispronunciation or weak ASR)
+- suspense_2__F2_s12_x1.00.wav: lead 0.58 / trail 0.69 s of silence
+- humour_1__F2_s12_x1.00.wav: lead 0.54 / trail 0.79 s of silence
+- humour_1__F2_s12_x1.00.wav: ASR round-trip CER 0.576 (possible mispronunciation or weak ASR)
+- humour_2__F2_s12_x1.00.wav: lead 0.63 / trail 0.71 s of silence
+- humour_2__F2_s12_x1.00.wav: ASR round-trip CER 0.515 (possible mispronunciation or weak ASR)
+- numbers_words__F2_s12_x1.00.wav: lead 0.59 / trail 0.74 s of silence
+- numbers_words__F2_s12_x1.00.wav: ASR round-trip CER 0.706 (possible mispronunciation or weak ASR)
+- numbers_digits__F2_s12_x1.00.wav: lead 0.64 / trail 0.79 s of silence
+- numbers_digits__F2_s12_x1.00.wav: ASR round-trip CER 0.786 (possible mispronunciation or weak ASR)
+- dates_words__F2_s12_x1.00.wav: lead 0.64 / trail 0.78 s of silence
+- dates_words__F2_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- dates_digits__F2_s12_x1.00.wav: lead 0.63 / trail 0.77 s of silence
+- dates_digits__F2_s12_x1.00.wav: ASR round-trip CER 0.643 (possible mispronunciation or weak ASR)
+- names_1__F2_s12_x1.00.wav: lead 0.57 / trail 0.7 s of silence
+- names_1__F2_s12_x1.00.wav: ASR round-trip CER 0.581 (possible mispronunciation or weak ASR)
+- names_2__F2_s12_x1.00.wav: lead 0.6 / trail 0.74 s of silence
+- names_2__F2_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- hard_1__F2_s12_x1.00.wav: lead 0.67 / trail 0.75 s of silence
+- hard_1__F2_s12_x1.00.wav: ASR round-trip CER 0.623 (possible mispronunciation or weak ASR)
+- hard_2__F2_s12_x1.00.wav: lead 0.54 / trail 0.76 s of silence
+- hard_2__F2_s12_x1.00.wav: ASR round-trip CER 0.632 (possible mispronunciation or weak ASR)
+- everyday_1__F3_s12_x1.00.wav: lead 0.44 / trail 0.65 s of silence
+- everyday_1__F3_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- everyday_2__F3_s12_x1.00.wav: lead 0.42 / trail 0.41 s of silence
+- everyday_2__F3_s12_x1.00.wav: ASR round-trip CER 0.593 (possible mispronunciation or weak ASR)
+- short_1__F3_s12_x1.00.wav: lead 0.37 / trail 0.45 s of silence
+- short_1__F3_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- short_2__F3_s12_x1.00.wav: lead 0.33 / trail 0.72 s of silence
+- long_1__F3_s12_x1.00.wav: lead 0.39 / trail 0.65 s of silence
+- long_1__F3_s12_x1.00.wav: ASR round-trip CER 0.573 (possible mispronunciation or weak ASR)
+- long_2__F3_s12_x1.00.wav: lead 0.5 / trail 0.58 s of silence
+- long_2__F3_s12_x1.00.wav: ASR round-trip CER 0.648 (possible mispronunciation or weak ASR)
+- question_1__F3_s12_x1.00.wav: lead 0.55 / trail 0.61 s of silence
+- question_1__F3_s12_x1.00.wav: ASR round-trip CER 0.61 (possible mispronunciation or weak ASR)
+- question_2__F3_s12_x1.00.wav: lead 0.57 / trail 0.68 s of silence
+- question_2__F3_s12_x1.00.wav: ASR round-trip CER 0.778 (possible mispronunciation or weak ASR)
+- emotion_1__F3_s12_x1.00.wav: lead 0.53 / trail 0.76 s of silence
+- emotion_1__F3_s12_x1.00.wav: ASR round-trip CER 0.536 (possible mispronunciation or weak ASR)
+- emotion_2__F3_s12_x1.00.wav: lead 0.45 / trail 0.61 s of silence
+- emotion_2__F3_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__F3_s12_x1.00.wav: lead 0.51 / trail 0.57 s of silence
+- suspense_1__F3_s12_x1.00.wav: ASR round-trip CER 0.559 (possible mispronunciation or weak ASR)
+- suspense_2__F3_s12_x1.00.wav: lead 0.52 / trail 0.7 s of silence
+- suspense_2__F3_s12_x1.00.wav: ASR round-trip CER 0.533 (possible mispronunciation or weak ASR)
+- humour_1__F3_s12_x1.00.wav: lead 0.4 / trail 0.58 s of silence
+- humour_1__F3_s12_x1.00.wav: ASR round-trip CER 0.515 (possible mispronunciation or weak ASR)
+- humour_2__F3_s12_x1.00.wav: lead 0.44 / trail 0.65 s of silence
+- humour_2__F3_s12_x1.00.wav: ASR round-trip CER 0.545 (possible mispronunciation or weak ASR)
+- numbers_words__F3_s12_x1.00.wav: lead 0.6 / trail 0.69 s of silence
+- numbers_words__F3_s12_x1.00.wav: ASR round-trip CER 0.588 (possible mispronunciation or weak ASR)
+- numbers_digits__F3_s12_x1.00.wav: lead 0.57 / trail 0.66 s of silence
+- numbers_digits__F3_s12_x1.00.wav: ASR round-trip CER 0.75 (possible mispronunciation or weak ASR)
+- dates_words__F3_s12_x1.00.wav: lead 0.42 / trail 0.69 s of silence
+- dates_digits__F3_s12_x1.00.wav: lead 0.63 / trail 0.74 s of silence
+- dates_digits__F3_s12_x1.00.wav: ASR round-trip CER 0.643 (possible mispronunciation or weak ASR)
+- names_1__F3_s12_x1.00.wav: lead 0.48 / trail 0.58 s of silence
+- names_1__F3_s12_x1.00.wav: ASR round-trip CER 0.535 (possible mispronunciation or weak ASR)
+- names_2__F3_s12_x1.00.wav: lead 0.52 / trail 0.64 s of silence
+- names_2__F3_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- hard_1__F3_s12_x1.00.wav: lead 0.57 / trail 0.89 s of silence
+- hard_1__F3_s12_x1.00.wav: ASR round-trip CER 0.525 (possible mispronunciation or weak ASR)
+- hard_2__F3_s12_x1.00.wav: lead 0.43 / trail 0.64 s of silence
+- hard_2__F3_s12_x1.00.wav: ASR round-trip CER 0.614 (possible mispronunciation or weak ASR)
+- everyday_1__F4_s12_x1.00.wav: lead 0.51 / trail 0.68 s of silence
+- everyday_1__F4_s12_x1.00.wav: ASR round-trip CER 0.587 (possible mispronunciation or weak ASR)
+- everyday_2__F4_s12_x1.00.wav: lead 0.52 / trail 0.56 s of silence
+- everyday_2__F4_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- short_1__F4_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- short_2__F4_s12_x1.00.wav: lead 0.26 / trail 0.71 s of silence
+- long_1__F4_s12_x1.00.wav: lead 0.45 / trail 0.75 s of silence
+- long_1__F4_s12_x1.00.wav: ASR round-trip CER 0.631 (possible mispronunciation or weak ASR)
+- long_2__F4_s12_x1.00.wav: lead 0.53 / trail 0.64 s of silence
+- long_2__F4_s12_x1.00.wav: ASR round-trip CER 0.659 (possible mispronunciation or weak ASR)
+- question_1__F4_s12_x1.00.wav: lead 0.4 / trail 0.54 s of silence
+- question_1__F4_s12_x1.00.wav: ASR round-trip CER 0.659 (possible mispronunciation or weak ASR)
+- question_2__F4_s12_x1.00.wav: lead 0.57 / trail 0.7 s of silence
+- question_2__F4_s12_x1.00.wav: ASR round-trip CER 0.944 (possible mispronunciation or weak ASR)
+- emotion_1__F4_s12_x1.00.wav: lead 0.53 / trail 0.7 s of silence
+- emotion_1__F4_s12_x1.00.wav: ASR round-trip CER 0.607 (possible mispronunciation or weak ASR)
+- emotion_2__F4_s12_x1.00.wav: lead 0.46 / trail 0.63 s of silence
+- emotion_2__F4_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__F4_s12_x1.00.wav: lead 0.48 / trail 0.75 s of silence
+- suspense_1__F4_s12_x1.00.wav: ASR round-trip CER 0.676 (possible mispronunciation or weak ASR)
+- suspense_2__F4_s12_x1.00.wav: lead 0.48 / trail 0.7 s of silence
+- suspense_2__F4_s12_x1.00.wav: ASR round-trip CER 0.733 (possible mispronunciation or weak ASR)
+- humour_1__F4_s12_x1.00.wav: lead 0.51 / trail 0.7 s of silence
+- humour_1__F4_s12_x1.00.wav: ASR round-trip CER 0.621 (possible mispronunciation or weak ASR)
+- humour_2__F4_s12_x1.00.wav: lead 0.58 / trail 0.67 s of silence
+- humour_2__F4_s12_x1.00.wav: ASR round-trip CER 0.606 (possible mispronunciation or weak ASR)
+- numbers_words__F4_s12_x1.00.wav: lead 0.49 / trail 0.71 s of silence
+- numbers_words__F4_s12_x1.00.wav: ASR round-trip CER 0.686 (possible mispronunciation or weak ASR)
+- numbers_digits__F4_s12_x1.00.wav: lead 0.52 / trail 0.61 s of silence
+- numbers_digits__F4_s12_x1.00.wav: ASR round-trip CER 0.714 (possible mispronunciation or weak ASR)
+- dates_words__F4_s12_x1.00.wav: lead 0.53 / trail 0.55 s of silence
+- dates_words__F4_s12_x1.00.wav: ASR round-trip CER 0.694 (possible mispronunciation or weak ASR)
+- dates_digits__F4_s12_x1.00.wav: lead 0.58 / trail 0.73 s of silence
+- dates_digits__F4_s12_x1.00.wav: ASR round-trip CER 0.714 (possible mispronunciation or weak ASR)
+- names_1__F4_s12_x1.00.wav: lead 0.57 / trail 0.58 s of silence
+- names_1__F4_s12_x1.00.wav: ASR round-trip CER 0.605 (possible mispronunciation or weak ASR)
+- names_2__F4_s12_x1.00.wav: lead 0.5 / trail 0.66 s of silence
+- names_2__F4_s12_x1.00.wav: ASR round-trip CER 0.587 (possible mispronunciation or weak ASR)
+- hard_1__F4_s12_x1.00.wav: lead 0.65 / trail 0.73 s of silence
+- hard_1__F4_s12_x1.00.wav: ASR round-trip CER 0.607 (possible mispronunciation or weak ASR)
+- hard_2__F4_s12_x1.00.wav: lead 0.45 / trail 0.43 s of silence
+- hard_2__F4_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- everyday_1__F5_s12_x1.00.wav: lead 0.48 / trail 0.72 s of silence
+- everyday_1__F5_s12_x1.00.wav: ASR round-trip CER 0.543 (possible mispronunciation or weak ASR)
+- everyday_2__F5_s12_x1.00.wav: lead 0.39 / trail 0.47 s of silence
+- everyday_2__F5_s12_x1.00.wav: ASR round-trip CER 0.63 (possible mispronunciation or weak ASR)
+- short_2__F5_s12_x1.00.wav: lead 0.32 / trail 0.63 s of silence
+- long_1__F5_s12_x1.00.wav: lead 0.43 / trail 0.68 s of silence
+- long_1__F5_s12_x1.00.wav: ASR round-trip CER 0.602 (possible mispronunciation or weak ASR)
+- long_2__F5_s12_x1.00.wav: lead 0.45 / trail 0.72 s of silence
+- long_2__F5_s12_x1.00.wav: ASR round-trip CER 0.659 (possible mispronunciation or weak ASR)
+- question_1__F5_s12_x1.00.wav: lead 0.53 / trail 0.64 s of silence
+- question_1__F5_s12_x1.00.wav: ASR round-trip CER 0.659 (possible mispronunciation or weak ASR)
+- question_2__F5_s12_x1.00.wav: lead 0.53 / trail 0.74 s of silence
+- question_2__F5_s12_x1.00.wav: ASR round-trip CER 0.944 (possible mispronunciation or weak ASR)
+- emotion_1__F5_s12_x1.00.wav: lead 0.48 / trail 0.62 s of silence
+- emotion_1__F5_s12_x1.00.wav: ASR round-trip CER 0.571 (possible mispronunciation or weak ASR)
+- emotion_2__F5_s12_x1.00.wav: lead 0.42 / trail 0.43 s of silence
+- emotion_2__F5_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__F5_s12_x1.00.wav: lead 0.43 / trail 0.7 s of silence
+- suspense_1__F5_s12_x1.00.wav: ASR round-trip CER 0.529 (possible mispronunciation or weak ASR)
+- suspense_2__F5_s12_x1.00.wav: lead 0.37 / trail 0.72 s of silence
+- suspense_2__F5_s12_x1.00.wav: ASR round-trip CER 0.6 (possible mispronunciation or weak ASR)
+- humour_1__F5_s12_x1.00.wav: lead 0.61 / trail 0.75 s of silence
+- humour_1__F5_s12_x1.00.wav: ASR round-trip CER 0.515 (possible mispronunciation or weak ASR)
+- humour_2__F5_s12_x1.00.wav: lead 0.5 / trail 0.77 s of silence
+- humour_2__F5_s12_x1.00.wav: ASR round-trip CER 0.545 (possible mispronunciation or weak ASR)
+- numbers_words__F5_s12_x1.00.wav: lead 0.46 / trail 0.67 s of silence
+- numbers_words__F5_s12_x1.00.wav: ASR round-trip CER 0.627 (possible mispronunciation or weak ASR)
+- numbers_digits__F5_s12_x1.00.wav: lead 0.55 / trail 0.76 s of silence
+- numbers_digits__F5_s12_x1.00.wav: ASR round-trip CER 0.75 (possible mispronunciation or weak ASR)
+- dates_words__F5_s12_x1.00.wav: lead 0.5 / trail 0.59 s of silence
+- dates_words__F5_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- dates_digits__F5_s12_x1.00.wav: lead 0.55 / trail 0.75 s of silence
+- dates_digits__F5_s12_x1.00.wav: ASR round-trip CER 0.857 (possible mispronunciation or weak ASR)
+- names_1__F5_s12_x1.00.wav: lead 0.49 / trail 0.68 s of silence
+- names_1__F5_s12_x1.00.wav: ASR round-trip CER 0.558 (possible mispronunciation or weak ASR)
+- names_2__F5_s12_x1.00.wav: lead 0.48 / trail 0.72 s of silence
+- names_2__F5_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- hard_1__F5_s12_x1.00.wav: lead 0.57 / trail 0.76 s of silence
+- hard_1__F5_s12_x1.00.wav: ASR round-trip CER 0.557 (possible mispronunciation or weak ASR)
+- hard_2__F5_s12_x1.00.wav: lead 0.52 / trail 0.65 s of silence
+- hard_2__F5_s12_x1.00.wav: ASR round-trip CER 0.614 (possible mispronunciation or weak ASR)
+- everyday_1__M1_s12_x1.00.wav: lead 0.58 / trail 0.78 s of silence
+- everyday_1__M1_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- everyday_2__M1_s12_x1.00.wav: lead 0.43 / trail 0.59 s of silence
+- everyday_2__M1_s12_x1.00.wav: ASR round-trip CER 0.63 (possible mispronunciation or weak ASR)
+- short_1__M1_s12_x1.00.wav: lead 0.38 / trail 0.53 s of silence
+- short_2__M1_s12_x1.00.wav: lead 0.37 / trail 0.68 s of silence
+- long_1__M1_s12_x1.00.wav: lead 0.52 / trail 0.59 s of silence
+- long_1__M1_s12_x1.00.wav: ASR round-trip CER 0.563 (possible mispronunciation or weak ASR)
+- long_2__M1_s12_x1.00.wav: lead 0.61 / trail 0.76 s of silence
+- long_2__M1_s12_x1.00.wav: ASR round-trip CER 0.67 (possible mispronunciation or weak ASR)
+- question_1__M1_s12_x1.00.wav: lead 0.6 / trail 0.65 s of silence
+- question_1__M1_s12_x1.00.wav: ASR round-trip CER 0.585 (possible mispronunciation or weak ASR)
+- question_2__M1_s12_x1.00.wav: lead 0.62 / trail 0.78 s of silence
+- question_2__M1_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- emotion_1__M1_s12_x1.00.wav: lead 0.62 / trail 0.79 s of silence
+- emotion_2__M1_s12_x1.00.wav: lead 0.39 / trail 0.63 s of silence
+- emotion_2__M1_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__M1_s12_x1.00.wav: lead 0.52 / trail 0.7 s of silence
+- suspense_1__M1_s12_x1.00.wav: ASR round-trip CER 0.647 (possible mispronunciation or weak ASR)
+- suspense_2__M1_s12_x1.00.wav: lead 0.53 / trail 0.66 s of silence
+- humour_1__M1_s12_x1.00.wav: lead 0.53 / trail 0.77 s of silence
+- humour_1__M1_s12_x1.00.wav: ASR round-trip CER 0.53 (possible mispronunciation or weak ASR)
+- humour_2__M1_s12_x1.00.wav: lead 0.62 / trail 0.79 s of silence
+- humour_2__M1_s12_x1.00.wav: ASR round-trip CER 0.545 (possible mispronunciation or weak ASR)
+- numbers_words__M1_s12_x1.00.wav: lead 0.57 / trail 0.76 s of silence
+- numbers_words__M1_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- numbers_digits__M1_s12_x1.00.wav: lead 0.64 / trail 0.58 s of silence
+- numbers_digits__M1_s12_x1.00.wav: ASR round-trip CER 0.607 (possible mispronunciation or weak ASR)
+- dates_words__M1_s12_x1.00.wav: lead 0.53 / trail 0.76 s of silence
+- dates_words__M1_s12_x1.00.wav: ASR round-trip CER 0.611 (possible mispronunciation or weak ASR)
+- dates_digits__M1_s12_x1.00.wav: lead 0.63 / trail 0.79 s of silence
+- dates_digits__M1_s12_x1.00.wav: ASR round-trip CER 0.643 (possible mispronunciation or weak ASR)
+- names_1__M1_s12_x1.00.wav: lead 0.52 / trail 0.62 s of silence
+- names_1__M1_s12_x1.00.wav: ASR round-trip CER 0.558 (possible mispronunciation or weak ASR)
+- names_2__M1_s12_x1.00.wav: lead 0.57 / trail 0.81 s of silence
+- hard_1__M1_s12_x1.00.wav: lead 0.58 / trail 0.73 s of silence
+- hard_1__M1_s12_x1.00.wav: ASR round-trip CER 0.541 (possible mispronunciation or weak ASR)
+- hard_2__M1_s12_x1.00.wav: lead 0.35 / trail 0.65 s of silence
+- hard_2__M1_s12_x1.00.wav: ASR round-trip CER 0.702 (possible mispronunciation or weak ASR)
+- everyday_1__M2_s12_x1.00.wav: lead 0.57 / trail 0.72 s of silence
+- everyday_1__M2_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- everyday_2__M2_s12_x1.00.wav: lead 0.51 / trail 0.73 s of silence
+- everyday_2__M2_s12_x1.00.wav: ASR round-trip CER 0.63 (possible mispronunciation or weak ASR)
+- short_2__M2_s12_x1.00.wav: lead 0.39 / trail 0.63 s of silence
+- long_1__M2_s12_x1.00.wav: lead 0.42 / trail 0.73 s of silence
+- long_1__M2_s12_x1.00.wav: ASR round-trip CER 0.612 (possible mispronunciation or weak ASR)
+- long_2__M2_s12_x1.00.wav: lead 0.66 / trail 0.8 s of silence
+- long_2__M2_s12_x1.00.wav: ASR round-trip CER 0.67 (possible mispronunciation or weak ASR)
+- question_1__M2_s12_x1.00.wav: lead 0.55 / trail 0.64 s of silence
+- question_1__M2_s12_x1.00.wav: ASR round-trip CER 0.61 (possible mispronunciation or weak ASR)
+- question_2__M2_s12_x1.00.wav: lead 0.63 / trail 0.77 s of silence
+- question_2__M2_s12_x1.00.wav: ASR round-trip CER 0.611 (possible mispronunciation or weak ASR)
+- emotion_1__M2_s12_x1.00.wav: lead 0.56 / trail 0.76 s of silence
+- emotion_2__M2_s12_x1.00.wav: lead 0.51 / trail 0.74 s of silence
+- emotion_2__M2_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__M2_s12_x1.00.wav: lead 0.46 / trail 0.62 s of silence
+- suspense_1__M2_s12_x1.00.wav: ASR round-trip CER 0.588 (possible mispronunciation or weak ASR)
+- suspense_2__M2_s12_x1.00.wav: lead 0.44 / trail 0.76 s of silence
+- humour_1__M2_s12_x1.00.wav: lead 0.55 / trail 0.67 s of silence
+- humour_1__M2_s12_x1.00.wav: ASR round-trip CER 0.561 (possible mispronunciation or weak ASR)
+- humour_2__M2_s12_x1.00.wav: lead 0.58 / trail 0.65 s of silence
+- humour_2__M2_s12_x1.00.wav: ASR round-trip CER 0.545 (possible mispronunciation or weak ASR)
+- numbers_words__M2_s12_x1.00.wav: lead 0.48 / trail 0.77 s of silence
+- numbers_words__M2_s12_x1.00.wav: ASR round-trip CER 0.647 (possible mispronunciation or weak ASR)
+- numbers_digits__M2_s12_x1.00.wav: lead 0.61 / trail 0.81 s of silence
+- numbers_digits__M2_s12_x1.00.wav: ASR round-trip CER 0.75 (possible mispronunciation or weak ASR)
+- dates_words__M2_s12_x1.00.wav: lead 0.54 / trail 0.69 s of silence
+- dates_words__M2_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- dates_digits__M2_s12_x1.00.wav: lead 0.63 / trail 0.73 s of silence
+- dates_digits__M2_s12_x1.00.wav: ASR round-trip CER 0.714 (possible mispronunciation or weak ASR)
+- names_1__M2_s12_x1.00.wav: lead 0.54 / trail 0.72 s of silence
+- names_1__M2_s12_x1.00.wav: ASR round-trip CER 0.558 (possible mispronunciation or weak ASR)
+- names_2__M2_s12_x1.00.wav: lead 0.62 / trail 0.82 s of silence
+- hard_1__M2_s12_x1.00.wav: lead 0.54 / trail 0.72 s of silence
+- hard_1__M2_s12_x1.00.wav: ASR round-trip CER 0.541 (possible mispronunciation or weak ASR)
+- hard_2__M2_s12_x1.00.wav: lead 0.53 / trail 0.67 s of silence
+- hard_2__M2_s12_x1.00.wav: ASR round-trip CER 0.649 (possible mispronunciation or weak ASR)
+- everyday_1__M3_s12_x1.00.wav: lead 0.54 / trail 0.7 s of silence
+- everyday_1__M3_s12_x1.00.wav: ASR round-trip CER 0.652 (possible mispronunciation or weak ASR)
+- everyday_2__M3_s12_x1.00.wav: lead 0.43 / trail 0.64 s of silence
+- everyday_2__M3_s12_x1.00.wav: ASR round-trip CER 0.704 (possible mispronunciation or weak ASR)
+- short_2__M3_s12_x1.00.wav: lead 0.3 / trail 0.72 s of silence
+- long_1__M3_s12_x1.00.wav: lead 0.48 / trail 0.47 s of silence
+- long_1__M3_s12_x1.00.wav: ASR round-trip CER 0.631 (possible mispronunciation or weak ASR)
+- long_2__M3_s12_x1.00.wav: lead 0.55 / trail 0.66 s of silence
+- long_2__M3_s12_x1.00.wav: ASR round-trip CER 0.739 (possible mispronunciation or weak ASR)
+- question_1__M3_s12_x1.00.wav: lead 0.4 / trail 0.61 s of silence
+- question_1__M3_s12_x1.00.wav: ASR round-trip CER 0.732 (possible mispronunciation or weak ASR)
+- question_2__M3_s12_x1.00.wav: lead 0.52 / trail 0.57 s of silence
+- question_2__M3_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- emotion_1__M3_s12_x1.00.wav: lead 0.48 / trail 0.62 s of silence
+- emotion_1__M3_s12_x1.00.wav: ASR round-trip CER 0.571 (possible mispronunciation or weak ASR)
+- emotion_2__M3_s12_x1.00.wav: lead 0.41 / trail 0.65 s of silence
+- emotion_2__M3_s12_x1.00.wav: ASR round-trip CER 0.622 (possible mispronunciation or weak ASR)
+- suspense_1__M3_s12_x1.00.wav: lead 0.42 / trail 0.65 s of silence
+- suspense_1__M3_s12_x1.00.wav: ASR round-trip CER 0.647 (possible mispronunciation or weak ASR)
+- suspense_2__M3_s12_x1.00.wav: lead 0.47 / trail 0.58 s of silence
+- suspense_2__M3_s12_x1.00.wav: ASR round-trip CER 0.6 (possible mispronunciation or weak ASR)
+- humour_1__M3_s12_x1.00.wav: lead 0.44 / trail 0.7 s of silence
+- humour_1__M3_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- humour_2__M3_s12_x1.00.wav: lead 0.55 / trail 0.67 s of silence
+- humour_2__M3_s12_x1.00.wav: ASR round-trip CER 0.636 (possible mispronunciation or weak ASR)
+- numbers_words__M3_s12_x1.00.wav: lead 0.5 / trail 0.58 s of silence
+- numbers_words__M3_s12_x1.00.wav: ASR round-trip CER 0.745 (possible mispronunciation or weak ASR)
+- numbers_digits__M3_s12_x1.00.wav: lead 0.54 / trail 0.76 s of silence
+- numbers_digits__M3_s12_x1.00.wav: ASR round-trip CER 0.679 (possible mispronunciation or weak ASR)
+- dates_words__M3_s12_x1.00.wav: lead 0.54 / trail 0.6 s of silence
+- dates_words__M3_s12_x1.00.wav: ASR round-trip CER 0.722 (possible mispronunciation or weak ASR)
+- dates_digits__M3_s12_x1.00.wav: lead 0.57 / trail 0.7 s of silence
+- dates_digits__M3_s12_x1.00.wav: ASR round-trip CER 0.643 (possible mispronunciation or weak ASR)
+- names_1__M3_s12_x1.00.wav: lead 0.45 / trail 0.45 s of silence
+- names_1__M3_s12_x1.00.wav: ASR round-trip CER 0.628 (possible mispronunciation or weak ASR)
+- names_2__M3_s12_x1.00.wav: lead 0.47 / trail 0.73 s of silence
+- names_2__M3_s12_x1.00.wav: ASR round-trip CER 0.609 (possible mispronunciation or weak ASR)
+- hard_1__M3_s12_x1.00.wav: lead 0.59 / trail 0.74 s of silence
+- hard_1__M3_s12_x1.00.wav: ASR round-trip CER 0.623 (possible mispronunciation or weak ASR)
+- hard_2__M3_s12_x1.00.wav: lead 0.39 / trail 0.63 s of silence
+- hard_2__M3_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- everyday_1__M4_s12_x1.00.wav: lead 0.46 / trail 0.64 s of silence
+- everyday_1__M4_s12_x1.00.wav: ASR round-trip CER 0.543 (possible mispronunciation or weak ASR)
+- everyday_2__M4_s12_x1.00.wav: lead 0.4 / trail 0.67 s of silence
+- everyday_2__M4_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- short_1__M4_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- short_2__M4_s12_x1.00.wav: lead 0.45 / trail 0.62 s of silence
+- long_1__M4_s12_x1.00.wav: lead 0.48 / trail 0.6 s of silence
+- long_1__M4_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- long_2__M4_s12_x1.00.wav: lead 0.39 / trail 0.57 s of silence
+- long_2__M4_s12_x1.00.wav: ASR round-trip CER 0.614 (possible mispronunciation or weak ASR)
+- question_1__M4_s12_x1.00.wav: lead 0.45 / trail 0.64 s of silence
+- question_1__M4_s12_x1.00.wav: ASR round-trip CER 0.659 (possible mispronunciation or weak ASR)
+- question_2__M4_s12_x1.00.wav: lead 0.5 / trail 0.75 s of silence
+- question_2__M4_s12_x1.00.wav: ASR round-trip CER 0.944 (possible mispronunciation or weak ASR)
+- emotion_1__M4_s12_x1.00.wav: lead 0.43 / trail 0.68 s of silence
+- emotion_1__M4_s12_x1.00.wav: ASR round-trip CER 0.536 (possible mispronunciation or weak ASR)
+- emotion_2__M4_s12_x1.00.wav: lead 0.52 / trail 0.64 s of silence
+- emotion_2__M4_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__M4_s12_x1.00.wav: lead 0.44 / trail 0.71 s of silence
+- suspense_1__M4_s12_x1.00.wav: ASR round-trip CER 0.618 (possible mispronunciation or weak ASR)
+- suspense_2__M4_s12_x1.00.wav: lead 0.49 / trail 0.66 s of silence
+- humour_1__M4_s12_x1.00.wav: lead 0.32 / trail 0.77 s of silence
+- humour_1__M4_s12_x1.00.wav: ASR round-trip CER 0.576 (possible mispronunciation or weak ASR)
+- humour_2__M4_s12_x1.00.wav: lead 0.42 / trail 0.68 s of silence
+- humour_2__M4_s12_x1.00.wav: ASR round-trip CER 0.576 (possible mispronunciation or weak ASR)
+- numbers_words__M4_s12_x1.00.wav: lead 0.51 / trail 0.64 s of silence
+- numbers_words__M4_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- numbers_digits__M4_s12_x1.00.wav: lead 0.45 / trail 0.77 s of silence
+- numbers_digits__M4_s12_x1.00.wav: ASR round-trip CER 0.714 (possible mispronunciation or weak ASR)
+- dates_words__M4_s12_x1.00.wav: lead 0.54 / trail 0.62 s of silence
+- dates_words__M4_s12_x1.00.wav: ASR round-trip CER 0.667 (possible mispronunciation or weak ASR)
+- dates_digits__M4_s12_x1.00.wav: lead 0.59 / trail 0.76 s of silence
+- dates_digits__M4_s12_x1.00.wav: ASR round-trip CER 0.714 (possible mispronunciation or weak ASR)
+- names_1__M4_s12_x1.00.wav: lead 0.45 / trail 0.51 s of silence
+- names_1__M4_s12_x1.00.wav: ASR round-trip CER 0.558 (possible mispronunciation or weak ASR)
+- names_2__M4_s12_x1.00.wav: lead 0.51 / trail 0.62 s of silence
+- names_2__M4_s12_x1.00.wav: ASR round-trip CER 0.543 (possible mispronunciation or weak ASR)
+- hard_1__M4_s12_x1.00.wav: lead 0.63 / trail 0.76 s of silence
+- hard_1__M4_s12_x1.00.wav: ASR round-trip CER 0.59 (possible mispronunciation or weak ASR)
+- hard_2__M4_s12_x1.00.wav: lead 0.4 / trail 0.63 s of silence
+- hard_2__M4_s12_x1.00.wav: ASR round-trip CER 0.632 (possible mispronunciation or weak ASR)
+- everyday_1__M5_s12_x1.00.wav: lead 0.46 / trail 0.61 s of silence
+- everyday_1__M5_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- everyday_2__M5_s12_x1.00.wav: lead 0.4 / trail 0.67 s of silence
+- everyday_2__M5_s12_x1.00.wav: ASR round-trip CER 0.63 (possible mispronunciation or weak ASR)
+- short_1__M5_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- short_2__M5_s12_x1.00.wav: lead 0.31 / trail 0.67 s of silence
+- long_1__M5_s12_x1.00.wav: lead 0.49 / trail 0.74 s of silence
+- long_1__M5_s12_x1.00.wav: ASR round-trip CER 0.553 (possible mispronunciation or weak ASR)
+- long_2__M5_s12_x1.00.wav: lead 0.45 / trail 0.68 s of silence
+- long_2__M5_s12_x1.00.wav: ASR round-trip CER 0.614 (possible mispronunciation or weak ASR)
+- question_1__M5_s12_x1.00.wav: lead 0.63 / trail 0.6 s of silence
+- question_1__M5_s12_x1.00.wav: ASR round-trip CER 0.61 (possible mispronunciation or weak ASR)
+- question_2__M5_s12_x1.00.wav: lead 0.43 / trail 0.68 s of silence
+- question_2__M5_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- emotion_1__M5_s12_x1.00.wav: lead 0.6 / trail 0.69 s of silence
+- emotion_1__M5_s12_x1.00.wav: ASR round-trip CER 0.536 (possible mispronunciation or weak ASR)
+- emotion_2__M5_s12_x1.00.wav: lead 0.48 / trail 0.63 s of silence
+- emotion_2__M5_s12_x1.00.wav: ASR round-trip CER 0.838 (possible mispronunciation or weak ASR)
+- suspense_1__M5_s12_x1.00.wav: lead 0.56 / trail 0.62 s of silence
+- suspense_1__M5_s12_x1.00.wav: ASR round-trip CER 0.559 (possible mispronunciation or weak ASR)
+- suspense_2__M5_s12_x1.00.wav: lead 0.44 / trail 0.66 s of silence
+- humour_1__M5_s12_x1.00.wav: lead 0.36 / trail 0.64 s of silence
+- humour_1__M5_s12_x1.00.wav: ASR round-trip CER 0.561 (possible mispronunciation or weak ASR)
+- humour_2__M5_s12_x1.00.wav: lead 0.52 / trail 0.75 s of silence
+- humour_2__M5_s12_x1.00.wav: ASR round-trip CER 0.606 (possible mispronunciation or weak ASR)
+- numbers_words__M5_s12_x1.00.wav: lead 0.52 / trail 0.72 s of silence
+- numbers_words__M5_s12_x1.00.wav: ASR round-trip CER 0.588 (possible mispronunciation or weak ASR)
+- numbers_digits__M5_s12_x1.00.wav: lead 0.59 / trail 0.73 s of silence
+- numbers_digits__M5_s12_x1.00.wav: ASR round-trip CER 0.75 (possible mispronunciation or weak ASR)
+- dates_words__M5_s12_x1.00.wav: lead 0.62 / trail 0.69 s of silence
+- dates_words__M5_s12_x1.00.wav: ASR round-trip CER 0.583 (possible mispronunciation or weak ASR)
+- dates_digits__M5_s12_x1.00.wav: lead 0.57 / trail 0.81 s of silence
+- dates_digits__M5_s12_x1.00.wav: ASR round-trip CER 0.643 (possible mispronunciation or weak ASR)
+- names_1__M5_s12_x1.00.wav: lead 0.5 / trail 0.53 s of silence
+- names_1__M5_s12_x1.00.wav: ASR round-trip CER 0.558 (possible mispronunciation or weak ASR)
+- names_2__M5_s12_x1.00.wav: lead 0.59 / trail 0.73 s of silence
+- names_2__M5_s12_x1.00.wav: ASR round-trip CER 0.522 (possible mispronunciation or weak ASR)
+- hard_1__M5_s12_x1.00.wav: lead 0.56 / trail 0.69 s of silence
+- hard_1__M5_s12_x1.00.wav: ASR round-trip CER 0.541 (possible mispronunciation or weak ASR)
+- hard_2__M5_s12_x1.00.wav: lead 0.47 / trail 0.72 s of silence
+- hard_2__M5_s12_x1.00.wav: ASR round-trip CER 0.614 (possible mispronunciation or weak ASR)
+
+## Interpretation guide
+- F0 spread under about 1.5 semitones on a >2 s line is a monotone warning; very high values (>6) can mean unstable pitch.
+- chars/s far above ~14 sounds rushed, far below ~9 sounds dragged (Devanagari letters, rough guide, verify by ear).
+- CER is a Whisper round trip; Hindi Whisper-small is itself imperfect, so use it to compare settings, not as an absolute score.
+## Interpretation and limits (written by hand after the run, 2026-12-10)
+- **Nobody listened to these samples.** No claim is made that any voice is natural, expressive or human-like. Fill `listening_sheet.csv` (blank rating columns) to decide.
+- **ASR CER (0.58-0.66 for every voice) is NOT a pronunciation score.** Whisper small (multilingual, via sherpa-onnx) printed "decode stopped at the token limit" warnings on Devanagari output, so transcripts are truncated; differences of 0.05 between voices are noise. Use CER only to spot a line that is far worse than its siblings, and confirm by ear.
+- Objective differences that are real measurements: F2 has the widest pitch movement (6.15 semitones) and M1 the widest loudness variation (9.05 dB) and most pauses; M3 and F4 are fastest and flattest (M3 pitch spread 3.09 st, F4 0.18 pauses per line). Wide variation can mean expressive or just unstable; flat can mean calm or robotic. Both need ears.
+- Every sample has 0.4-0.65 s of leading and 0.6-0.75 s trailing silence; `studio/supertonic_voice.py` trims it, so this is expected for raw samples.
+- Single run: steps 12, speed 1.0, one seed per line. Step and speed comparisons are available through `--steps 8,12 --speeds 0.9,1.0,1.1` but were not run in this sweep (time cost: about 25 min for 220 samples with ASR).
+- Shortlist to listen to first (by objective spread only): M1, M2, F2, then F1.
+- Samples folder is 91 MB: do not commit it; keep REPORT.md, report.json and listening_sheet.csv.

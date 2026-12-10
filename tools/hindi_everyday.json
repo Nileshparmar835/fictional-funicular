@@ -1,0 +1,2700 @@
+{
+ "_meta": {
+  "purpose": "Everyday conversational Indian Hindi for narration. 'say' = preferred; 'avoid' = stiff or textbook alternatives. Context decides: formal words are fine in a formal character's mouth or a science term.",
+  "categories": 20,
+  "entries": 311,
+  "how_to_extend": "Add a tuple in tools/_src/build_hindi_vocab.py and rebuild. Only add words people really say."
+ },
+ "categories": {
+  "everyday_objects": [
+   {
+    "say": "किताब",
+    "meaning": "book",
+    "avoid": [
+     "पुस्तक",
+     "ग्रंथ"
+    ],
+    "example": "उसने मेज़ पर एक पुरानी किताब रखी थी."
+   },
+   {
+    "say": "कलम",
+    "meaning": "pen",
+    "avoid": [
+     "लेखनी"
+    ],
+    "context": "पेन भी आम है"
+   },
+   {
+    "say": "चाबी",
+    "meaning": "key",
+    "avoid": [
+     "कुंजी"
+    ],
+    "example": "चाबी कहीं खो गई थी."
+   },
+   {
+    "say": "ताला",
+    "meaning": "lock",
+    "avoid": [
+     "अर्गला"
+    ],
+    "example": "दरवाज़े पर ताला लगा था."
+   },
+   {
+    "say": "दरवाज़ा",
+    "meaning": "door",
+    "avoid": [
+     "द्वार",
+     "कपाट"
+    ],
+    "context": "'द्वार' सिर्फ़ शास्त्रीय/कविता में"
+   },
+   {
+    "say": "खिड़की",
+    "meaning": "window",
+    "avoid": [
+     "वातायन",
+     "गवाक्ष"
+    ]
+   },
+   {
+    "say": "कुर्सी",
+    "meaning": "chair",
+    "avoid": [
+     "आसंदी"
+    ]
+   },
+   {
+    "say": "बिस्तर",
+    "meaning": "bed",
+    "avoid": [
+     "शय्या",
+     "पर्यंक"
+    ],
+    "context": "'पलंग' = bed frame"
+   },
+   {
+    "say": "घड़ी",
+    "meaning": "clock/watch",
+    "avoid": [
+     "घटिका"
+    ],
+    "example": "घड़ी में नौ बजकर इकतालीस मिनट हुए थे."
+   },
+   {
+    "say": "शीशा",
+    "meaning": "mirror",
+    "avoid": [
+     "दर्पण"
+    ],
+    "context": "आईना भी चलता है"
+   },
+   {
+    "say": "रस्सी",
+    "meaning": "rope",
+    "avoid": [
+     "रज्जु"
+    ]
+   },
+   {
+    "say": "डिब्बा",
+    "meaning": "box/container",
+    "avoid": [
+     "पात्र"
+    ]
+   },
+   {
+    "say": "थैला",
+    "meaning": "bag",
+    "avoid": [
+     "झोला (ok)",
+     "थैली"
+    ],
+    "example": "वो थैला लेकर बाज़ार निकल गया."
+   },
+   {
+    "say": "फ़ोन",
+    "meaning": "phone",
+    "avoid": [
+     "दूरभाष",
+     "चलित दूरभाष"
+    ],
+    "example": "उसका फ़ोन बज उठा.",
+    "context": "मोबाइल भी आम"
+   },
+   {
+    "say": "बत्ती",
+    "meaning": "light/lamp",
+    "avoid": [
+     "दीपक (ok in rituals)",
+     "प्रकाश उपकरण"
+    ],
+    "example": "सामने वाले बरामदे की बत्ती झपकी.",
+    "context": "लाइट भी बोला जाता है"
+   },
+   {
+    "say": "पर्दा",
+    "meaning": "curtain",
+    "avoid": [
+     "यवनिका"
+    ]
+   },
+   {
+    "say": "चश्मा",
+    "meaning": "glasses",
+    "avoid": [
+     "उपनेत्र"
+    ]
+   },
+   {
+    "say": "छाता",
+    "meaning": "umbrella",
+    "avoid": [
+     "छत्र"
+    ]
+   }
+  ],
+  "water_weather_nature": [
+   {
+    "say": "पानी",
+    "meaning": "water",
+    "avoid": [
+     "जल",
+     "नीर"
+    ],
+    "example": "वो बस पानी लेने गया था.",
+    "context": "'जल' धार्मिक/शुद्ध संदर्भ में ही"
+   },
+   {
+    "say": "भाप",
+    "meaning": "steam, vapour",
+    "avoid": [
+     "वाष्प",
+     "जलवाष्प"
+    ],
+    "example": "केतली से भाप निकल रही थी."
+   },
+   {
+    "say": "आग",
+    "meaning": "fire",
+    "avoid": [
+     "अग्नि",
+     "पावक"
+    ],
+    "context": "'अग्नि' हवन/पूजा में"
+   },
+   {
+    "say": "हवा",
+    "meaning": "wind, air",
+    "avoid": [
+     "वायु",
+     "समीर"
+    ],
+    "example": "ठंडी हवा चल रही थी."
+   },
+   {
+    "say": "बारिश",
+    "meaning": "rain",
+    "avoid": [
+     "वर्षा"
+    ],
+    "example": "रात भर बारिश होती रही."
+   },
+   {
+    "say": "बादल",
+    "meaning": "cloud",
+    "avoid": [
+     "मेघ",
+     "घन"
+    ]
+   },
+   {
+    "say": "धूप",
+    "meaning": "sunshine",
+    "avoid": [
+     "आतप"
+    ]
+   },
+   {
+    "say": "सूरज",
+    "meaning": "sun",
+    "avoid": [
+     "सूर्य",
+     "दिनकर"
+    ],
+    "example": "सूरज निकलने से पहले वो घर से निकल गया."
+   },
+   {
+    "say": "चाँद",
+    "meaning": "moon",
+    "avoid": [
+     "चंद्रमा",
+     "शशि"
+    ]
+   },
+   {
+    "say": "तारे",
+    "meaning": "stars",
+    "avoid": [
+     "नक्षत्र",
+     "तारागण"
+    ]
+   },
+   {
+    "say": "पेड़",
+    "meaning": "tree",
+    "avoid": [
+     "वृक्ष",
+     "तरु"
+    ]
+   },
+   {
+    "say": "पत्ता",
+    "meaning": "leaf",
+    "avoid": [
+     "पर्ण"
+    ]
+   },
+   {
+    "say": "फूल",
+    "meaning": "flower",
+    "avoid": [
+     "पुष्प",
+     "सुमन"
+    ]
+   },
+   {
+    "say": "पहाड़",
+    "meaning": "mountain",
+    "avoid": [
+     "पर्वत",
+     "गिरि"
+    ]
+   },
+   {
+    "say": "नदी",
+    "meaning": "river",
+    "avoid": [
+     "सरिता"
+    ]
+   },
+   {
+    "say": "समंदर",
+    "meaning": "sea",
+    "avoid": [
+     "सागर",
+     "समुद्र (ok)"
+    ],
+    "context": "'समुद्र' भी आम है, 'सागर' किताबी"
+   },
+   {
+    "say": "मिट्टी",
+    "meaning": "soil, clay",
+    "avoid": [
+     "मृदा"
+    ]
+   },
+   {
+    "say": "बर्फ़",
+    "meaning": "ice, snow",
+    "avoid": [
+     "हिम"
+    ]
+   },
+   {
+    "say": "ठंड",
+    "meaning": "cold",
+    "avoid": [
+     "शीत"
+    ]
+   },
+   {
+    "say": "गर्मी",
+    "meaning": "heat, summer",
+    "avoid": [
+     "ऊष्मा",
+     "ग्रीष्म"
+    ],
+    "context": "विज्ञान में 'ऊष्मा' ठीक है"
+   }
+  ],
+  "food_cooking": [
+   {
+    "say": "खाना",
+    "meaning": "food, to eat",
+    "avoid": [
+     "भोजन",
+     "आहार"
+    ],
+    "example": "खाना खा लिया?"
+   },
+   {
+    "say": "रोटी",
+    "meaning": "flatbread",
+    "avoid": [
+     "चपाती (ok)",
+     "फुलका"
+    ]
+   },
+   {
+    "say": "चावल",
+    "meaning": "rice",
+    "avoid": [
+     "भात"
+    ]
+   },
+   {
+    "say": "दाल",
+    "meaning": "lentils",
+    "avoid": [
+     "दलहन"
+    ]
+   },
+   {
+    "say": "सब्ज़ी",
+    "meaning": "vegetable dish",
+    "avoid": [
+     "तरकारी (ok)",
+     "शाक"
+    ]
+   },
+   {
+    "say": "दूध",
+    "meaning": "milk",
+    "avoid": [
+     "दुग्ध"
+    ]
+   },
+   {
+    "say": "चाय",
+    "meaning": "tea",
+    "avoid": [
+     "चाय-पान"
+    ],
+    "example": "चाय ठंडी हो चुकी थी."
+   },
+   {
+    "say": "नमक",
+    "meaning": "salt",
+    "avoid": [
+     "लवण"
+    ]
+   },
+   {
+    "say": "मिर्च",
+    "meaning": "chilli",
+    "avoid": [
+     "मरीच (pepper)"
+    ]
+   },
+   {
+    "say": "मीठा",
+    "meaning": "sweet",
+    "avoid": [
+     "मधुर"
+    ],
+    "context": "taste के लिए"
+   },
+   {
+    "say": "तेल",
+    "meaning": "oil",
+    "avoid": [
+     "तैल"
+    ]
+   },
+   {
+    "say": "पकाना",
+    "meaning": "to cook",
+    "avoid": [
+     "पाक करना",
+     "संपादित करना (cooking)"
+    ],
+    "example": "माँ रसोई में खाना पका रही थीं."
+   },
+   {
+    "say": "भूख",
+    "meaning": "hunger",
+    "avoid": [
+     "क्षुधा"
+    ]
+   },
+   {
+    "say": "प्यास",
+    "meaning": "thirst",
+    "avoid": [
+     "तृषा"
+    ]
+   },
+   {
+    "say": "नाश्ता",
+    "meaning": "breakfast, snack",
+    "avoid": [
+     "अल्पाहार",
+     "प्रातराश"
+    ]
+   },
+   {
+    "say": "तड़का",
+    "meaning": "tempering",
+    "context": "सिर्फ़ खाना पकाने के संदर्भ में"
+   }
+  ],
+  "human_body": [
+   {
+    "say": "सिर",
+    "meaning": "head",
+    "avoid": [
+     "मस्तक",
+     "शीश"
+    ]
+   },
+   {
+    "say": "दिमाग",
+    "meaning": "brain, mind",
+    "avoid": [
+     "मस्तिष्क",
+     "मन (when brain)"
+    ],
+    "example": "उसका दिमाग़ चकरा गया.",
+    "context": "विज्ञान की कक्षा में 'मस्तिष्क' ठीक"
+   },
+   {
+    "say": "आँख",
+    "meaning": "eye",
+    "avoid": [
+     "नेत्र",
+     "नयन"
+    ]
+   },
+   {
+    "say": "कान",
+    "meaning": "ear",
+    "avoid": [
+     "कर्ण"
+    ]
+   },
+   {
+    "say": "नाक",
+    "meaning": "nose",
+    "avoid": [
+     "नासिका"
+    ]
+   },
+   {
+    "say": "मुँह",
+    "meaning": "mouth, face",
+    "avoid": [
+     "मुख",
+     "वदन"
+    ]
+   },
+   {
+    "say": "दाँत",
+    "meaning": "tooth",
+    "avoid": [
+     "दंत"
+    ]
+   },
+   {
+    "say": "हाथ",
+    "meaning": "hand",
+    "avoid": [
+     "हस्त"
+    ]
+   },
+   {
+    "say": "पैर",
+    "meaning": "foot, leg",
+    "avoid": [
+     "चरण",
+     "पाद"
+    ],
+    "context": "'चरण' सिर्फ़ आदर में"
+   },
+   {
+    "say": "उँगली",
+    "meaning": "finger",
+    "avoid": [
+     "अंगुली"
+    ]
+   },
+   {
+    "say": "पेट",
+    "meaning": "stomach",
+    "avoid": [
+     "उदर"
+    ]
+   },
+   {
+    "say": "पीठ",
+    "meaning": "back",
+    "avoid": [
+     "पृष्ठ"
+    ]
+   },
+   {
+    "say": "दिल",
+    "meaning": "heart",
+    "avoid": [
+     "हृदय"
+    ],
+    "example": "उसका दिल ज़ोर से धड़कने लगा.",
+    "context": "भावना के लिए 'दिल'"
+   },
+   {
+    "say": "ख़ून",
+    "meaning": "blood",
+    "avoid": [
+     "रक्त",
+     "रुधिर"
+    ],
+    "context": "अस्पताल/विज्ञान में 'रक्त' ठीक"
+   },
+   {
+    "say": "बाल",
+    "meaning": "hair",
+    "avoid": [
+     "केश"
+    ]
+   },
+   {
+    "say": "चेहरा",
+    "meaning": "face",
+    "avoid": [
+     "मुखमंडल",
+     "आनन"
+    ]
+   }
+  ],
+  "common_actions": [
+   {
+    "say": "देखना",
+    "meaning": "to see/watch",
+    "avoid": [
+     "अवलोकन करना",
+     "निहारना (poetic)"
+    ],
+    "example": "उसने खिड़की से बाहर देखा."
+   },
+   {
+    "say": "बोलना",
+    "meaning": "to speak",
+    "avoid": [
+     "वार्ता करना",
+     "उच्चारण करना (speak)"
+    ]
+   },
+   {
+    "say": "सुनना",
+    "meaning": "to listen",
+    "avoid": [
+     "श्रवण करना"
+    ]
+   },
+   {
+    "say": "पूछना",
+    "meaning": "to ask",
+    "avoid": [
+     "प्रश्न करना",
+     "जिज्ञासा प्रकट करना"
+    ]
+   },
+   {
+    "say": "बताना",
+    "meaning": "to tell",
+    "avoid": [
+     "सूचित करना",
+     "अवगत कराना"
+    ],
+    "example": "उसने किसी को कुछ नहीं बताया."
+   },
+   {
+    "say": "समझना",
+    "meaning": "to understand",
+    "avoid": [
+     "बोध करना",
+     "आकलन करना"
+    ]
+   },
+   {
+    "say": "सोचना",
+    "meaning": "to think",
+    "avoid": [
+     "विचार करना",
+     "चिंतन करना"
+    ]
+   },
+   {
+    "say": "रखना",
+    "meaning": "to put/keep",
+    "avoid": [
+     "स्थापित करना",
+     "धारण करना (things)"
+    ]
+   },
+   {
+    "say": "उठाना",
+    "meaning": "to lift",
+    "avoid": [
+     "उत्थान करना"
+    ]
+   },
+   {
+    "say": "खोलना",
+    "meaning": "to open",
+    "avoid": [
+     "उद्घाटित करना"
+    ],
+    "example": "उसने जैसे ही दरवाज़ा खोला..."
+   },
+   {
+    "say": "बंद करना",
+    "meaning": "to close/stop",
+    "avoid": [
+     "समाप्त करना (close)"
+    ]
+   },
+   {
+    "say": "ढूँढना",
+    "meaning": "to look for",
+    "avoid": [
+     "अन्वेषण करना",
+     "खोजना (ok)"
+    ]
+   },
+   {
+    "say": "मिलना",
+    "meaning": "to meet/find",
+    "avoid": [
+     "भेंट करना",
+     "साक्षात्कार करना"
+    ]
+   },
+   {
+    "say": "इस्तेमाल करना",
+    "meaning": "to use",
+    "avoid": [
+     "उपयोग करना (ok)",
+     "प्रयोग में लाना"
+    ],
+    "context": "'उपयोग' भी आम है, 'इस्तेमाल' ज़्यादा बोलचाल"
+   },
+   {
+    "say": "शुरू करना",
+    "meaning": "to start",
+    "avoid": [
+     "प्रारंभ करना",
+     "आरंभ करना"
+    ]
+   },
+   {
+    "say": "ख़त्म करना",
+    "meaning": "to finish",
+    "avoid": [
+     "समाप्त करना",
+     "संपन्न करना"
+    ]
+   },
+   {
+    "say": "जाँचना",
+    "meaning": "to check",
+    "avoid": [
+     "परीक्षण करना",
+     "निरीक्षण करना"
+    ],
+    "context": "'चेक करना' भी आम"
+   },
+   {
+    "say": "बनाना",
+    "meaning": "to make",
+    "avoid": [
+     "निर्माण करना",
+     "रचना करना"
+    ]
+   }
+  ],
+  "movement_activities": [
+   {
+    "say": "चलना",
+    "meaning": "to walk/go",
+    "avoid": [
+     "गमन करना"
+    ]
+   },
+   {
+    "say": "निकलना",
+    "meaning": "to leave/come out",
+    "avoid": [
+     "प्रस्थान करना",
+     "प्रयाण करना"
+    ],
+    "example": "वो सुबह-सुबह घर से निकल गया."
+   },
+   {
+    "say": "पहुँचना",
+    "meaning": "to reach",
+    "avoid": [
+     "उपस्थित होना",
+     "आगमन करना"
+    ]
+   },
+   {
+    "say": "दौड़ना",
+    "meaning": "to run",
+    "avoid": [
+     "धावन करना"
+    ]
+   },
+   {
+    "say": "कूदना",
+    "meaning": "to jump",
+    "avoid": [
+     "छलाँग लगाना (ok)"
+    ]
+   },
+   {
+    "say": "चढ़ना",
+    "meaning": "to climb",
+    "avoid": [
+     "आरोहण करना"
+    ]
+   },
+   {
+    "say": "उतरना",
+    "meaning": "to get down",
+    "avoid": [
+     "अवतरण करना"
+    ]
+   },
+   {
+    "say": "लौटना",
+    "meaning": "to return",
+    "avoid": [
+     "प्रत्यावर्तन करना"
+    ],
+    "example": "वो खाली हाथ लौट आया.",
+    "context": "वापस आना भी आम"
+   },
+   {
+    "say": "गिरना",
+    "meaning": "to fall",
+    "avoid": [
+     "पतन होना"
+    ]
+   },
+   {
+    "say": "तैरना",
+    "meaning": "to swim/float",
+    "avoid": [
+     "प्लवन करना"
+    ]
+   },
+   {
+    "say": "छिपना",
+    "meaning": "to hide",
+    "avoid": [
+     "अंतर्धान होना",
+     "गुप्त रहना"
+    ]
+   },
+   {
+    "say": "भागना",
+    "meaning": "to run away",
+    "avoid": [
+     "पलायन करना"
+    ]
+   },
+   {
+    "say": "रुकना",
+    "meaning": "to stop/stay",
+    "avoid": [
+     "विराम लेना",
+     "ठहरना (ok)"
+    ]
+   },
+   {
+    "say": "बैठना",
+    "meaning": "to sit",
+    "avoid": [
+     "आसन ग्रहण करना"
+    ]
+   },
+   {
+    "say": "टहलना",
+    "meaning": "to stroll",
+    "avoid": [
+     "विचरण करना",
+     "भ्रमण करना"
+    ]
+   },
+   {
+    "say": "खेलना",
+    "meaning": "to play",
+    "avoid": [
+     "क्रीड़ा करना"
+    ]
+   }
+  ],
+  "emotions": [
+   {
+    "say": "ख़ुश",
+    "meaning": "happy",
+    "avoid": [
+     "प्रसन्न",
+     "हर्षित"
+    ]
+   },
+   {
+    "say": "दुखी",
+    "meaning": "sad",
+    "avoid": [
+     "व्यथित",
+     "शोकाकुल"
+    ],
+    "context": "उदास भी आम"
+   },
+   {
+    "say": "गुस्सा",
+    "meaning": "anger",
+    "avoid": [
+     "क्रोध",
+     "कोप"
+    ],
+    "example": "उसे बहुत गुस्सा आया."
+   },
+   {
+    "say": "डर",
+    "meaning": "fear",
+    "avoid": [
+     "भय",
+     "त्रास"
+    ]
+   },
+   {
+    "say": "शर्म",
+    "meaning": "shame",
+    "avoid": [
+     "लज्जा"
+    ]
+   },
+   {
+    "say": "हैरानी",
+    "meaning": "surprise",
+    "avoid": [
+     "आश्चर्य",
+     "विस्मय"
+    ],
+    "example": "सबको हैरानी हुई."
+   },
+   {
+    "say": "घबराहट",
+    "meaning": "nervousness",
+    "avoid": [
+     "व्याकुलता",
+     "आशंका"
+    ]
+   },
+   {
+    "say": "चिंता",
+    "meaning": "worry",
+    "avoid": [
+     "दुश्चिंता"
+    ]
+   },
+   {
+    "say": "राहत",
+    "meaning": "relief",
+    "avoid": [
+     "सांत्वना (comfort)"
+    ],
+    "example": "उसने राहत की साँस ली."
+   },
+   {
+    "say": "अकेलापन",
+    "meaning": "loneliness",
+    "avoid": [
+     "एकाकीपन"
+    ]
+   },
+   {
+    "say": "उम्मीद",
+    "meaning": "hope",
+    "avoid": [
+     "आशा (ok)",
+     "प्रत्याशा"
+    ],
+    "context": "'आशा' भी चलता है, ज़्यादा औपचारिक"
+   },
+   {
+    "say": "जलन",
+    "meaning": "jealousy",
+    "avoid": [
+     "ईर्ष्या",
+     "द्वेष"
+    ]
+   },
+   {
+    "say": "बेचैनी",
+    "meaning": "restlessness",
+    "avoid": [
+     "अशांति"
+    ]
+   },
+   {
+    "say": "थकान",
+    "meaning": "tiredness",
+    "avoid": [
+     "श्रांति",
+     "क्लांति"
+    ]
+   },
+   {
+    "say": "शक",
+    "meaning": "suspicion",
+    "avoid": [
+     "संदेह",
+     "संशय"
+    ]
+   }
+  ],
+  "everyday_conversation": [
+   {
+    "say": "क्या हुआ?",
+    "meaning": "what happened?",
+    "avoid": [
+     "क्या घटित हुआ?"
+    ]
+   },
+   {
+    "say": "ठीक है",
+    "meaning": "okay",
+    "avoid": [
+     "उचित है",
+     "स्वीकार्य है"
+    ]
+   },
+   {
+    "say": "पता नहीं",
+    "meaning": "don't know",
+    "avoid": [
+     "ज्ञात नहीं",
+     "मुझे विदित नहीं"
+    ]
+   },
+   {
+    "say": "रुको",
+    "meaning": "wait",
+    "avoid": [
+     "प्रतीक्षा कीजिए (casual)"
+    ]
+   },
+   {
+    "say": "सुनो",
+    "meaning": "listen",
+    "avoid": [
+     "श्रवण कीजिए"
+    ],
+    "example": "सुनो, एक बात बताऊँ?"
+   },
+   {
+    "say": "चलो",
+    "meaning": "let's go",
+    "avoid": [
+     "प्रस्थान करें"
+    ]
+   },
+   {
+    "say": "बताओ",
+    "meaning": "tell me",
+    "avoid": [
+     "सूचित करो"
+    ]
+   },
+   {
+    "say": "ज़रा",
+    "meaning": "a little / just",
+    "avoid": [
+     "किंचित"
+    ],
+    "example": "ज़रा देखना."
+   },
+   {
+    "say": "अच्छा",
+    "meaning": "good/I see",
+    "avoid": [
+     "उत्तम (casual)"
+    ]
+   },
+   {
+    "say": "छोड़ो",
+    "meaning": "forget it",
+    "avoid": [
+     "त्याग दो (casual)"
+    ]
+   },
+   {
+    "say": "अरे",
+    "meaning": "hey/oh",
+    "example": "अरे, ये क्या हुआ?"
+   },
+   {
+    "say": "सच में?",
+    "meaning": "really?",
+    "avoid": [
+     "वास्तव में क्या?"
+    ]
+   },
+   {
+    "say": "मतलब?",
+    "meaning": "meaning?",
+    "avoid": [
+     "अर्थात?"
+    ]
+   },
+   {
+    "say": "कोई बात नहीं",
+    "meaning": "no problem",
+    "avoid": [
+     "कोई समस्या नहीं (translated)"
+    ]
+   }
+  ],
+  "relationships": [
+   {
+    "say": "माँ",
+    "meaning": "mother",
+    "avoid": [
+     "माता",
+     "जननी"
+    ],
+    "context": "'माता' आदर/पूजा में"
+   },
+   {
+    "say": "पापा",
+    "meaning": "father",
+    "avoid": [
+     "पिता",
+     "पितृ"
+    ],
+    "context": "'पिताजी' भी आम"
+   },
+   {
+    "say": "भाई",
+    "meaning": "brother",
+    "avoid": [
+     "सहोदर",
+     "भ्राता"
+    ]
+   },
+   {
+    "say": "बहन",
+    "meaning": "sister",
+    "avoid": [
+     "भगिनी"
+    ]
+   },
+   {
+    "say": "दोस्त",
+    "meaning": "friend",
+    "avoid": [
+     "मित्र",
+     "सखा"
+    ]
+   },
+   {
+    "say": "पति",
+    "meaning": "husband",
+    "context": "आम शब्द"
+   },
+   {
+    "say": "बीवी",
+    "meaning": "wife",
+    "avoid": [
+     "पत्नी (ok)",
+     "अर्धांगिनी"
+    ],
+    "context": "'पत्नी' लिखित में आम"
+   },
+   {
+    "say": "दादा-दादी",
+    "meaning": "paternal grandparents",
+    "avoid": [
+     "पितामह-पितामही"
+    ]
+   },
+   {
+    "say": "नाना-नानी",
+    "meaning": "maternal grandparents",
+    "avoid": [
+     "मातामह-मातामही"
+    ]
+   },
+   {
+    "say": "चाचा",
+    "meaning": "paternal uncle",
+    "avoid": [
+     "काका (ok)",
+     "पितृव्य"
+    ]
+   },
+   {
+    "say": "पड़ोसी",
+    "meaning": "neighbour",
+    "avoid": [
+     "प्रतिवेशी"
+    ]
+   },
+   {
+    "say": "बच्चा",
+    "meaning": "child",
+    "avoid": [
+     "बालक",
+     "शिशु"
+    ]
+   },
+   {
+    "say": "लड़का",
+    "meaning": "boy",
+    "avoid": [
+     "बालक (older)",
+     "कुमार"
+    ]
+   },
+   {
+    "say": "आदमी",
+    "meaning": "man/person",
+    "avoid": [
+     "मनुष्य",
+     "पुरुष (casual)"
+    ],
+    "context": "'इंसान' भी आम"
+   },
+   {
+    "say": "बॉस",
+    "meaning": "boss",
+    "avoid": [
+     "वरिष्ठ अधिकारी",
+     "प्रबंधक"
+    ]
+   }
+  ],
+  "household": [
+   {
+    "say": "घर",
+    "meaning": "home",
+    "avoid": [
+     "गृह",
+     "निवास"
+    ]
+   },
+   {
+    "say": "रसोई",
+    "meaning": "kitchen",
+    "avoid": [
+     "पाकशाला"
+    ]
+   },
+   {
+    "say": "कमरा",
+    "meaning": "room",
+    "avoid": [
+     "कक्ष"
+    ]
+   },
+   {
+    "say": "छत",
+    "meaning": "roof/terrace",
+    "avoid": [
+     "अटारी (ok)",
+     "छादन"
+    ]
+   },
+   {
+    "say": "आँगन",
+    "meaning": "courtyard",
+    "avoid": [
+     "प्रांगण"
+    ]
+   },
+   {
+    "say": "सीढ़ियाँ",
+    "meaning": "stairs",
+    "avoid": [
+     "सोपान"
+    ]
+   },
+   {
+    "say": "बरामदा",
+    "meaning": "veranda",
+    "avoid": [
+     "दालान (ok)"
+    ]
+   },
+   {
+    "say": "झाड़ू",
+    "meaning": "broom",
+    "avoid": [
+     "संमार्जनी"
+    ]
+   },
+   {
+    "say": "बर्तन",
+    "meaning": "utensils",
+    "avoid": [
+     "पात्र"
+    ]
+   },
+   {
+    "say": "गिलास",
+    "meaning": "glass",
+    "avoid": [
+     "चषक"
+    ]
+   },
+   {
+    "say": "चम्मच",
+    "meaning": "spoon",
+    "avoid": [
+     "चमस"
+    ]
+   },
+   {
+    "say": "अलमारी",
+    "meaning": "cupboard",
+    "avoid": [
+     "आलय"
+    ]
+   },
+   {
+    "say": "कपड़े",
+    "meaning": "clothes",
+    "avoid": [
+     "वस्त्र",
+     "परिधान"
+    ]
+   },
+   {
+    "say": "सफ़ाई",
+    "meaning": "cleaning",
+    "avoid": [
+     "स्वच्छता (ok)"
+    ]
+   }
+  ],
+  "money_shopping": [
+   {
+    "say": "पैसा",
+    "meaning": "money",
+    "avoid": [
+     "धन",
+     "द्रव्य"
+    ]
+   },
+   {
+    "say": "रुपये",
+    "meaning": "rupees",
+    "example": "उसने पाँच सौ रुपये दिए.",
+    "context": "अंकों को शब्दों में लिखें"
+   },
+   {
+    "say": "दाम",
+    "meaning": "price",
+    "avoid": [
+     "मूल्य",
+     "कीमत (ok)"
+    ],
+    "example": "इसका दाम कितना है?"
+   },
+   {
+    "say": "सस्ता",
+    "meaning": "cheap",
+    "avoid": [
+     "अल्प मूल्य"
+    ]
+   },
+   {
+    "say": "महँगा",
+    "meaning": "expensive",
+    "avoid": [
+     "अधिक मूल्य"
+    ]
+   },
+   {
+    "say": "दुकान",
+    "meaning": "shop",
+    "avoid": [
+     "प्रतिष्ठान",
+     "विक्रय केंद्र"
+    ]
+   },
+   {
+    "say": "बाज़ार",
+    "meaning": "market",
+    "avoid": [
+     "हाट (ok)",
+     "विपणन स्थल"
+    ]
+   },
+   {
+    "say": "ख़रीदना",
+    "meaning": "to buy",
+    "avoid": [
+     "क्रय करना"
+    ]
+   },
+   {
+    "say": "बेचना",
+    "meaning": "to sell",
+    "avoid": [
+     "विक्रय करना"
+    ]
+   },
+   {
+    "say": "उधार",
+    "meaning": "credit/loan",
+    "avoid": [
+     "ऋण (formal)"
+    ]
+   },
+   {
+    "say": "तनख़्वाह",
+    "meaning": "salary",
+    "avoid": [
+     "वेतन",
+     "पारिश्रमिक"
+    ],
+    "context": "सैलरी भी आम"
+   },
+   {
+    "say": "बचत",
+    "meaning": "savings",
+    "avoid": [
+     "संचय"
+    ]
+   },
+   {
+    "say": "छूट",
+    "meaning": "discount",
+    "avoid": [
+     "रियायत",
+     "बट्टा (ok)"
+    ]
+   },
+   {
+    "say": "ठगना",
+    "meaning": "to cheat",
+    "avoid": [
+     "धोखाधड़ी करना",
+     "प्रवंचना करना"
+    ]
+   }
+  ],
+  "time_daily_routine": [
+   {
+    "say": "सुबह",
+    "meaning": "morning",
+    "avoid": [
+     "प्रातःकाल",
+     "प्रभात"
+    ]
+   },
+   {
+    "say": "दोपहर",
+    "meaning": "noon",
+    "avoid": [
+     "मध्याह्न"
+    ]
+   },
+   {
+    "say": "शाम",
+    "meaning": "evening",
+    "avoid": [
+     "सायंकाल",
+     "संध्या"
+    ]
+   },
+   {
+    "say": "रात",
+    "meaning": "night",
+    "avoid": [
+     "रात्रि",
+     "निशा"
+    ]
+   },
+   {
+    "say": "आज",
+    "meaning": "today",
+    "avoid": [
+     "अद्य"
+    ]
+   },
+   {
+    "say": "कल",
+    "meaning": "yesterday/tomorrow",
+    "avoid": [
+     "कल्य"
+    ],
+    "context": "संदर्भ से अर्थ तय होता है; ज़रूरत हो तो 'बीता हुआ कल/आने वाला कल'"
+   },
+   {
+    "say": "रोज़",
+    "meaning": "every day",
+    "avoid": [
+     "प्रतिदिन",
+     "नित्य"
+    ],
+    "example": "हर रोज़ वो उसी समय आता था."
+   },
+   {
+    "say": "अभी",
+    "meaning": "right now",
+    "avoid": [
+     "इस समय",
+     "तत्कालीन"
+    ]
+   },
+   {
+    "say": "तुरंत",
+    "meaning": "immediately",
+    "avoid": [
+     "तत्काल",
+     "शीघ्रातिशीघ्र"
+    ]
+   },
+   {
+    "say": "जल्दी",
+    "meaning": "quickly/early",
+    "avoid": [
+     "शीघ्र",
+     "त्वरित"
+    ]
+   },
+   {
+    "say": "देर",
+    "meaning": "late/delay",
+    "avoid": [
+     "विलंब"
+    ]
+   },
+   {
+    "say": "पहले",
+    "meaning": "before",
+    "avoid": [
+     "पूर्व में"
+    ]
+   },
+   {
+    "say": "बाद में",
+    "meaning": "later",
+    "avoid": [
+     "पश्चात",
+     "तत्पश्चात"
+    ]
+   },
+   {
+    "say": "हफ़्ता",
+    "meaning": "week",
+    "avoid": [
+     "सप्ताह"
+    ]
+   },
+   {
+    "say": "छुट्टी",
+    "meaning": "holiday",
+    "avoid": [
+     "अवकाश"
+    ]
+   },
+   {
+    "say": "नींद",
+    "meaning": "sleep",
+    "avoid": [
+     "निद्रा"
+    ]
+   }
+  ],
+  "animals": [
+   {
+    "say": "कुत्ता",
+    "meaning": "dog",
+    "avoid": [
+     "श्वान"
+    ]
+   },
+   {
+    "say": "बिल्ली",
+    "meaning": "cat",
+    "avoid": [
+     "मार्जार"
+    ]
+   },
+   {
+    "say": "गाय",
+    "meaning": "cow",
+    "avoid": [
+     "धेनु"
+    ]
+   },
+   {
+    "say": "घोड़ा",
+    "meaning": "horse",
+    "avoid": [
+     "अश्व",
+     "तुरंग"
+    ]
+   },
+   {
+    "say": "चिड़िया",
+    "meaning": "bird",
+    "avoid": [
+     "पक्षी (ok)",
+     "खग"
+    ]
+   },
+   {
+    "say": "कबूतर",
+    "meaning": "pigeon",
+    "avoid": [
+     "पारावत"
+    ]
+   },
+   {
+    "say": "चूहा",
+    "meaning": "rat",
+    "avoid": [
+     "मूषक"
+    ]
+   },
+   {
+    "say": "साँप",
+    "meaning": "snake",
+    "avoid": [
+     "सर्प",
+     "भुजंग"
+    ]
+   },
+   {
+    "say": "मछली",
+    "meaning": "fish",
+    "avoid": [
+     "मत्स्य"
+    ]
+   },
+   {
+    "say": "शेर",
+    "meaning": "lion",
+    "avoid": [
+     "सिंह (ok)"
+    ]
+   },
+   {
+    "say": "हाथी",
+    "meaning": "elephant",
+    "avoid": [
+     "गज"
+    ]
+   },
+   {
+    "say": "बंदर",
+    "meaning": "monkey",
+    "avoid": [
+     "वानर"
+    ]
+   },
+   {
+    "say": "मक्खी",
+    "meaning": "fly",
+    "avoid": [
+     "मक्षिका"
+    ]
+   },
+   {
+    "say": "कौआ",
+    "meaning": "crow",
+    "avoid": [
+     "काक"
+    ]
+   }
+  ],
+  "common_adjectives": [
+   {
+    "say": "बड़ा",
+    "meaning": "big",
+    "avoid": [
+     "विशाल (casual)",
+     "वृहद्"
+    ]
+   },
+   {
+    "say": "छोटा",
+    "meaning": "small",
+    "avoid": [
+     "लघु"
+    ]
+   },
+   {
+    "say": "अजीब",
+    "meaning": "strange",
+    "avoid": [
+     "विचित्र",
+     "विलक्षण"
+    ]
+   },
+   {
+    "say": "मज़ेदार",
+    "meaning": "funny/fun",
+    "avoid": [
+     "रोचक (ok)",
+     "हास्यास्पद"
+    ]
+   },
+   {
+    "say": "ख़तरनाक",
+    "meaning": "dangerous",
+    "avoid": [
+     "संकटपूर्ण",
+     "भयावह"
+    ]
+   },
+   {
+    "say": "आसान",
+    "meaning": "easy",
+    "avoid": [
+     "सरल",
+     "सुगम"
+    ],
+    "context": "'सरल' भी चलता है, कम बोला जाता है"
+   },
+   {
+    "say": "मुश्किल",
+    "meaning": "difficult",
+    "avoid": [
+     "कठिन",
+     "दुष्कर"
+    ]
+   },
+   {
+    "say": "पुराना",
+    "meaning": "old",
+    "avoid": [
+     "प्राचीन"
+    ],
+    "context": "इतिहास में 'प्राचीन' ठीक"
+   },
+   {
+    "say": "नया",
+    "meaning": "new",
+    "avoid": [
+     "नवीन",
+     "नूतन"
+    ]
+   },
+   {
+    "say": "सच्चा",
+    "meaning": "true/honest",
+    "avoid": [
+     "सत्यवादी",
+     "यथार्थ"
+    ]
+   },
+   {
+    "say": "झूठा",
+    "meaning": "false/liar",
+    "avoid": [
+     "असत्य",
+     "मिथ्या"
+    ]
+   },
+   {
+    "say": "साफ़",
+    "meaning": "clean/clear",
+    "avoid": [
+     "स्वच्छ"
+    ]
+   },
+   {
+    "say": "गंदा",
+    "meaning": "dirty",
+    "avoid": [
+     "मलिन"
+    ]
+   },
+   {
+    "say": "ख़ाली",
+    "meaning": "empty",
+    "avoid": [
+     "रिक्त"
+    ]
+   },
+   {
+    "say": "पक्का",
+    "meaning": "certain/sure",
+    "avoid": [
+     "निश्चित",
+     "सुनिश्चित"
+    ]
+   }
+  ],
+  "connectors_transitions": [
+   {
+    "say": "लेकिन",
+    "meaning": "but",
+    "avoid": [
+     "परंतु",
+     "किंतु",
+     "तथापि"
+    ],
+    "context": "'पर' और 'मगर' भी आम"
+   },
+   {
+    "say": "इसलिए",
+    "meaning": "so/therefore",
+    "avoid": [
+     "अतः",
+     "फलस्वरूप"
+    ]
+   },
+   {
+    "say": "क्योंकि",
+    "meaning": "because",
+    "avoid": [
+     "चूँकि",
+     "इस कारणवश"
+    ]
+   },
+   {
+    "say": "इस वजह से",
+    "meaning": "because of this",
+    "avoid": [
+     "कारणवश",
+     "इस हेतु"
+    ]
+   },
+   {
+    "say": "और फिर",
+    "meaning": "and then",
+    "avoid": [
+     "तदुपरांत",
+     "तत्पश्चात"
+    ]
+   },
+   {
+    "say": "तभी",
+    "meaning": "just then",
+    "avoid": [
+     "उसी क्षण"
+    ],
+    "example": "तभी दरवाज़े पर दस्तक हुई."
+   },
+   {
+    "say": "जैसे ही",
+    "meaning": "as soon as",
+    "avoid": [
+     "ज्यों ही"
+    ]
+   },
+   {
+    "say": "बस",
+    "meaning": "just",
+    "avoid": [
+     "केवल"
+    ]
+   },
+   {
+    "say": "सिर्फ़",
+    "meaning": "only",
+    "avoid": [
+     "केवल",
+     "मात्र"
+    ]
+   },
+   {
+    "say": "शायद",
+    "meaning": "maybe",
+    "avoid": [
+     "संभवतः",
+     "कदाचित"
+    ]
+   },
+   {
+    "say": "असल में",
+    "meaning": "actually",
+    "avoid": [
+     "वस्तुतः",
+     "यथार्थतः"
+    ]
+   },
+   {
+    "say": "दरअसल",
+    "meaning": "in fact",
+    "avoid": [
+     "वास्तविकता यह है कि"
+    ]
+   },
+   {
+    "say": "आख़िर में",
+    "meaning": "finally",
+    "avoid": [
+     "अंततः"
+    ]
+   },
+   {
+    "say": "या तो... या",
+    "meaning": "either...or",
+    "avoid": [
+     "अथवा"
+    ]
+   },
+   {
+    "say": "और",
+    "meaning": "and",
+    "avoid": [
+     "तथा",
+     "एवं"
+    ]
+   },
+   {
+    "say": "जबकि",
+    "meaning": "whereas",
+    "avoid": [
+     "जब कि (spacing)",
+     "यद्यपि"
+    ]
+   }
+  ],
+  "expressions_idioms": [
+   {
+    "say": "होश उड़ना",
+    "meaning": "to be shocked",
+    "avoid": [
+     "अत्यंत आश्चर्यचकित होना"
+    ],
+    "example": "अंदर का नज़ारा देखकर उसके होश उड़ गए."
+   },
+   {
+    "say": "पसीने छूटना",
+    "meaning": "to break into a sweat (nerves)",
+    "avoid": [
+     "अत्यधिक घबरा जाना"
+    ]
+   },
+   {
+    "say": "आँखें फटी रह जाना",
+    "meaning": "to stare wide-eyed",
+    "avoid": [
+     "अचंभित हो जाना"
+    ]
+   },
+   {
+    "say": "सिर खुजलाना",
+    "meaning": "to be puzzled",
+    "avoid": [
+     "असमंजस में होना"
+    ]
+   },
+   {
+    "say": "हाथ मलते रह जाना",
+    "meaning": "to be left regretting",
+    "avoid": [
+     "निराश रह जाना"
+    ]
+   },
+   {
+    "say": "नाक में दम करना",
+    "meaning": "to pester",
+    "avoid": [
+     "अत्यंत परेशान करना"
+    ]
+   },
+   {
+    "say": "रंगे हाथों पकड़ना",
+    "meaning": "to catch red-handed",
+    "avoid": [
+     "अपराध करते हुए पकड़ना"
+    ]
+   },
+   {
+    "say": "आसमान सिर पर उठाना",
+    "meaning": "to make a huge racket",
+    "avoid": [
+     "अत्यधिक शोर मचाना"
+    ]
+   },
+   {
+    "say": "दाल में कुछ काला होना",
+    "meaning": "something fishy",
+    "avoid": [
+     "संदेहजनक स्थिति होना"
+    ]
+   },
+   {
+    "say": "ऊँट के मुँह में ज़ीरा",
+    "meaning": "a drop in the ocean",
+    "context": "मुहावरा"
+   },
+   {
+    "say": "तिल का ताड़ बनाना",
+    "meaning": "to make a mountain of a molehill",
+    "avoid": [
+     "किसी बात को बहुत बढ़ाना"
+    ]
+   },
+   {
+    "say": "अपना उल्लू सीधा करना",
+    "meaning": "to serve one's own interest",
+    "avoid": [
+     "स्वार्थ सिद्ध करना"
+    ]
+   },
+   {
+    "say": "काटो तो ख़ून नहीं",
+    "meaning": "frozen in shock"
+   },
+   {
+    "say": "बात का बतंगड़ बनना",
+    "meaning": "a small thing blown up"
+   }
+  ],
+  "conversational_reactions": [
+   {
+    "say": "अरे वाह!",
+    "meaning": "wow/nice",
+    "avoid": [
+     "अति उत्तम!"
+    ]
+   },
+   {
+    "say": "हे भगवान!",
+    "meaning": "oh god",
+    "avoid": [
+     "हे ईश्वर!"
+    ]
+   },
+   {
+    "say": "क्या बात है!",
+    "meaning": "what a thing!",
+    "avoid": [
+     "अद्भुत!"
+    ]
+   },
+   {
+    "say": "ओहो",
+    "meaning": "oh no/oh my"
+   },
+   {
+    "say": "उफ़्फ़",
+    "meaning": "ugh"
+   },
+   {
+    "say": "छि!",
+    "meaning": "yuck",
+    "avoid": [
+     "घृणास्पद!"
+    ]
+   },
+   {
+    "say": "चलो अच्छा हुआ",
+    "meaning": "good that it happened",
+    "avoid": [
+     "शुभ हुआ"
+    ]
+   },
+   {
+    "say": "सच बताऊँ तो",
+    "meaning": "to tell the truth",
+    "avoid": [
+     "यथार्थ में"
+    ]
+   },
+   {
+    "say": "मज़ा आ गया",
+    "meaning": "that was great",
+    "avoid": [
+     "आनंद की प्राप्ति हुई"
+    ]
+   },
+   {
+    "say": "हद है!",
+    "meaning": "that's too much",
+    "avoid": [
+     "अत्यधिक है!"
+    ]
+   },
+   {
+    "say": "अब क्या करें?",
+    "meaning": "now what?",
+    "avoid": [
+     "अब क्या किया जाए?"
+    ]
+   },
+   {
+    "say": "भाई साहब",
+    "meaning": "mister (informal)"
+   }
+  ],
+  "storytelling_vocabulary": [
+   {
+    "say": "कहानी",
+    "meaning": "story",
+    "avoid": [
+     "कथानक",
+     "आख्यान"
+    ]
+   },
+   {
+    "say": "किस्सा",
+    "meaning": "tale/incident",
+    "avoid": [
+     "वृत्तांत"
+    ]
+   },
+   {
+    "say": "नज़ारा",
+    "meaning": "sight",
+    "avoid": [
+     "दृश्य (ok)",
+     "दृश्यावली"
+    ]
+   },
+   {
+    "say": "राज़",
+    "meaning": "secret",
+    "avoid": [
+     "रहस्य (ok)",
+     "गोपनीयता"
+    ],
+    "context": "'रहस्य' भी आम"
+   },
+   {
+    "say": "सच्चाई",
+    "meaning": "truth",
+    "avoid": [
+     "यथार्थ",
+     "वास्तविकता (ok)"
+    ],
+    "example": "आख़िर में सच्चाई सामने आई."
+   },
+   {
+    "say": "सुराग",
+    "meaning": "clue",
+    "avoid": [
+     "संकेत (ok)",
+     "सूत्र"
+    ]
+   },
+   {
+    "say": "मोड़",
+    "meaning": "twist, turn",
+    "avoid": [
+     "घुमाव (story)",
+     "परिवर्तन बिंदु"
+    ],
+    "example": "कहानी में एक नया मोड़ आया."
+   },
+   {
+    "say": "चौंकाने वाली बात",
+    "meaning": "a surprising thing",
+    "avoid": [
+     "आश्चर्यजनक तथ्य"
+    ]
+   },
+   {
+    "say": "सबसे मज़ेदार बात",
+    "meaning": "funniest part",
+    "avoid": [
+     "सर्वाधिक रोचक तथ्य"
+    ]
+   },
+   {
+    "say": "किसी को पता ही नहीं था",
+    "meaning": "nobody knew",
+    "avoid": [
+     "किसी को ज्ञात नहीं था"
+    ]
+   },
+   {
+    "say": "तब तक",
+    "meaning": "by then",
+    "avoid": [
+     "तब पर्यंत"
+    ]
+   },
+   {
+    "say": "अचानक",
+    "meaning": "suddenly",
+    "avoid": [
+     "सहसा",
+     "आकस्मिक रूप से"
+    ]
+   },
+   {
+    "say": "धीरे-धीरे",
+    "meaning": "slowly",
+    "avoid": [
+     "शनैः शनैः"
+    ]
+   },
+   {
+    "say": "हर किसी को",
+    "meaning": "everyone",
+    "avoid": [
+     "प्रत्येक व्यक्ति को"
+    ]
+   },
+   {
+    "say": "कुछ ऐसा",
+    "meaning": "something such that",
+    "avoid": [
+     "कुछ ऐसी बात जो"
+    ]
+   }
+  ],
+  "science_history_simple": [
+   {
+    "say": "भाप बनना",
+    "meaning": "to turn to steam",
+    "avoid": [
+     "वाष्पीकरण होना"
+    ],
+    "example": "पानी गर्म होकर भाप बन जाता है."
+   },
+   {
+    "say": "जम जाना",
+    "meaning": "to freeze",
+    "avoid": [
+     "हिमीकरण होना"
+    ]
+   },
+   {
+    "say": "ऊपर उठना",
+    "meaning": "to rise",
+    "avoid": [
+     "उर्ध्वगमन करना"
+    ]
+   },
+   {
+    "say": "खिंचाव",
+    "meaning": "pull",
+    "avoid": [
+     "गुरुत्वाकर्षण बल (when simple)"
+    ],
+    "example": "धरती सबको अपनी तरफ़ खींचती है.",
+    "context": "'गुरुत्वाकर्षण' विज्ञान शब्द ठीक है, पहले आसान बात कहें"
+   },
+   {
+    "say": "ताक़त",
+    "meaning": "strength/force",
+    "avoid": [
+     "बल",
+     "सामर्थ्य"
+    ]
+   },
+   {
+    "say": "रफ़्तार",
+    "meaning": "speed",
+    "avoid": [
+     "गति (formal)",
+     "वेग"
+    ]
+   },
+   {
+    "say": "बीमारी",
+    "meaning": "illness",
+    "avoid": [
+     "रोग",
+     "व्याधि"
+    ]
+   },
+   {
+    "say": "दवा",
+    "meaning": "medicine",
+    "avoid": [
+     "औषधि"
+    ]
+   },
+   {
+    "say": "लड़ाई",
+    "meaning": "fight/war",
+    "avoid": [
+     "युद्ध (ok in history)",
+     "संग्राम"
+    ],
+    "context": "इतिहास में 'जंग' या 'युद्ध' दोनों चलते हैं"
+   },
+   {
+    "say": "राजा",
+    "meaning": "king",
+    "avoid": [
+     "नरेश",
+     "भूपति"
+    ]
+   },
+   {
+    "say": "फ़ौज",
+    "meaning": "army",
+    "avoid": [
+     "सेना (ok)",
+     "वाहिनी"
+    ]
+   },
+   {
+    "say": "क़िला",
+    "meaning": "fort",
+    "avoid": [
+     "दुर्ग"
+    ]
+   },
+   {
+    "say": "बम",
+    "meaning": "bomb",
+    "avoid": [
+     "विस्फोटक यंत्र"
+    ]
+   },
+   {
+    "say": "तरीक़ा",
+    "meaning": "method",
+    "avoid": [
+     "विधि (formal)",
+     "पद्धति"
+    ]
+   },
+   {
+    "say": "आविष्कार",
+    "meaning": "invention",
+    "avoid": [
+     "अन्वेषण (wrong word)"
+    ],
+    "context": "खोज = discovery, आविष्कार = invention"
+   },
+   {
+    "say": "खोज",
+    "meaning": "discovery",
+    "avoid": [
+     "अन्वेषण"
+    ]
+   }
+  ],
+  "indian_conversational_expressions": [
+   {
+    "say": "जुगाड़",
+    "meaning": "clever improvised fix",
+    "example": "उसने जुगाड़ से काम चला लिया.",
+    "context": "भारतीय बोलचाल"
+   },
+   {
+    "say": "चलता है",
+    "meaning": "it's fine / acceptable"
+   },
+   {
+    "say": "बस ऐसे ही",
+    "meaning": "just like that"
+   },
+   {
+    "say": "टेंशन मत लो",
+    "meaning": "don't worry",
+    "avoid": [
+     "चिंता मत कीजिए (casual)"
+    ],
+    "context": "टेंशन अंग्रेज़ी से आया लोकप्रिय शब्द"
+   },
+   {
+    "say": "एकदम",
+    "meaning": "totally",
+    "avoid": [
+     "पूर्णतः"
+    ],
+    "example": "एकदम सही बात."
+   },
+   {
+    "say": "बिल्कुल",
+    "meaning": "absolutely",
+    "avoid": [
+     "निश्चित रूप से"
+    ]
+   },
+   {
+    "say": "सही में",
+    "meaning": "really",
+    "avoid": [
+     "वास्तव में"
+    ]
+   },
+   {
+    "say": "कुछ भी",
+    "meaning": "anything/whatever",
+    "avoid": [
+     "कोई भी वस्तु"
+    ]
+   },
+   {
+    "say": "क्या यार",
+    "meaning": "come on!",
+    "context": "दोस्तों की बातचीत"
+   },
+   {
+    "say": "भाई",
+    "meaning": "bro/dude"
+   },
+   {
+    "say": "चाय पर बुलाना",
+    "meaning": "to invite for tea (hospitality)"
+   },
+   {
+    "say": "दफ़्तर",
+    "meaning": "office",
+    "avoid": [
+     "कार्यालय"
+    ],
+    "context": "'ऑफ़िस' भी आम"
+   },
+   {
+    "say": "स्कूल",
+    "meaning": "school",
+    "avoid": [
+     "विद्यालय"
+    ]
+   },
+   {
+    "say": "अस्पताल",
+    "meaning": "hospital",
+    "avoid": [
+     "चिकित्सालय"
+    ]
+   },
+   {
+    "say": "टिकट",
+    "meaning": "ticket",
+    "avoid": [
+     "प्रवेश पत्र"
+    ]
+   },
+   {
+    "say": "बस अड्डा",
+    "meaning": "bus stand",
+    "avoid": [
+     "बस स्थानक"
+    ]
+   },
+   {
+    "say": "रेलवे स्टेशन",
+    "meaning": "railway station",
+    "avoid": [
+     "रेल स्थानक"
+    ]
+   }
+  ]
+ },
+ "avoid_map": {
+  "अंगुली": "उँगली",
+  "अंततः": "आख़िर में",
+  "अग्नि": "आग",
+  "अतः": "इसलिए",
+  "अत्यंत": "बहुत",
+  "अथवा": "या तो... या",
+  "अद्भुत!": "क्या बात है!",
+  "अद्य": "आज",
+  "अनुमति": "इजाज़त",
+  "अन्वेषण": "खोज",
+  "अपितु": "बल्कि",
+  "अर्गला": "ताला",
+  "अर्थात?": "मतलब?",
+  "अर्धांगिनी": "बीवी",
+  "अल्पाहार": "नाश्ता",
+  "अवकाश": "छुट्टी",
+  "अवश्य": "ज़रूर",
+  "अशांति": "बेचैनी",
+  "अश्रु": "आँसू",
+  "अश्व": "घोड़ा",
+  "असत्य": "झूठा",
+  "आख्यान": "कहानी",
+  "आतप": "धूप",
+  "आनन": "चेहरा",
+  "आरंभ": "शुरू",
+  "आलय": "अलमारी",
+  "आवश्यक": "ज़रूरी",
+  "आवश्यकता": "ज़रूरत",
+  "आशंका": "घबराहट",
+  "आश्चर्य": "हैरानी",
+  "आसंदी": "कुर्सी",
+  "आहार": "खाना",
+  "ईर्ष्या": "जलन",
+  "उत्तर": "जवाब",
+  "उदर": "पेट",
+  "उपनेत्र": "चश्मा",
+  "उपस्थित": "मौजूद",
+  "ऊष्मा": "गर्मी",
+  "एकाकीपन": "अकेलापन",
+  "एवं": "और",
+  "औषधि": "दवा",
+  "कक्ष": "कमरा",
+  "कठिन": "मुश्किल",
+  "कथानक": "कहानी",
+  "कदाचित": "शायद",
+  "कपाट": "दरवाज़ा",
+  "कर्ण": "कान",
+  "कल्य": "कल",
+  "काक": "कौआ",
+  "कारणवश": "इस वजह से",
+  "कार्य": "काम",
+  "कार्यालय": "दफ़्तर",
+  "किंचित": "ज़रा",
+  "किंतु": "लेकिन",
+  "किन्तु": "लेकिन",
+  "कुंजी": "चाबी",
+  "कुमार": "लड़का",
+  "केवल": "बस / सिर्फ़",
+  "केश": "बाल",
+  "कोप": "गुस्सा",
+  "क्रोध": "गुस्सा",
+  "क्लांति": "थकान",
+  "क्षुधा": "भूख",
+  "खग": "चिड़िया",
+  "गज": "हाथी",
+  "गवाक्ष": "खिड़की",
+  "गिरि": "पहाड़",
+  "गृह": "घर",
+  "गोपनीयता": "राज़",
+  "ग्रंथ": "किताब",
+  "ग्रीष्म": "गर्मी",
+  "घटिका": "घड़ी",
+  "घन": "बादल",
+  "घृणास्पद!": "छि!",
+  "चंद्रमा": "चाँद",
+  "चमस": "चम्मच",
+  "चरण": "पैर",
+  "चषक": "गिलास",
+  "चाय-पान": "चाय",
+  "चिकित्सक": "डॉक्टर",
+  "चिकित्सालय": "अस्पताल",
+  "चूँकि": "क्योंकि",
+  "छत्र": "छाता",
+  "छादन": "छत",
+  "जननी": "माँ",
+  "जल": "पानी",
+  "जलवाष्प": "भाप",
+  "ज्ञात": "पता",
+  "तत्काल": "तुरंत",
+  "तत्कालीन": "अभी",
+  "तत्पश्चात": "बाद में / और फिर",
+  "तथा": "और",
+  "तथापि": "लेकिन",
+  "तदुपरांत": "और फिर",
+  "तरु": "पेड़",
+  "तारागण": "तारे",
+  "तुरंग": "घोड़ा",
+  "तृषा": "प्यास",
+  "तैल": "तेल",
+  "त्रास": "डर",
+  "त्वरित": "जल्दी",
+  "थैली": "थैला",
+  "दंत": "दाँत",
+  "दर्पण": "शीशा",
+  "दलहन": "दाल",
+  "दिनकर": "सूरज",
+  "दिवस": "दिन",
+  "दुग्ध": "दूध",
+  "दुर्ग": "क़िला",
+  "दुश्चिंता": "चिंता",
+  "दुष्कर": "मुश्किल",
+  "दूरभाष": "फ़ोन",
+  "दृश्यावली": "नज़ारा",
+  "द्रव्य": "पैसा",
+  "द्वार": "दरवाज़ा",
+  "द्वेष": "जलन",
+  "धन": "पैसा",
+  "धेनु": "गाय",
+  "नक्षत्र": "तारे",
+  "नयन": "आँख",
+  "नरेश": "राजा",
+  "नवीन": "नया",
+  "नासिका": "नाक",
+  "नित्य": "रोज़",
+  "निद्रा": "नींद",
+  "निवास": "घर",
+  "निशा": "रात",
+  "निश्चित": "पक्का",
+  "नीर": "पानी",
+  "नूतन": "नया",
+  "नेत्र": "आँख",
+  "पदोन्नति": "प्रमोशन",
+  "पद्धति": "तरीक़ा",
+  "परंतु": "लेकिन",
+  "परिधान": "कपड़े",
+  "पर्ण": "पत्ता",
+  "पर्यंक": "बिस्तर",
+  "पर्वत": "पहाड़",
+  "पश्चात": "बाद में",
+  "पाकशाला": "रसोई",
+  "पात्र": "डिब्बा / बर्तन",
+  "पाद": "पैर",
+  "पारावत": "कबूतर",
+  "पारिश्रमिक": "तनख़्वाह",
+  "पावक": "आग",
+  "पिता": "पापा",
+  "पितामह-पितामही": "दादा-दादी",
+  "पितृ": "पापा",
+  "पितृव्य": "चाचा",
+  "पुनः": "फिर",
+  "पुष्प": "फूल",
+  "पुस्तक": "किताब",
+  "पूर्णतः": "एकदम",
+  "पृष्ठ": "पीठ",
+  "प्रकार": "तरह",
+  "प्रतिदिन": "रोज़",
+  "प्रतिवेशी": "पड़ोसी",
+  "प्रतिष्ठान": "दुकान",
+  "प्रतीक्षा": "इंतज़ार",
+  "प्रत्याशा": "उम्मीद",
+  "प्रबंधक": "बॉस",
+  "प्रभात": "सुबह",
+  "प्रयास": "कोशिश",
+  "प्रश्न": "सवाल",
+  "प्रसन्न": "ख़ुश",
+  "प्रांगण": "आँगन",
+  "प्राचीन": "पुराना",
+  "प्रातःकाल": "सुबह",
+  "प्रातराश": "नाश्ता",
+  "प्राप्त": "मिला",
+  "प्रारंभ": "शुरू",
+  "फलस्वरूप": "इसलिए",
+  "फुलका": "रोटी",
+  "बल": "ताक़त",
+  "बालक": "बच्चा",
+  "भगिनी": "बहन",
+  "भय": "डर",
+  "भयावह": "ख़तरनाक",
+  "भात": "चावल",
+  "भुजंग": "साँप",
+  "भूपति": "राजा",
+  "भोजन": "खाना",
+  "भ्राता": "भाई",
+  "मक्षिका": "मक्खी",
+  "मत्स्य": "मछली",
+  "मधुर": "मीठा",
+  "मध्याह्न": "दोपहर",
+  "मनुष्य": "आदमी",
+  "मलिन": "गंदा",
+  "मस्तक": "सिर",
+  "मस्तिष्क": "दिमाग",
+  "महोदय": "सर",
+  "माता": "माँ",
+  "मातामह-मातामही": "नाना-नानी",
+  "मात्र": "सिर्फ़",
+  "मार्जार": "बिल्ली",
+  "मित्र": "दोस्त",
+  "मिथ्या": "झूठा",
+  "मुख": "मुँह",
+  "मुखमंडल": "चेहरा",
+  "मूल्य": "दाम",
+  "मूषक": "चूहा",
+  "मृदा": "मिट्टी",
+  "मेघ": "बादल",
+  "यथार्थ": "सच्चा / सच्चाई",
+  "यथार्थतः": "असल में",
+  "यद्यपि": "जबकि",
+  "यवनिका": "पर्दा",
+  "रक्त": "ख़ून",
+  "रज्जु": "रस्सी",
+  "रात्रि": "रात",
+  "रिक्त": "ख़ाली",
+  "रियायत": "छूट",
+  "रुधिर": "ख़ून",
+  "रोग": "बीमारी",
+  "लघु": "छोटा",
+  "लज्जा": "शर्म",
+  "लवण": "नमक",
+  "लेखनी": "कलम",
+  "वदन": "मुँह",
+  "वर्षा": "बारिश",
+  "वस्तुतः": "असल में",
+  "वस्त्र": "कपड़े",
+  "वातायन": "खिड़की",
+  "वानर": "बंदर",
+  "वायु": "हवा",
+  "वार्तालाप": "बात",
+  "वाष्प": "भाप",
+  "वाहिनी": "फ़ौज",
+  "विचित्र": "अजीब",
+  "विद्यालय": "स्कूल",
+  "विलंब": "देर",
+  "विलक्षण": "अजीब",
+  "विश्वास": "भरोसा",
+  "विस्मय": "हैरानी",
+  "वृक्ष": "पेड़",
+  "वृत्तांत": "किस्सा",
+  "वृहद्": "बड़ा",
+  "वेग": "रफ़्तार",
+  "वेतन": "तनख़्वाह",
+  "व्यथित": "दुखी",
+  "व्याकुलता": "घबराहट",
+  "व्याधि": "बीमारी",
+  "शय्या": "बिस्तर",
+  "शशि": "चाँद",
+  "शाक": "सब्ज़ी",
+  "शिशु": "बच्चा",
+  "शीघ्र": "जल्दी",
+  "शीघ्रातिशीघ्र": "तुरंत",
+  "शीत": "ठंड",
+  "शीश": "सिर",
+  "शोकाकुल": "दुखी",
+  "श्रांति": "थकान",
+  "श्वान": "कुत्ता",
+  "संकटपूर्ण": "ख़तरनाक",
+  "संग्राम": "लड़ाई",
+  "संचय": "बचत",
+  "संदेह": "शक",
+  "संध्या": "शाम",
+  "संभवतः": "शायद",
+  "संमार्जनी": "झाड़ू",
+  "संशय": "शक",
+  "सखा": "दोस्त",
+  "सत्यवादी": "सच्चा",
+  "सप्ताह": "हफ़्ता",
+  "समस्या": "दिक्कत / परेशानी",
+  "समाप्त": "खत्म",
+  "समीर": "हवा",
+  "सम्मान": "इज़्ज़त",
+  "सरल": "आसान",
+  "सरिता": "नदी",
+  "सर्प": "साँप",
+  "सर्वप्रथम": "सबसे पहले",
+  "सहसा": "अचानक",
+  "सहायता": "मदद",
+  "सहोदर": "भाई",
+  "सागर": "समंदर",
+  "सामर्थ्य": "ताक़त",
+  "सायंकाल": "शाम",
+  "सुगम": "आसान",
+  "सुनिश्चित": "पक्का",
+  "सुमन": "फूल",
+  "सूचना": "खबर",
+  "सूत्र": "सुराग",
+  "सूर्य": "सूरज",
+  "सोपान": "सीढ़ियाँ",
+  "स्थान": "जगह",
+  "स्वच्छ": "साफ़",
+  "हर्षित": "ख़ुश",
+  "हस्त": "हाथ",
+  "हास्यास्पद": "मज़ेदार",
+  "हिम": "बर्फ़",
+  "हृदय": "दिल"
+ },
+ "english_loanwords_ok": {
+  "ऑफ़िस": "office",
+  "फ़ोन": "phone",
+  "बॉस": "boss",
+  "टिकट": "ticket",
+  "स्कूल": "school",
+  "प्रमोशन": "promotion",
+  "मीटिंग": "meeting",
+  "टेंशन": "tension",
+  "सैलरी": "salary",
+  "ट्रेन": "train",
+  "बस": "bus",
+  "मोबाइल": "mobile",
+  "बैंक": "bank",
+  "कंपनी": "company",
+  "रेडियो": "radio"
+ }
+}

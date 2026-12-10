@@ -1,0 +1,15 @@
+01 hook         hook     speed 1.10 pause 0.16 voice M1 steps 12  4.44s
+02 announce     reveal   speed 0.97 pause 0.40 voice M1 steps 12  5.46s
+03 clap         story    speed 1.05 pause 0.24 voice M1 steps 12  2.14s
+04 nameplate    story    speed 1.05 pause 0.24 voice M1 steps 12  2.97s
+05 meet         rush     speed 1.15 pause 0.18 voice M1 steps 12  3.13s
+06 deep         twist    speed 0.97 pause 0.45 voice M1 steps 12  1.75s
+07 grow         story    speed 1.05 pause 0.24 voice M1 steps 12  2.19s
+08 grow2        rush     speed 1.15 pause 0.18 voice M1 steps 12  0.95s
+09 grow3        twist    speed 0.97 pause 0.45 voice M1 steps 12  2.51s
+10 budget       story    speed 1.05 pause 0.24 voice M1 steps 12  3.49s
+11 night        confess  speed 0.95 pause 0.50 voice M1 steps 12  5.86s
+12 vp           build    speed 1.04 pause 0.24 voice M1 steps 12  4.49s
+13 desk         twist    speed 0.97 pause 0.45 voice M1 steps 12  1.99s
+14 final        final    speed 0.95 pause 2.10 voice M1 steps 12  3.98s
+total 51.42s, speed std 0.067

@@ -1,0 +1,18 @@
+01 hook         hook     speed 1.41 pause 0.16 voice af_nicole  3.82s  3.1 w/s
+02 rule         rush     speed 1.47 pause 0.18 voice af_nicole  3.84s  2.9 w/s
+03 forty        hit      speed 1.22 pause 0.55 voice af_nicole  2.62s  1.9 w/s
+04 mock         story    speed 1.36 pause 0.24 voice af_nicole  6.63s  2.4 w/s
+05 ignore       setup    speed 1.31 pause 0.36 voice af_nicole  3.70s  2.4 w/s
+06 theories     setup    speed 1.31 pause 0.36 voice af_nicole  7.28s  2.5 w/s
+07 hedge        confess  speed 1.24 pause 0.50 voice af_nicole  4.06s  2.7 w/s
+08 monday       story    speed 1.36 pause 0.24 voice af_nicole  1.82s  3.8 w/s
+09 cars         hit      speed 1.22 pause 0.55 voice af_nicole  2.95s  2.0 w/s
+10 count        build    speed 1.33 pause 0.24 voice af_nicole  6.13s  2.3 w/s
+11 clue         reveal   speed 1.28 pause 0.40 voice af_nicole  2.78s  2.5 w/s
+12 truck        confess  speed 1.24 pause 0.50 voice af_nicole  6.29s  2.7 w/s
+13 seen         whisper  speed 1.19 pause 0.45 voice af_nicole  5.43s  2.8 w/s
+14 back         setup    speed 1.31 pause 0.36 voice af_nicole  4.27s  2.3 w/s
+15 step         build    speed 1.33 pause 0.24 voice af_nicole  2.12s  3.8 w/s
+16 others       build    speed 1.33 pause 0.24 voice af_nicole  5.33s  3.9 w/s
+17 final        final    speed 1.25 pause 2.10 voice af_nicole  4.55s  2.4 w/s
+total 81.31s, speed std 0.071

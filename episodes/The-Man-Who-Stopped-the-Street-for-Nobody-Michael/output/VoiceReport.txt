@@ -1,0 +1,18 @@
+01 hook         hook     speed 1.10 pause 0.16 voice am_michael  4.17s  2.9 w/s
+02 rule         rush     speed 1.15 pause 0.18 voice am_michael  3.84s  2.9 w/s
+03 forty        hit      speed 0.95 pause 0.55 voice am_michael  2.34s  2.1 w/s
+04 mock         story    speed 1.06 pause 0.24 voice am_michael  6.37s  2.5 w/s
+05 ignore       setup    speed 1.02 pause 0.36 voice am_michael  3.25s  2.8 w/s
+06 theories     setup    speed 1.02 pause 0.36 voice am_michael  5.99s  3.0 w/s
+07 hedge        confess  speed 0.97 pause 0.50 voice am_michael  4.03s  2.7 w/s
+08 monday       story    speed 1.06 pause 0.24 voice am_michael  2.06s  3.4 w/s
+09 cars         hit      speed 0.95 pause 0.55 voice am_michael  2.80s  2.1 w/s
+10 count        build    speed 1.04 pause 0.24 voice am_michael  6.33s  2.2 w/s
+11 clue         reveal   speed 1.00 pause 0.40 voice am_michael  2.81s  2.5 w/s
+12 truck        confess  speed 0.97 pause 0.50 voice am_michael  5.56s  3.1 w/s
+13 seen         whisper  speed 0.93 pause 0.45 voice am_michael  4.91s  3.1 w/s
+14 back         setup    speed 1.02 pause 0.36 voice am_michael  3.89s  2.6 w/s
+15 step         build    speed 1.04 pause 0.24 voice am_michael  2.53s  3.2 w/s
+16 others       build    speed 1.04 pause 0.24 voice am_michael  5.92s  3.5 w/s
+17 final        final    speed 0.98 pause 2.10 voice am_michael  4.63s  2.4 w/s
+total 79.09s, speed std 0.056

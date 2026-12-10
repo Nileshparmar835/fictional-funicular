@@ -16,9 +16,14 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('film', type=Path); ap.add_argument('--full', action='store_true'); ap.add_argument('--steps')
     a = ap.parse_args(); film = a.film.resolve(); work = film.parent; spec = json.loads(film.read_text())
     (work / 'output').mkdir(exist_ok=True)
+    if spec.get('factual'):  # fact gate: a factual film needs a stamped research.json (tools/factsheet.py)
+        rj = work / 'research.json'; sys.path.insert(0, str(REPO / 'tools'))
+        import factsheet
+        probs = factsheet.check(json.loads(rj.read_text(encoding='utf-8'))) if rj.exists() else ['research.json missing (python tools/factsheet.py init ...)']
+        if probs: sys.exit('FACT GATE: cannot make a factual film until verified:\n  ' + '\n  '.join(probs))
     for need in ('research.md', 'hooks.md'):
         f = work / need
-        if not f.exists() or f.stat().st_size < 400: print(f'WARNING: {need} is missing or still a stub. Run the viral-animated-script skill first (trend research, hook choice, retention-first script).', flush=True)
+        if not f.exists() or f.stat().st_size < 400: print(f'WARNING: {need} is missing or still a stub. Run the shorts-trend-researcher skill first (trend research, hook choice, retention-first script).', flush=True)
     models = REPO / 'project' / 'models'; assets = REPO / 'project' / 'assets'
     link(work, 'stage', HERE / 'stage'); link(work, 'viewer', HERE / 'viewer'); link(work, 'assets', assets); link(work, 'models', models)
     venv = REPO / '.venv' / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python'); py = str(venv) if venv.exists() else sys.executable

@@ -1,0 +1,131 @@
+{
+ "title": "The Window Tax",
+ "framing": "documented",
+ "central_claim": {
+  "text": "England taxed houses by their number of windows from 1696 until 1851, and people bricked up windows to pay less.",
+  "status": "verified",
+  "sources": [
+   {
+    "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/",
+    "title": "Window tax (Georgian Britain)",
+    "publisher": "The National Archives (UK)",
+    "type": "secondary",
+    "retrieved": "2026-12-09",
+    "supports": "says the tax was first introduced in 1696 and repealed in 1851, banded by number of windows; people bricked up windows"
+   },
+   {
+    "url": "https://webtest.parliament.uk/about/living-heritage/transformingsociety/private-lives/taxation/overview/taxes18thcentury",
+    "title": "18th-century taxes (Living Heritage)",
+    "publisher": "UK Parliament",
+    "type": "secondary",
+    "retrieved": "2026-12-09",
+    "supports": "says the Window Duty was first levied in 1696, householders bricked up windows to minimise tax, repealed in 1851"
+   }
+  ]
+ },
+ "supporting_claims": [
+  {
+   "text": "The tax depended on the number of windows in a house.",
+   "status": "verified",
+   "sources": [
+    {
+     "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/",
+     "title": "Window tax (Georgian Britain)",
+     "publisher": "The National Archives (UK)",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "banded tax based on the number of windows"
+    },
+    {
+     "url": "https://webtest.parliament.uk/about/living-heritage/transformingsociety/private-lives/taxation/overview/taxes18thcentury",
+     "title": "18th-century taxes (Living Heritage)",
+     "publisher": "UK Parliament",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "rates for up to ten windows and for ten to twenty windows"
+    }
+   ]
+  },
+  {
+   "text": "People bricked up windows to pay less.",
+   "status": "verified",
+   "sources": [
+    {
+     "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/",
+     "title": "Window tax (Georgian Britain)",
+     "publisher": "The National Archives (UK)",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "\"people bricked up their windows to avoid paying the tax\""
+    },
+    {
+     "url": "https://webtest.parliament.uk/about/living-heritage/transformingsociety/private-lives/taxation/overview/taxes18thcentury",
+     "title": "18th-century taxes (Living Heritage)",
+     "publisher": "UK Parliament",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "householders \"bricked up their windows in order to minimise the amount of tax\""
+    }
+   ]
+  },
+  {
+   "text": "The tax lasted from 1696 to 1851, i.e. more than 150 years.",
+   "status": "verified",
+   "sources": [
+    {
+     "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/",
+     "title": "Window tax (Georgian Britain)",
+     "publisher": "The National Archives (UK)",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "introduced 1696, repealed 1851"
+    },
+    {
+     "url": "https://webtest.parliament.uk/about/living-heritage/transformingsociety/private-lives/taxation/overview/taxes18thcentury",
+     "title": "18th-century taxes (Living Heritage)",
+     "publisher": "UK Parliament",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "first levied 1696, repealed 1851"
+    },
+    {
+     "url": "https://www.history.com/articles/how-charles-dickens-helped-the-english-get-fresh-air",
+     "title": "How Charles Dickens helped the English get fresh air",
+     "publisher": "History.com",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "Dickens and Wills argued lack of light harmed health; tax repealed in 1851 \"after 156 years\""
+    }
+   ]
+  },
+  {
+   "text": "Campaigners argued that lack of light harmed health, and the tax was repealed in 1851.",
+   "status": "verified",
+   "sources": [
+    {
+     "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/",
+     "title": "Window tax (Georgian Britain)",
+     "publisher": "The National Archives (UK)",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "says repeal followed pressure from doctors and others about ill health from lack of light"
+    },
+    {
+     "url": "https://www.history.com/articles/how-charles-dickens-helped-the-english-get-fresh-air",
+     "title": "How Charles Dickens helped the English get fresh air",
+     "publisher": "History.com",
+     "type": "secondary",
+     "retrieved": "2026-12-09",
+     "supports": "Dickens and Wills argued lack of light harmed health; tax repealed in 1851 \"after 156 years\""
+    }
+   ]
+  }
+ ],
+ "uncertain_details": [
+  "Why the tax began (National Archives: coin clipping; Parliament: war with France): not used in the script",
+  "Exact rates (differ by year): not used",
+  "Exact length: History.com says 156 years, simple subtraction gives 155: script says \"more than 150 years\""
+ ],
+ "fiction_elements": [],
+ "stamp": null
+}

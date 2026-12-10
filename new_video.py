@@ -17,9 +17,9 @@ if not classic:
     spec = json.loads((root / 'studio' / 'film.template.json').read_text()); spec['title'] = title
     (dest / 'film.json').write_text(json.dumps(spec, indent=2), encoding='utf8')
     (dest / 'hooks.md').write_text('# Ten first lines (image / question / stakes / payoff, 0-3)\n\n1. \n', encoding='utf8')
-    (dest / 'research.md').write_text('# Trend research (viral-animated-script skill)\n\n## Working formats now\n\n## Saturated, avoid or twist\n\n## Hook patterns seen (paraphrased)\n\n## Formats chosen and why\n\n## Sources (links, date retrieved)\n\n## Pre-build score (8 items, 0-2 each)\n', encoding='utf8')
+    (dest / 'research.md').write_text('# Trend research (shorts-trend-researcher skill)\n\n## Working formats now\n\n## Saturated, avoid or twist\n\n## Hook patterns seen (paraphrased)\n\n## Formats chosen and why\n\n## Sources (links, date retrieved)\n\n## Pre-build score (8 items, 0-2 each)\n', encoding='utf8')
     print(dest / 'film.json')
-    print(f'Next: run the viral-animated-script skill (fill research.md and hooks.md), then fill film.json (cast, places, beats).\n  python studio/make_video.py "{dest / "film.json"}"          # voice + storyboard preview\n  python studio/make_video.py "{dest / "film.json"}" --full   # full film')
+    print(f'Next: run the shorts-trend-researcher skill (fill research.md and hooks.md), then fill film.json (cast, places, beats).\n  python studio/make_video.py "{dest / "film.json"}"          # voice + storyboard preview\n  python studio/make_video.py "{dest / "film.json"}" --full   # full film')
     raise SystemExit
 master = root / 'project'; shared = {'models', 'refs', 'viewer', 'assets'}
 shutil.copytree(master, dest, ignore=shutil.ignore_patterns('CLAUDE.md', '.claude', 'output', '*.zip', 'frames', '__pycache__', '.venv', '.git', *shared, 'timeline.json', 'new_episode.py', 'archive.py', 'hooks.md', 'Review.md', 'README.md', 'BRIEF.md'))
